@@ -22,17 +22,20 @@ LINKS = {
     "zenodo": "https://doi.org/10.5281/zenodo.8256585",
     "airoh": "https://github.com/airoh-pipeline/airoh",
 }
-# (upstream, path inside it, served name, title, text)
+# (upstream, path inside it, served name, title, text, section anchor in the paper)
 FIGURES = [
     ("qa_figures", "output_data/qa_figure.png", "qa_figure.png",
      "Image quality across datasets",
-     "Motion and tSNR for every functional run, against crowdsourced MRIQC norms."),
+     "Motion and tSNR for every functional run, against crowdsourced MRIQC norms.",
+     "fmri-data-quality"),
     ("connectome_stats", "output_data/connectome_figure.png", "connectome_figure.png",
      "Stable, state-dependent connectomes",
-     "Functional connectomes are stable over years and shift with cognitive state."),
+     "Functional connectomes are stable over years and shift with cognitive state.",
+     "stability-and-state-dependence-of-fmri-measures"),
     ("anat_stability", "output_data/fig_anat_stability.png", "fig_anat_stability.png",
      "Stability of brain structure",
-     "Grey matter volume across each participant's longitudinal sessions."),
+     "Grey matter volume across each participant's longitudinal sessions.",
+     "stability-of-brain-structure"),
 ]
 
 
@@ -50,13 +53,13 @@ def build_site(site_dir, upstream_dirs, release_tag=None):
 
     figures = []
     (site_dir / "img").mkdir(exist_ok=True)
-    for upstream, rel, served, title, text in FIGURES:
+    for upstream, rel, served, title, text, anchor in FIGURES:
         src = Path(upstream_dirs[upstream]) / rel
         if not src.exists():
             print(f"⚠️  {src} missing, skipping figure card")
             continue
         shutil.copy(src, site_dir / "img" / served)
-        figures.append({"file": served, "title": title, "text": text})
+        figures.append({"file": served, "title": title, "text": text, "anchor": anchor})
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), undefined=StrictUndefined,
                       autoescape=True)

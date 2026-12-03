@@ -62,7 +62,8 @@
       setOpacity: function (alpha) {
         brain.overlay.opacity = alpha
         redraw()
-      }
+      },
+      refresh: redraw // a viewer set up in a hidden tab has zero width until shown
     }
   }
 
@@ -84,7 +85,40 @@
     })
   }
 
+  // tSNR / coverage tabs. Without JavaScript both panels stay visible, one after the other.
+  const viewers = {}
+  function tabs () {
+    const list = document.querySelector('[role=tablist]')
+    if (!list) return
+    const buttons = Array.from(list.querySelectorAll('[role=tab]'))
+    const panel = function (b) { return document.getElementById(b.getAttribute('aria-controls')) }
+    function select (tab, focus) {
+      buttons.forEach(function (b) {
+        const on = b === tab
+        b.setAttribute('aria-selected', on)
+        b.tabIndex = on ? 0 : -1
+        panel(b).hidden = !on
+      })
+      if (focus) tab.focus()
+      const host = panel(tab).querySelector('.bs')
+      if (host && viewers[host.id]) viewers[host.id].refresh()
+    }
+    buttons.forEach(function (b, i) {
+      b.addEventListener('click', function () {
+        select(b)
+        history.replaceState(null, '', '#' + b.id.replace(/^tab-/, ''))
+      })
+      b.addEventListener('keydown', function (e) {
+        const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key]
+        if (step) select(buttons[(i + step + buttons.length) % buttons.length], true)
+      })
+    })
+    const fromHash = document.getElementById('tab-' + location.hash.slice(1))
+    select(buttons.includes(fromHash) ? fromHash : buttons[0])
+  }
+
   async function main () {
+    tabs()
     if (location.protocol === 'file:') {
       throw new Error('The viewers need http: run `invoke serve` and open http://localhost:8000/')
     }
@@ -112,6 +146,7 @@
         return maps.find(function (m) { return m.id === select.value && m.threshold === thr })
       }
       const viewer = await setup(host, manifest, s.kind, current().sprite)
+      viewers[s.host] = viewer
       const label = function (m) {
         if (s.thresholdLabel) document.getElementById(s.thresholdLabel).textContent = m.threshold
       }

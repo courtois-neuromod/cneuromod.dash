@@ -22,51 +22,49 @@
 </header>
 <main>
 
-<section class="wrap hero">
-  <p class="eyebrow">Data quality</p>
-  <h1>See the signal, participant by participant.</h1>
-  <p class="lead">
-    Average temporal signal-to-noise ratio (tSNR) of the preprocessed fMRI runs, in MNI space. Click
-    anywhere on a map to move the crosshair and read the value at that voxel.
-  </p>
-</section>
-
-<section class="wrap section" id="tsnr">
-  <h2>tSNR explorer</h2>
-  <div class="card viewer-card">
-    <div class="controls">
-      <label>Map <select id="tsnr-select" aria-label="Choose the tSNR map"></select></label>
-      <label>Overlay opacity <input type="range" id="tsnr-opacity" min="0" max="1" step="0.05" value="1"></label>
-    </div>
-    <div class="bs" id="tsnr-viewer"></div>
-    <div class="fallback"><img src="img/tsnr_all.png" alt="Average tSNR across all datasets and participants, three orthogonal slices" loading="lazy"></div>
-    <p class="viewer-note">
-      Participants are averaged across the datasets they took part in; each dataset map pools its
-      participants. All maps share one colour scale (tSNR 0 to 50), so they can be compared.
-      The viewer needs JavaScript; the static image shows the all-datasets average.
-    </p>
+<section class="wrap section" id="maps">
+  <h1 class="sr-only">Data quality</h1>
+  <div class="tabs" role="tablist" aria-label="Data quality maps">
+    <button type="button" role="tab" id="tab-tsnr" aria-controls="panel-tsnr" aria-selected="true">tSNR</button>
+    <button type="button" role="tab" id="tab-coverage" aria-controls="panel-coverage" aria-selected="false" tabindex="-1">Coverage</button>
   </div>
-</section>
 
-<section class="wrap section" id="coverage">
-  <h2>Coverage</h2>
-  <p class="muted">Fraction of participants with tSNR above <span id="coverage-thr">30</span> at each voxel — a direct view of signal dropout. The paper shows both cut-offs: 30 and 10.</p>
-  <div class="card viewer-card">
-    <div class="controls">
-      <label>Dataset <select id="coverage-select" aria-label="Choose the coverage map"></select></label>
-      <fieldset class="segmented" id="coverage-threshold">
-        <legend>tSNR above</legend>
-        
-        <label><input type="radio" name="coverage-threshold" value="30" checked><span>30</span></label>
-        
-        <label><input type="radio" name="coverage-threshold" value="10"><span>10</span></label>
-        
-      </fieldset>
-      <label>Overlay opacity <input type="range" id="coverage-opacity" min="0" max="1" step="0.05" value="1"></label>
+  <div class="tabpanel" role="tabpanel" id="panel-tsnr" aria-labelledby="tab-tsnr">
+    <p class="tab-lead">Average temporal signal-to-noise ratio (tSNR) of the preprocessed fMRI runs, in MNI space. Click on the map to move the crosshair and read the value at that voxel.</p>
+    <div class="card viewer-card">
+      <div class="controls">
+        <label>Map <select id="tsnr-select" aria-label="Choose the tSNR map"></select></label>
+        <label>Overlay opacity <input type="range" id="tsnr-opacity" min="0" max="1" step="0.05" value="1"></label>
+      </div>
+      <div class="bs" id="tsnr-viewer"></div>
+      <div class="fallback"><img src="img/tsnr_all.png" alt="Average tSNR across all datasets and participants, three orthogonal slices" loading="lazy"></div>
+      <p class="viewer-note">
+        Participants are averaged across the datasets they took part in; each dataset map pools its
+        participants. All maps share one colour scale (tSNR 0 to 50), so they can be compared.
+        The viewer needs JavaScript; the static image shows the all-datasets average.
+      </p>
     </div>
-    <div class="bs" id="coverage-viewer"></div>
-    <div class="fallback"><img src="img/coverage_all.png" alt="Fraction of participants with usable tSNR, three orthogonal slices" loading="lazy"></div>
-    <p class="viewer-note"></p>
+  </div>
+
+  <div class="tabpanel" role="tabpanel" id="panel-coverage" aria-labelledby="tab-coverage">
+    <p class="tab-lead">Fraction of participants with tSNR above <span id="coverage-thr">30</span> at each voxel, a direct view of signal dropout. The paper shows both cut-offs: 30 and 10.</p>
+    <div class="card viewer-card">
+      <div class="controls">
+        <label>Dataset <select id="coverage-select" aria-label="Choose the coverage map"></select></label>
+        <fieldset class="segmented" id="coverage-threshold">
+          <legend>tSNR above</legend>
+          
+          <label><input type="radio" name="coverage-threshold" value="30" checked><span>30</span></label>
+          
+          <label><input type="radio" name="coverage-threshold" value="10"><span>10</span></label>
+          
+        </fieldset>
+        <label>Overlay opacity <input type="range" id="coverage-opacity" min="0" max="1" step="0.05" value="1"></label>
+      </div>
+      <div class="bs" id="coverage-viewer"></div>
+      <div class="fallback"><img src="img/coverage_all.png" alt="Fraction of participants with usable tSNR, three orthogonal slices" loading="lazy"></div>
+      <p class="viewer-note"></p>
+    </div>
   </div>
 </section>
 
@@ -78,21 +76,21 @@
       <img src="img/qa_figure.png" alt="Image quality across datasets" loading="lazy">
       <h3>Image quality across datasets</h3>
       <p>Motion and tSNR for every functional run, against crowdsourced MRIQC norms.</p>
-      <a class="textlink" href="https://paper.cneuromod.ca/technical_validation.html">Read the validation section →</a>
+      <a class="textlink" href="https://paper.cneuromod.ca/technical-validation/#fmri-data-quality">Read the validation section →</a>
     </li>
     
     <li class="card figure">
       <img src="img/connectome_figure.png" alt="Stable, state-dependent connectomes" loading="lazy">
       <h3>Stable, state-dependent connectomes</h3>
       <p>Functional connectomes are stable over years and shift with cognitive state.</p>
-      <a class="textlink" href="https://paper.cneuromod.ca/technical_validation.html">Read the validation section →</a>
+      <a class="textlink" href="https://paper.cneuromod.ca/technical-validation/#stability-and-state-dependence-of-fmri-measures">Read the validation section →</a>
     </li>
     
     <li class="card figure">
       <img src="img/fig_anat_stability.png" alt="Stability of brain structure" loading="lazy">
       <h3>Stability of brain structure</h3>
       <p>Grey matter volume across each participant&#39;s longitudinal sessions.</p>
-      <a class="textlink" href="https://paper.cneuromod.ca/technical_validation.html">Read the validation section →</a>
+      <a class="textlink" href="https://paper.cneuromod.ca/technical-validation/#stability-of-brain-structure">Read the validation section →</a>
     </li>
     
   </ul>
