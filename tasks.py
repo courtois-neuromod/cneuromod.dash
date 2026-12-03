@@ -130,10 +130,20 @@ def run(c, force=False):
     print("all analyses completed")
 
 
-@task(help={"port": "Port to serve on (default 8000)."})
+@task(help={"port": "Preferred port (default 8000); the next free one is used if busy."})
 def serve(c, port=8000):
-    """Serve output_data/site on http://localhost:PORT (the viewers do not work from file://)."""
-    c.run(f"python -m http.server -d {c.config.get('site_dir')} {port}", pty=False)
+    """Serve output_data/site over http (the viewers do not work from file://)."""
+    import socket
+
+    port = int(port)
+    for candidate in range(port, port + 50):
+        with socket.socket() as s:
+            if s.connect_ex(("127.0.0.1", candidate)) != 0:
+                break
+    else:
+        raise Exit(f"no free port in {port}-{port + 49}")
+    print(f"🌐 http://localhost:{candidate}/  (Ctrl-C to stop)")
+    c.run(f"python -m http.server -d {c.config.get('site_dir')} {candidate}", pty=False)
 
 
 @task
