@@ -16,6 +16,7 @@
   <div class="card viewer-card">
     <div class="controls">
       <label>Map <select id="tsnr-select" aria-label="Choose the tSNR map"></select></label>
+      <label>Overlay opacity <input type="range" id="tsnr-opacity" min="0" max="1" step="0.05" value="1"></label>
     </div>
     <div class="bs" id="tsnr-viewer"></div>
     <div class="fallback"><img src="img/tsnr_all.png" alt="Average tSNR across all datasets and participants, three orthogonal slices" loading="lazy"></div>
@@ -29,10 +30,17 @@
 
 <section class="wrap section" id="coverage">
   <h2>Coverage</h2>
-  <p class="muted">Fraction of participants with tSNR above {{ coverage_threshold }} at each voxel — a direct view of signal dropout.</p>
+  <p class="muted">Fraction of participants with tSNR above <span id="coverage-thr">{{ coverage_thresholds[0] }}</span> at each voxel — a direct view of signal dropout. The paper shows both cut-offs: {{ coverage_thresholds | join(" and ") }}.</p>
   <div class="card viewer-card">
     <div class="controls">
       <label>Dataset <select id="coverage-select" aria-label="Choose the coverage map"></select></label>
+      <fieldset class="segmented" id="coverage-threshold">
+        <legend>tSNR above</legend>
+        {% for t in coverage_thresholds %}
+        <label><input type="radio" name="coverage-threshold" value="{{ t }}"{% if loop.first %} checked{% endif %}><span>{{ t }}</span></label>
+        {% endfor %}
+      </fieldset>
+      <label>Overlay opacity <input type="range" id="coverage-opacity" min="0" max="1" step="0.05" value="1"></label>
     </div>
     <div class="bs" id="coverage-viewer"></div>
     <div class="fallback"><img src="img/coverage_all.png" alt="Fraction of participants with usable tSNR, three orthogonal slices" loading="lazy"></div>

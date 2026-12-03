@@ -30,7 +30,7 @@ upstream:
     source: ../cneuromod.all.qa_figures
     output_dir: source_data/qa_figures
     # Needs the run-tsnr-niftis change (output_data/tsnr_maps). Re-pin to main once merged.
-    ref: 204c12c   # branch tsnr-niftis (re-pin to main once merged)
+    ref: 5b5175a   # branch tsnr-niftis (re-pin to main once merged)
   anat_stability:
     url: https://github.com/courtois-neuromod/anat.stability_grey_matter
     source: ../cneuromod.paper/source_data/anat_stability

@@ -54,13 +54,18 @@ def _fit(img, bg, kind, scale):
 
 
 def _entry(name):
-    """(id, group, label) for a file stem like 'sub-01_avgtsnr' or 'friends_coverage'."""
-    base = name.rsplit("_", 1)[0]
+    """(id, kind, threshold, group, label) for a file stem like 'sub-01_avgtsnr' or
+    'friends_coverage_thr30' (coverage at tSNR > 30)."""
+    m = re.fullmatch(r"(.+)_coverage_thr(\d+)", name)
+    if m:
+        base, kind, threshold = m.group(1), "coverage", int(m.group(2))
+    else:
+        base, kind, threshold = name.rsplit("_", 1)[0], "tsnr", None
     if base == "all_datasets":
-        return base, "all", "All datasets"
+        return base, kind, threshold, "all", "All datasets"
     if base.startswith("sub-"):
-        return base, "subject", base
-    return base, "dataset", base
+        return base, kind, threshold, "subject", base
+    return base, kind, threshold, "dataset", base
 
 
 def build_sprites(nifti_dir, nilearn_dir, site_dir, tsnr, coverage):
@@ -83,8 +88,7 @@ def build_sprites(nifti_dir, nilearn_dir, site_dir, tsnr, coverage):
     maps, colormaps, start = [], {}, None
     for path in files:
         stem = path.name[: -len(".nii.gz")]
-        ident, group, label = _entry(stem)
-        kind = "coverage" if stem.endswith("_coverage") else "tsnr"
+        ident, kind, threshold, group, label = _entry(stem)
         viewer, background, colormap, overlay = _fit(nib.load(str(path)), bg, kind, scales[kind])
         if start is None:  # the same for every map: same grid, same background
             (out / "bg.png").write_bytes(background)
@@ -94,10 +98,11 @@ def build_sprites(nifti_dir, nilearn_dir, site_dir, tsnr, coverage):
             colormaps[kind] = f"sprites/cmap_{kind}.png"
         (out / f"{stem}.png").write_bytes(overlay)
         maps.append(
-            {"id": ident, "kind": kind, "group": group, "label": label,
-             "sprite": f"sprites/{stem}.png"}
+            {"id": ident, "kind": kind, "threshold": threshold, "group": group,
+             "label": label, "sprite": f"sprites/{stem}.png"}
         )
 
+    thresholds = sorted({m["threshold"] for m in maps if m["kind"] == "coverage"}, reverse=True)
     shape = reference.shape
     manifest = {
         "bg": "sprites/bg.png",
@@ -110,17 +115,19 @@ def build_sprites(nifti_dir, nilearn_dir, site_dir, tsnr, coverage):
             "tsnr": {"cmap": colormaps["tsnr"], "min": tsnr["vmin"], "max": tsnr["vmax"],
                      "unit": "tSNR"},
             "coverage": {"cmap": colormaps["coverage"], "min": coverage["vmin"],
-                         "max": coverage["vmax"], "unit": "fraction of subjects"},
+                         "max": coverage["vmax"], "unit": "fraction of subjects",
+                         # tSNR cut-offs the coverage maps exist at, strictest first.
+                         "thresholds": thresholds},
         },
         "maps": maps,
     }
     (site_dir / "data").mkdir(parents=True, exist_ok=True)
     (site_dir / "data" / "sprites.json").write_text(json.dumps(manifest, indent=1) + "\n")
-    _static_previews(nifti_dir, t1_path, site_dir, tsnr, coverage)
+    _static_previews(nifti_dir, t1_path, site_dir, tsnr, coverage, thresholds[0])
     print(f"💾 {len(maps)} sprites in {out}")
 
 
-def _static_previews(nifti_dir, t1_path, site_dir, tsnr, coverage):
+def _static_previews(nifti_dir, t1_path, site_dir, tsnr, coverage, coverage_threshold):
     """Small static PNGs: what the viewers fall back to without JavaScript."""
     import matplotlib
 
@@ -131,7 +138,8 @@ def _static_previews(nifti_dir, t1_path, site_dir, tsnr, coverage):
     img_dir.mkdir(parents=True, exist_ok=True)
     for stem, scale, cmap, name in (
         ("all_datasets_avgtsnr", tsnr, "inferno", "tsnr_all.png"),
-        ("all_datasets_coverage", coverage, "viridis", "coverage_all.png"),
+        (f"all_datasets_coverage_thr{coverage_threshold}", coverage, "viridis",
+         "coverage_all.png"),
     ):
         display = plotting.plot_stat_map(
             str(nifti_dir / f"{stem}.nii.gz"), bg_img=str(t1_path), display_mode="ortho",

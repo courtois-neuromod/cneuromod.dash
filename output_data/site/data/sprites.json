@@ -47,13 +47,18 @@
    "cmap": "sprites/cmap_coverage.png",
    "min": 0,
    "max": 1,
-   "unit": "fraction of subjects"
+   "unit": "fraction of subjects",
+   "thresholds": [
+    30,
+    10
+   ]
   }
  },
  "maps": [
   {
    "id": "all_datasets",
    "kind": "tsnr",
+   "threshold": null,
    "group": "all",
    "label": "All datasets",
    "sprite": "sprites/all_datasets_avgtsnr.png"
@@ -61,13 +66,23 @@
   {
    "id": "all_datasets",
    "kind": "coverage",
+   "threshold": 10,
    "group": "all",
    "label": "All datasets",
-   "sprite": "sprites/all_datasets_coverage.png"
+   "sprite": "sprites/all_datasets_coverage_thr10.png"
+  },
+  {
+   "id": "all_datasets",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "all",
+   "label": "All datasets",
+   "sprite": "sprites/all_datasets_coverage_thr30.png"
   },
   {
    "id": "floc",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "floc",
    "sprite": "sprites/floc_avgtsnr.png"
@@ -75,13 +90,23 @@
   {
    "id": "floc",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "floc",
-   "sprite": "sprites/floc_coverage.png"
+   "sprite": "sprites/floc_coverage_thr10.png"
+  },
+  {
+   "id": "floc",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "floc",
+   "sprite": "sprites/floc_coverage_thr30.png"
   },
   {
    "id": "friends",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "friends",
    "sprite": "sprites/friends_avgtsnr.png"
@@ -89,13 +114,23 @@
   {
    "id": "friends",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "friends",
-   "sprite": "sprites/friends_coverage.png"
+   "sprite": "sprites/friends_coverage_thr10.png"
+  },
+  {
+   "id": "friends",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "friends",
+   "sprite": "sprites/friends_coverage_thr30.png"
   },
   {
    "id": "gamepad",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "gamepad",
    "sprite": "sprites/gamepad_avgtsnr.png"
@@ -103,13 +138,23 @@
   {
    "id": "gamepad",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "gamepad",
-   "sprite": "sprites/gamepad_coverage.png"
+   "sprite": "sprites/gamepad_coverage_thr10.png"
+  },
+  {
+   "id": "gamepad",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "gamepad",
+   "sprite": "sprites/gamepad_coverage_thr30.png"
   },
   {
    "id": "harrypotter",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "harrypotter",
    "sprite": "sprites/harrypotter_avgtsnr.png"
@@ -117,13 +162,23 @@
   {
    "id": "harrypotter",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "harrypotter",
-   "sprite": "sprites/harrypotter_coverage.png"
+   "sprite": "sprites/harrypotter_coverage_thr10.png"
+  },
+  {
+   "id": "harrypotter",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "harrypotter",
+   "sprite": "sprites/harrypotter_coverage_thr30.png"
   },
   {
    "id": "hcptrt",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "hcptrt",
    "sprite": "sprites/hcptrt_avgtsnr.png"
@@ -131,13 +186,23 @@
   {
    "id": "hcptrt",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "hcptrt",
-   "sprite": "sprites/hcptrt_coverage.png"
+   "sprite": "sprites/hcptrt_coverage_thr10.png"
+  },
+  {
+   "id": "hcptrt",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "hcptrt",
+   "sprite": "sprites/hcptrt_coverage_thr30.png"
   },
   {
    "id": "langlocalizer",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "langlocalizer",
    "sprite": "sprites/langlocalizer_avgtsnr.png"
@@ -145,13 +210,23 @@
   {
    "id": "langlocalizer",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "langlocalizer",
-   "sprite": "sprites/langlocalizer_coverage.png"
+   "sprite": "sprites/langlocalizer_coverage_thr10.png"
+  },
+  {
+   "id": "langlocalizer",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "langlocalizer",
+   "sprite": "sprites/langlocalizer_coverage_thr30.png"
   },
   {
    "id": "mario3",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "mario3",
    "sprite": "sprites/mario3_avgtsnr.png"
@@ -159,13 +234,23 @@
   {
    "id": "mario3",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "mario3",
-   "sprite": "sprites/mario3_coverage.png"
+   "sprite": "sprites/mario3_coverage_thr10.png"
+  },
+  {
+   "id": "mario3",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "mario3",
+   "sprite": "sprites/mario3_coverage_thr30.png"
   },
   {
    "id": "mario",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "mario",
    "sprite": "sprites/mario_avgtsnr.png"
@@ -173,13 +258,23 @@
   {
    "id": "mario",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "mario",
-   "sprite": "sprites/mario_coverage.png"
+   "sprite": "sprites/mario_coverage_thr10.png"
+  },
+  {
+   "id": "mario",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "mario",
+   "sprite": "sprites/mario_coverage_thr30.png"
   },
   {
    "id": "mariostars",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "mariostars",
    "sprite": "sprites/mariostars_avgtsnr.png"
@@ -187,13 +282,23 @@
   {
    "id": "mariostars",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "mariostars",
-   "sprite": "sprites/mariostars_coverage.png"
+   "sprite": "sprites/mariostars_coverage_thr10.png"
+  },
+  {
+   "id": "mariostars",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "mariostars",
+   "sprite": "sprites/mariostars_coverage_thr30.png"
   },
   {
    "id": "movie10",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "movie10",
    "sprite": "sprites/movie10_avgtsnr.png"
@@ -201,13 +306,23 @@
   {
    "id": "movie10",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "movie10",
-   "sprite": "sprites/movie10_coverage.png"
+   "sprite": "sprites/movie10_coverage_thr10.png"
+  },
+  {
+   "id": "movie10",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "movie10",
+   "sprite": "sprites/movie10_coverage_thr30.png"
   },
   {
    "id": "mutemusic",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "mutemusic",
    "sprite": "sprites/mutemusic_avgtsnr.png"
@@ -215,13 +330,23 @@
   {
    "id": "mutemusic",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "mutemusic",
-   "sprite": "sprites/mutemusic_coverage.png"
+   "sprite": "sprites/mutemusic_coverage_thr10.png"
+  },
+  {
+   "id": "mutemusic",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "mutemusic",
+   "sprite": "sprites/mutemusic_coverage_thr30.png"
   },
   {
    "id": "narratives",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "narratives",
    "sprite": "sprites/narratives_avgtsnr.png"
@@ -229,13 +354,23 @@
   {
    "id": "narratives",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "narratives",
-   "sprite": "sprites/narratives_coverage.png"
+   "sprite": "sprites/narratives_coverage_thr10.png"
+  },
+  {
+   "id": "narratives",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "narratives",
+   "sprite": "sprites/narratives_coverage_thr30.png"
   },
   {
    "id": "ood",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "ood",
    "sprite": "sprites/ood_avgtsnr.png"
@@ -243,13 +378,23 @@
   {
    "id": "ood",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "ood",
-   "sprite": "sprites/ood_coverage.png"
+   "sprite": "sprites/ood_coverage_thr10.png"
+  },
+  {
+   "id": "ood",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "ood",
+   "sprite": "sprites/ood_coverage_thr30.png"
   },
   {
    "id": "petit-prince",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "petit-prince",
    "sprite": "sprites/petit-prince_avgtsnr.png"
@@ -257,13 +402,23 @@
   {
    "id": "petit-prince",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "petit-prince",
-   "sprite": "sprites/petit-prince_coverage.png"
+   "sprite": "sprites/petit-prince_coverage_thr10.png"
+  },
+  {
+   "id": "petit-prince",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "petit-prince",
+   "sprite": "sprites/petit-prince_coverage_thr30.png"
   },
   {
    "id": "retinotopy",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "retinotopy",
    "sprite": "sprites/retinotopy_avgtsnr.png"
@@ -271,13 +426,23 @@
   {
    "id": "retinotopy",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "retinotopy",
-   "sprite": "sprites/retinotopy_coverage.png"
+   "sprite": "sprites/retinotopy_coverage_thr10.png"
+  },
+  {
+   "id": "retinotopy",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "retinotopy",
+   "sprite": "sprites/retinotopy_coverage_thr30.png"
   },
   {
    "id": "shinobi",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "shinobi",
    "sprite": "sprites/shinobi_avgtsnr.png"
@@ -285,13 +450,23 @@
   {
    "id": "shinobi",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "shinobi",
-   "sprite": "sprites/shinobi_coverage.png"
+   "sprite": "sprites/shinobi_coverage_thr10.png"
+  },
+  {
+   "id": "shinobi",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "shinobi",
+   "sprite": "sprites/shinobi_coverage_thr30.png"
   },
   {
    "id": "sub-01",
    "kind": "tsnr",
+   "threshold": null,
    "group": "subject",
    "label": "sub-01",
    "sprite": "sprites/sub-01_avgtsnr.png"
@@ -299,6 +474,7 @@
   {
    "id": "sub-02",
    "kind": "tsnr",
+   "threshold": null,
    "group": "subject",
    "label": "sub-02",
    "sprite": "sprites/sub-02_avgtsnr.png"
@@ -306,6 +482,7 @@
   {
    "id": "sub-03",
    "kind": "tsnr",
+   "threshold": null,
    "group": "subject",
    "label": "sub-03",
    "sprite": "sprites/sub-03_avgtsnr.png"
@@ -313,6 +490,7 @@
   {
    "id": "sub-04",
    "kind": "tsnr",
+   "threshold": null,
    "group": "subject",
    "label": "sub-04",
    "sprite": "sprites/sub-04_avgtsnr.png"
@@ -320,6 +498,7 @@
   {
    "id": "sub-05",
    "kind": "tsnr",
+   "threshold": null,
    "group": "subject",
    "label": "sub-05",
    "sprite": "sprites/sub-05_avgtsnr.png"
@@ -327,6 +506,7 @@
   {
    "id": "sub-06",
    "kind": "tsnr",
+   "threshold": null,
    "group": "subject",
    "label": "sub-06",
    "sprite": "sprites/sub-06_avgtsnr.png"
@@ -334,6 +514,7 @@
   {
    "id": "things",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "things",
    "sprite": "sprites/things_avgtsnr.png"
@@ -341,13 +522,23 @@
   {
    "id": "things",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "things",
-   "sprite": "sprites/things_coverage.png"
+   "sprite": "sprites/things_coverage_thr10.png"
+  },
+  {
+   "id": "things",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "things",
+   "sprite": "sprites/things_coverage_thr30.png"
   },
   {
    "id": "triplets",
    "kind": "tsnr",
+   "threshold": null,
    "group": "dataset",
    "label": "triplets",
    "sprite": "sprites/triplets_avgtsnr.png"
@@ -355,9 +546,18 @@
   {
    "id": "triplets",
    "kind": "coverage",
+   "threshold": 10,
    "group": "dataset",
    "label": "triplets",
-   "sprite": "sprites/triplets_coverage.png"
+   "sprite": "sprites/triplets_coverage_thr10.png"
+  },
+  {
+   "id": "triplets",
+   "kind": "coverage",
+   "threshold": 30,
+   "group": "dataset",
+   "label": "triplets",
+   "sprite": "sprites/triplets_coverage_thr30.png"
   }
  ]
 }

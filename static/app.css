@@ -103,6 +103,16 @@ select {
 	background: #151a24; color: var(--text); border: 1px solid var(--line); border-radius: 10px;
 	padding: 0.5rem 0.8rem; font: inherit; font-size: 0.95rem; max-width: 100%;
 }
+input[type=range] { accent-color: var(--teal); width: 9rem; }
+.segmented { display: flex; align-items: center; gap: 0.5rem; border: 0; margin: 0; padding: 0; color: var(--muted); font-size: 0.9rem; }
+.segmented legend { float: left; margin-right: 0.5rem; padding: 0; }
+.segmented label { gap: 0; }
+.segmented input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.segmented span { display: inline-block; padding: 0.35rem 0.8rem; border: 1px solid var(--line); background: #151a24; color: var(--text); cursor: pointer; }
+.segmented label:first-of-type span { border-radius: 10px 0 0 10px; }
+.segmented label:last-of-type span { border-radius: 0 10px 10px 0; margin-left: -1px; }
+.segmented input:checked + span { background: var(--teal); color: #06231f; border-color: var(--teal); font-weight: 600; }
+.segmented input:focus-visible + span { outline: 2px solid var(--violet); outline-offset: 2px; }
 .bs { background: #000; border-radius: 10px; overflow: hidden; min-height: 120px; }
 .bs canvas { display: block; width: 100%; }
 .bs img.hidden { display: none; }

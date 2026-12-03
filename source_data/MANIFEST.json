@@ -10,8 +10,8 @@
     "origin": "https://github.com/courtois-neuromod/cneuromod.all.statistics"
   },
   "qa_figures": {
-    "ref": "204c12c",
-    "commit": "204c12c8ddb4fcd2b479db309c6d4383559eaab1",
+    "ref": "5b5175a",
+    "commit": "5b5175ad234578d8f18be8f3934e80500ed5f27b",
     "origin": "https://github.com/courtois-neuromod/cneuromod.all.qa_figures"
   },
   "anat_stability": {

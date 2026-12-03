@@ -20,7 +20,7 @@
     return img
   }
 
-  async function setup (host, manifest, kind, maps) {
+  async function setup (host, manifest, kind, sprite) {
     const scale = manifest.scales[kind]
     const canvas = document.createElement('canvas')
     canvas.id = host.id + '-canvas'
@@ -28,7 +28,7 @@
     const bg = makeImg(host, host.id + '-bg')
     const ov = makeImg(host, host.id + '-ov')
     const cm = makeImg(host, host.id + '-cm')
-    await Promise.all([loaded(bg, manifest.bg), loaded(cm, scale.cmap), loaded(ov, maps[0].sprite)])
+    await Promise.all([loaded(bg, manifest.bg), loaded(cm, scale.cmap), loaded(ov, sprite)])
 
     const brain = window.brainsprite({
       canvas: canvas.id,
@@ -48,14 +48,28 @@
       colorCrosshair: '#2dd4bf',
       smooth: true
     })
-    return async function show (sprite) {
-      await loaded(ov, sprite)
+    // brainsprite composites the overlay (at overlay.opacity) into its master canvas in
+    // init(), so both a new sprite and a new opacity need a re-init, not just a redraw.
+    function redraw () {
       brain.init()
       brain.drawAll()
     }
+    return {
+      show: async function (src) {
+        await loaded(ov, src)
+        redraw()
+      },
+      setOpacity: function (alpha) {
+        brain.overlay.opacity = alpha
+        redraw()
+      }
+    }
   }
 
+  // One option per map id (coverage maps exist once per threshold: list each dataset once).
   function fill (select, maps, groups) {
+    const seen = new Set()
+    maps = maps.filter(function (m) { return !seen.has(m.id) && seen.add(m.id) })
     groups.forEach(function (g) {
       const items = maps.filter(function (m) { return m.group === g.group })
       if (!items.length) return
@@ -63,7 +77,7 @@
       if (g.label) { parent.label = g.label; select.appendChild(parent) }
       items.forEach(function (m) {
         const o = document.createElement('option')
-        o.value = m.sprite
+        o.value = m.id
         o.textContent = m.label
         parent.appendChild(o)
       })
@@ -77,10 +91,11 @@
     const res = await fetch('data/sprites.json')
     const manifest = await res.json()
     const specs = [
-      { host: 'tsnr-viewer', select: 'tsnr-select', kind: 'tsnr',
+      { host: 'tsnr-viewer', select: 'tsnr-select', opacity: 'tsnr-opacity', kind: 'tsnr',
         groups: [{ group: 'all' }, { group: 'subject', label: 'Participants' },
           { group: 'dataset', label: 'Datasets' }] },
-      { host: 'coverage-viewer', select: 'coverage-select', kind: 'coverage',
+      { host: 'coverage-viewer', select: 'coverage-select', opacity: 'coverage-opacity',
+        kind: 'coverage', threshold: 'coverage-threshold', thresholdLabel: 'coverage-thr',
         groups: [{ group: 'all' }, { group: 'dataset', label: 'Datasets' }] }
     ]
     for (const s of specs) {
@@ -89,8 +104,28 @@
       const maps = manifest.maps.filter(function (m) { return m.kind === s.kind })
       const select = document.getElementById(s.select)
       fill(select, maps, s.groups)
-      const show = await setup(host, manifest, s.kind, [{ sprite: select.value }])
-      select.addEventListener('change', function () { show(select.value) })
+      const radios = s.threshold
+        ? Array.from(document.querySelectorAll('#' + s.threshold + ' input')) : []
+      const current = function () {
+        const checked = radios.find(function (r) { return r.checked })
+        const thr = checked ? Number(checked.value) : null
+        return maps.find(function (m) { return m.id === select.value && m.threshold === thr })
+      }
+      const viewer = await setup(host, manifest, s.kind, current().sprite)
+      const label = function (m) {
+        if (s.thresholdLabel) document.getElementById(s.thresholdLabel).textContent = m.threshold
+      }
+      label(current()) // the browser may restore a non-default radio on reload
+      const update = function () {
+        const m = current()
+        label(m)
+        viewer.show(m.sprite)
+      }
+      select.addEventListener('change', update)
+      radios.forEach(function (r) { r.addEventListener('change', update) })
+      const opacity = document.getElementById(s.opacity)
+      opacity.addEventListener('input', function () { viewer.setOpacity(Number(opacity.value)) })
+      if (Number(opacity.value) !== 1) viewer.setOpacity(Number(opacity.value)) // restored by the browser
     }
   }
 
