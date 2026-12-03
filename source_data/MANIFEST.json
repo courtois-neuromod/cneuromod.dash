@@ -19,6 +19,11 @@
     "commit": "2f095ff029bdd57588f0127a0e782a2d5bd62784",
     "origin": "https://github.com/courtois-neuromod/anat.stability_grey_matter"
   },
+  "paper": {
+    "ref": "a55b68c",
+    "commit": "a55b68ca760af5b44c69d05e833fd53bd6cd1530",
+    "origin": "https://github.com/courtois-neuromod/cneuromod.paper"
+  },
   "connectome_stats": {
     "ref": "1566b02",
     "commit": "1566b0275ef2ffa633575ce8f411b887df5bc037",

@@ -2,19 +2,39 @@
 {% block title %}Courtois NeuroMod{% endblock %}
 {% block main %}
 <section class="wrap hero">
-  <p class="eyebrow">Courtois NeuroMod</p>
-  <h1>Deep sampling meets cognitive breadth.</h1>
+  <p class="kicker">The CNeuroMod Dataset</p>
+  <h1>Deep sampling meets <em>cognitive breadth</em></h1>
+  <p class="papertitle">Intensive neuroimaging across diverse tasks to build omnimodal models
+    of individual brains and behaviour</p>
+  <ul class="authors" aria-label="Authors">
+    {%- for a in paper.authors %}
+    <li>{% if a.orcid %}<a href="https://orcid.org/{{ a.orcid }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif -%}
+      <sup>{{ a.affiliations | join(',') }}{% if a.equal %}*{% endif %}{% if a.corresponding %}†{% endif %}</sup></li>
+    {%- endfor %}
+  </ul>
+  <ol class="affils" aria-label="Affiliations">
+    {%- for aff in paper.affiliations %}
+    <li><sup>{{ loop.index }}</sup>{{ aff }}</li>
+    {%- endfor %}
+  </ol>
+  <p class="authornote"><sup>*</sup>Equal contribution · <sup>†</sup>Senior and corresponding author</p>
+  <ul class="logos" aria-label="Institutions">
+    {%- for l in paper.logos %}
+    <li><img src="logos/{{ l.file }}" alt="{{ l.alt }}" title="{{ l.alt }}" style="height: {{ l.height }}px" loading="lazy"></li>
+    {%- endfor %}
+  </ul>
+  <nav class="pills" aria-label="Resources">
+    <a class="pill" href="{{ links.paper }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a>
+    <a class="pill" href="{{ links.conp }}"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg>Data</a>
+    <a class="pill" href="{{ links.github }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>Code</a>
+    <a class="pill" href="{{ links.docs }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10.5 5 8 4.5 3 4.5v14c5 0 7.5.5 9 2 1.5-1.5 4-2 9-2v-14c-5 0-7.5.5-9 2zM12 6.5v14"/></svg>Docs</a>
+  </nav>
   <p class="lead">
     A dense fMRI resource that follows {{ h.n_subjects }} individuals through
     {{ h.n_datasets }} datasets spanning movies, stories, videogames, controlled tasks and functional
     localizers: hundreds of hours of brain recording per person, to train and test models of
     the individual brain.
   </p>
-  <div class="actions">
-    <a class="btn" href="validation.html">See data quality</a>
-    <a class="btn ghost" href="#datasets">Browse the datasets</a>
-    <a class="btn ghost" href="{{ links.docs }}">Read the docs</a>
-  </div>
   <ul class="stats">
     <li class="stat"><b>{{ h.n_datasets }}</b><span>datasets</span></li>
     <li class="stat"><b>{{ h.n_subjects }}</b><span>participants</span></li>

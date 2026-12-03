@@ -36,6 +36,12 @@ upstream:
     source: ../cneuromod.paper/source_data/anat_stability
     output_dir: source_data/anat_stability
     ref: 2f095ff   # same pin as the paper repo
+  paper:
+    # Author list and affiliations for the landing page (myst.yml).
+    url: https://github.com/courtois-neuromod/cneuromod.paper
+    source: ../cneuromod.paper
+    output_dir: source_data/paper
+    ref: a55b68c
   connectome_stats:
     url: https://github.com/courtois-neuromod/cneuromod.all.connectome_stats
     source: ../cneuromod.paper/source_data/connectome_stats

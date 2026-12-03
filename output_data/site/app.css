@@ -67,9 +67,42 @@ a:focus-visible, summary:focus-visible, select:focus-visible, button:focus-visib
 @media (max-width: 520px) { .links { gap: 0.9rem; } .links a { font-size: 0.88rem; } .bar { gap: 0.6rem; } }
 
 /* hero */
-.hero { padding-top: 4rem; padding-bottom: 2rem; }
-.hero h1 { background: linear-gradient(120deg, #fff 30%, var(--violet)); -webkit-background-clip: text; background-clip: text; color: transparent; max-width: 16ch; }
-.actions { display: flex; gap: 0.8rem; flex-wrap: wrap; margin: 1.5rem 0 1rem; }
+.hero { padding-top: 4rem; padding-bottom: 2rem; position: relative; text-align: center; }
+.hero::before { /* soft teal/violet glow behind the title */
+	content: ""; position: absolute; inset: 0 0 auto; height: 520px; z-index: -1; pointer-events: none;
+	background: radial-gradient(40% 55% at 35% 25%, rgba(45, 212, 191, 0.13), transparent 70%),
+	            radial-gradient(40% 55% at 65% 30%, rgba(167, 139, 250, 0.16), transparent 70%);
+}
+.hero .lead { margin: 2.2rem auto 0; }
+.hero .stats { text-align: left; }
+.kicker { display: inline-block; margin: 0 0 1rem; padding: 0.3rem 0.95rem; border-radius: 999px; font-weight: 600; font-size: 0.88rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--teal); background: rgba(45, 212, 191, 0.1); border: 1px solid rgba(45, 212, 191, 0.28); }
+.hero h1 { background: linear-gradient(120deg, #fff 30%, var(--violet)); -webkit-background-clip: text; background-clip: text; color: transparent; margin: 0 auto 0.35em; max-width: 20ch; }
+.hero h1 em { font-style: normal; background: linear-gradient(100deg, var(--teal), var(--violet)); -webkit-background-clip: text; background-clip: text; }
+.papertitle { color: #c3cddb; font-size: clamp(1.05rem, 2.2vw, 1.3rem); max-width: 46ch; margin: 0 auto 1.6rem; line-height: 1.45; }
+.authors { list-style: none; padding: 0; margin: 0 auto 0.9rem; max-width: 900px; font-size: 0.97rem; line-height: 1.9; }
+.authors li { display: inline; white-space: nowrap; }
+.authors li:not(:last-child)::after { content: " · "; color: #ffffff38; }
+.authors a { text-decoration: none; color: var(--text); border-bottom: 1px dotted transparent; transition: color 0.15s, border-color 0.15s; }
+.authors a:hover { color: var(--teal); border-bottom-color: var(--teal); }
+.authors sup, .affils sup, .authornote sup { color: var(--violet); font-size: 0.7em; margin-left: 1px; font-weight: 600; }
+.affils { list-style: none; padding: 0; margin: 0 auto 0.4rem; max-width: 920px; color: var(--muted); font-size: 0.84rem; line-height: 1.7; }
+.affils li { display: inline-block; margin: 0 0.55rem; }
+.affils sup { margin-right: 2px; }
+.authornote { color: var(--muted); font-size: 0.8rem; margin-bottom: 1.8rem; }
+.logos { list-style: none; padding: 0; margin: 0 auto 2rem; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1.2rem 1.6rem; }
+.logos img { display: block; width: auto; max-width: 190px; object-fit: contain; opacity: 0.72; transition: opacity 0.2s, transform 0.2s; }
+.logos li:hover img { opacity: 1; transform: translateY(-2px); }
+@media (max-width: 520px) { .logos img { zoom: 0.72; } .logos { gap: 1rem 1.4rem; } }
+.pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; margin: 0 0 0.5rem; }
+.pill {
+	display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.6rem 1.25rem 0.6rem 1rem; border-radius: 999px;
+	text-decoration: none; font-weight: 600; color: var(--text);
+	background: linear-gradient(var(--bg), var(--bg)) padding-box, linear-gradient(120deg, rgba(45, 212, 191, 0.45), rgba(167, 139, 250, 0.45)) border-box;
+	border: 1px solid transparent; transition: transform 0.15s, box-shadow 0.2s, background 0.2s;
+}
+.pill svg { width: 1.2em; height: 1.2em; fill: none; stroke: var(--teal); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.2s; }
+.pill:hover { transform: translateY(-2px); box-shadow: 0 6px 24px -8px rgba(167, 139, 250, 0.55); background: linear-gradient(#1a1f2e, #1a1f2e) padding-box, linear-gradient(120deg, var(--teal), var(--violet)) border-box; }
+.pill:hover svg { stroke: var(--violet); }
 .stats { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; }
 .stat { display: flex; flex-direction: column; }
 .stat b { font-size: 2.4rem; letter-spacing: -0.03em; line-height: 1.1; color: var(--teal); font-variant-numeric: tabular-nums; }

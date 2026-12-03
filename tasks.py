@@ -110,7 +110,8 @@ def run_site(c):
 
     build_site(
         Path(c.config.get("site_dir")),
-        {name: _src(c, name) for name in ("qa_figures", "connectome_stats", "anat_stability")},
+        {name: _src(c, name)
+         for name in ("qa_figures", "connectome_stats", "anat_stability", "paper")},
     )
 
 
