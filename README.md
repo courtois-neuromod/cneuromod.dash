@@ -16,5 +16,7 @@ Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
 (tSNR NIfTIs from `invoke run-tsnr-niftis`), plus the figure sources for the validation cards.
 No number is typed into a template. Bump a pin deliberately, re-run, commit `output_data/site`.
 
+Sprites, colour scaling and PNG encoding come from the brainsprite Python library (`viewer_substitute.fit`).
+
 Dark theme and tokens ported from kitsumail.ai; Inter Variable is self-hosted (OFL, see
 `static/inter-LICENSE.txt`); `static/brainsprite.js` is vendored from brainsprite 0.15.1, `main` (MIT).

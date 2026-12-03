@@ -23,6 +23,15 @@ wheels = [
 ]
 
 [[package]]
+name = "brainsprite"
+version = "0.15.1"
+source = { git = "https://github.com/brainsprite/brainsprite?rev=8b1c6c4#8b1c6c4605eca1a01e0fa9cac80a2bc3d87bcd0a" }
+dependencies = [
+    { name = "nilearn", extra = ["plotting"] },
+    { name = "tempita" },
+]
+
+[[package]]
 name = "certifi"
 version = "2026.11.20"
 source = { registry = "https://pypi.org/simple" }
@@ -103,6 +112,7 @@ version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "airoh" },
+    { name = "brainsprite" },
     { name = "invoke" },
     { name = "jinja2" },
     { name = "matplotlib" },
@@ -118,6 +128,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "airoh", specifier = ">=0.5.0" },
+    { name = "brainsprite", git = "https://github.com/brainsprite/brainsprite?rev=8b1c6c4" },
     { name = "invoke" },
     { name = "jinja2" },
     { name = "matplotlib", specifier = ">=3.5" },
@@ -455,6 +466,11 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/9e/4f/6d93620cf4c7f642a8fb85fef8b6e30a24764ef99774026550291dea6fdd/nilearn-0.14.1-py3-none-any.whl", hash = "sha256:725206484e9fb3f6691f9c2d20204a068759d5072f12055324702ee0cb2bbe8a", size = 11509444, upload-time = "2026-09-04T08:10:39.24Z" },
 ]
 
+[package.optional-dependencies]
+plotting = [
+    { name = "matplotlib" },
+]
+
 [[package]]
 name = "numpy"
 version = "2.4.6"
@@ -774,6 +790,15 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/91/4c/075e4f66471bac101141ac739e9e135549be1bae584571bd03a530c056e1/scipy-1.18.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:d2924a03db38dc2e848bca2fe9f077dafb891480b91a00a0963a8cf86dfc31c1", size = 37480330, upload-time = "2026-08-21T23:24:19.608Z" },
     { url = "https://files.pythonhosted.org/packages/39/e7/979fd14e75008623df31ba70d6bb144700f68feadcea042021c06a05bf82/scipy-1.18.1-cp312-cp312-win_amd64.whl", hash = "sha256:5e4d44984abc0020154ea81b247adeddcc3ac5527b975ff798bd1ba0adc513c2", size = 36658278, upload-time = "2026-08-21T23:24:25.463Z" },
     { url = "https://files.pythonhosted.org/packages/c7/0b/e1525354ff9d7d5feb6d1b31af6d14072e5c91e9607b421fa1ec889660b3/scipy-1.18.1-cp312-cp312-win_arm64.whl", hash = "sha256:d65d448389b8436493abcf629cc94ad0cf32aecaf06e1acca1de53cc795f2f12", size = 24400588, upload-time = "2026-08-21T23:24:30.579Z" },
+]
+
+[[package]]
+name = "tempita"
+version = "0.6.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/74/d5/ad8a832e120cb9b743f175b80368b457a1078cd65bd9b8578aca5ddb1bd2/tempita-0.6.0.tar.gz", hash = "sha256:76e15de0137e5011c22949cc15a5161f623fe6a31655751c6d765db6bbac27b6", size = 19205, upload-time = "2024-11-12T21:55:45.424Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/23/05/346f980c4e643f04ec3630c20d8169ffbea5137f6dcf7619d7349f7f9401/Tempita-0.6.0-py3-none-any.whl", hash = "sha256:696160ba5302b344934558d9d4c94a7b9778b7641612f4e20d62fcac4d7a02c9", size = 13752, upload-time = "2024-11-12T21:55:43.827Z" },
 ]
 
 [[package]]

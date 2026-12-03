@@ -63,7 +63,7 @@ def build_site(site_dir, upstream_dirs, release_tag=None):
         "h": headline,
         "links": LINKS,
         "release_tag": tag,
-        "maturity_legend": [(k, f"{e} {l}") for k, (e, l) in MATURITY.items()],
+        "maturity_legend": [(k, f"{e} {name}") for k, (e, name) in MATURITY.items()],
         "tsnr_max": sprites["scales"]["tsnr"]["max"],
         "coverage_threshold": 10,
         "figures": figures,
