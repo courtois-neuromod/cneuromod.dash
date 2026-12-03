@@ -142,7 +142,7 @@ def serve(c, port=8000):
                 break
     else:
         raise Exit(f"no free port in {port}-{port + 49}")
-    print(f"🌐 http://localhost:{candidate}/  (Ctrl-C to stop)")
+    print(f"🌐 http://localhost:{candidate}/  (Ctrl-C to stop)", flush=True)
     c.run(f"python -m http.server -d {c.config.get('site_dir')} {candidate}", pty=False)
 
 
