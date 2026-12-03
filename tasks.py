@@ -130,6 +130,12 @@ def run(c, force=False):
     print("all analyses completed")
 
 
+@task(help={"port": "Port to serve on (default 8000)."})
+def serve(c, port=8000):
+    """Serve output_data/site on http://localhost:PORT (the viewers do not work from file://)."""
+    c.run(f"python -m http.server -d {c.config.get('site_dir')} {port}", pty=False)
+
+
 @task
 def verify(c):
     """Check the generated site: headline matches the tables, no third-party loads."""

@@ -71,6 +71,9 @@
   }
 
   async function main () {
+    if (location.protocol === 'file:') {
+      throw new Error('The viewers need http: run `invoke serve` and open http://localhost:8000/')
+    }
     const res = await fetch('data/sprites.json')
     const manifest = await res.json()
     const specs = [
@@ -94,5 +97,8 @@
   main().catch(function (err) {
     console.error(err)
     document.documentElement.classList.remove('js') // show the static previews
+    document.querySelectorAll('.viewer-note').forEach(function (n) {
+      n.textContent = String(err.message || err)
+    })
   })
 })()

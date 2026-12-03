@@ -8,7 +8,7 @@ uv sync
 uv run invoke fetch          # clone pinned upstreams into source_data/, fetch the MNI template
 uv run invoke run --force    # headline -> sprites -> site (output_data/site, committed)
 uv run invoke verify         # numbers match the tables; no third-party asset loads
-python -m http.server -d output_data/site
+uv run invoke serve          # http://localhost:8000 (the viewers do not work from file://)
 ```
 
 Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
