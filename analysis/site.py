@@ -1,0 +1,76 @@
+"""Render templates/ with Jinja2 into the site directory and copy static assets."""
+
+import json
+import shutil
+from pathlib import Path
+
+from jinja2 import Environment, FileSystemLoader, StrictUndefined
+
+from .headline import MATURITY
+
+ROOT = Path(__file__).resolve().parent.parent
+LINKS = {
+    "docs": "https://docs.cneuromod.ca",
+    "access": "https://docs.cneuromod.ca/ACCESS.html",
+    "paper": "https://paper.cneuromod.ca",
+    "paper_repo": "https://github.com/courtois-neuromod/cneuromod.paper",
+    "stats": "https://stats.cneuromod.ca",
+    "github": "https://github.com/courtois-neuromod",
+    "cneuromod_all": "https://github.com/courtois-neuromod/cneuromod.all",
+    "conp": "https://portal.conp.ca/dataset?id=projects/cneuromod",
+    "zenodo": "https://doi.org/10.5281/zenodo.8256585",
+    "airoh": "https://github.com/airoh-pipeline/airoh",
+}
+# (upstream, path inside it, served name, title, text)
+FIGURES = [
+    ("qa_figures", "output_data/qa_figure.png", "qa_figure.png",
+     "Image quality across datasets",
+     "Motion and tSNR for every functional run, against crowdsourced MRIQC norms."),
+    ("connectome_stats", "output_data/connectome_figure.png", "connectome_figure.png",
+     "Stable, state-dependent connectomes",
+     "Functional connectomes are stable over years and shift with cognitive state."),
+    ("anat_stability", "output_data/fig_anat_stability.png", "fig_anat_stability.png",
+     "Stability of brain structure",
+     "Grey matter volume across each participant's longitudinal sessions."),
+]
+
+
+def build_site(site_dir, upstream_dirs, release_tag=None):
+    site_dir = Path(site_dir)
+    headline = json.loads((site_dir / "data" / "headline.json").read_text())
+    sprites = json.loads((site_dir / "data" / "sprites.json").read_text())
+
+    for name in ("app.css", "viewer.js", "brainsprite.js", "inter-variable.woff2",
+                 "inter-LICENSE.txt"):
+        shutil.copy(ROOT / "static" / name, site_dir / name)
+
+    figures = []
+    (site_dir / "img").mkdir(exist_ok=True)
+    for upstream, rel, served, title, text in FIGURES:
+        src = Path(upstream_dirs[upstream]) / rel
+        if not src.exists():
+            print(f"⚠️  {src} missing, skipping figure card")
+            continue
+        shutil.copy(src, site_dir / "img" / served)
+        figures.append({"file": served, "title": title, "text": text})
+
+    env = Environment(loader=FileSystemLoader(ROOT / "templates"), undefined=StrictUndefined,
+                      autoescape=True)
+    manifest = ROOT / "source_data" / "MANIFEST.json"
+    tag = release_tag or (json.loads(manifest.read_text()).get("release_tag")
+                          if manifest.exists() else "")
+    context = {
+        "h": headline,
+        "links": LINKS,
+        "release_tag": tag,
+        "maturity_legend": [(k, f"{e} {l}") for k, (e, l) in MATURITY.items()],
+        "tsnr_max": sprites["scales"]["tsnr"]["max"],
+        "coverage_threshold": 10,
+        "figures": figures,
+    }
+    for page in ("index", "validation"):
+        html = env.get_template(f"{page}.html").render(page=page, **context)
+        (site_dir / f"{page}.html").write_text(html)
+    (site_dir / ".nojekyll").write_text("")
+    (site_dir / "CNAME").write_text("dash.cneuromod.ca\n")
+    print(f"💾 site in {site_dir}")

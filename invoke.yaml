@@ -1,0 +1,54 @@
+# invoke.yaml
+
+source_data_dir: source_data
+output_data_dir: output_data
+site_dir: output_data/site
+
+# Release the numbers and viewers describe.
+release_tag: "2026.12"
+
+# Upstream inputs. `fetch` clones each at the pinned commit (from `source` when a local
+# checkout exists, else from `url`) and records what it got in source_data/MANIFEST.json.
+# Bump a pin deliberately, then `invoke run --force` and commit output_data/site.
+upstream:
+  cneuromod_all:
+    url: https://github.com/courtois-neuromod/cneuromod.all
+    # The paper's submodule checkout has the release commit; ~/git/cneuromod.all may lag.
+    source: ../cneuromod.paper/source_data/cneuromod.all
+    output_dir: source_data/cneuromod.all
+    ref: c7836cd   # release tag 2026.12
+    # Subdataset metadata (dataset_info.yaml) only exists in a populated checkout, so link it
+    # (and check it sits at `ref`) instead of cloning.
+    link: true
+  statistics:
+    url: https://github.com/courtois-neuromod/cneuromod.all.statistics
+    source: ../cneuromod.all.statistics
+    output_dir: source_data/statistics
+    ref: 3fb6d56   # same pin as the paper repo
+  qa_figures:
+    url: https://github.com/courtois-neuromod/cneuromod.all.qa_figures
+    source: ../cneuromod.all.qa_figures
+    output_dir: source_data/qa_figures
+    # Needs the run-tsnr-niftis change (output_data/tsnr_maps). Re-pin to main once merged.
+    ref: 204c12c   # branch tsnr-niftis (re-pin to main once merged)
+  anat_stability:
+    url: https://github.com/courtois-neuromod/anat.stability_grey_matter
+    source: ../cneuromod.paper/source_data/anat_stability
+    output_dir: source_data/anat_stability
+    ref: 2f095ff   # same pin as the paper repo
+  connectome_stats:
+    url: https://github.com/courtois-neuromod/cneuromod.all.connectome_stats
+    source: ../cneuromod.paper/source_data/connectome_stats
+    output_dir: source_data/connectome_stats
+    ref: 1566b02   # same pin as the paper repo
+
+# Shared colour scales (fixed across subjects/datasets so maps are comparable).
+tsnr:
+  vmin: 0
+  vmax: 50
+  threshold: 0.5
+coverage:
+  vmin: 0
+  vmax: 1
+  threshold: 0.01
+

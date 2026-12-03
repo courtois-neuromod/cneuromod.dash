@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.pyc
+.ruff_cache/
+source_data/*
+!source_data/MANIFEST.json
+!source_data/.gitkeep

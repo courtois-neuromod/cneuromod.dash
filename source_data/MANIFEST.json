@@ -1,0 +1,28 @@
+{
+  "cneuromod_all": {
+    "ref": "c7836cd",
+    "commit": "c7836cd0340c47967351fa32c26bffe2b26cef02",
+    "origin": "https://github.com/courtois-neuromod/cneuromod.all"
+  },
+  "statistics": {
+    "ref": "3fb6d56",
+    "commit": "3fb6d567aa8fba27e0e4a1993eca1c44f1193f71",
+    "origin": "https://github.com/courtois-neuromod/cneuromod.all.statistics"
+  },
+  "qa_figures": {
+    "ref": "204c12c",
+    "commit": "204c12c8ddb4fcd2b479db309c6d4383559eaab1",
+    "origin": "https://github.com/courtois-neuromod/cneuromod.all.qa_figures"
+  },
+  "anat_stability": {
+    "ref": "2f095ff",
+    "commit": "2f095ff029bdd57588f0127a0e782a2d5bd62784",
+    "origin": "https://github.com/courtois-neuromod/anat.stability_grey_matter"
+  },
+  "connectome_stats": {
+    "ref": "1566b02",
+    "commit": "1566b0275ef2ffa633575ce8f411b887df5bc037",
+    "origin": "https://github.com/courtois-neuromod/cneuromod.all.connectome_stats"
+  },
+  "release_tag": "2026.12"
+}

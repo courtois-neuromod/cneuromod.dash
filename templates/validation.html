@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}Data quality · CNeuroMod{% endblock %}
+{% block description %}Temporal signal-to-noise maps of the CNeuroMod fMRI data, per participant and per dataset.{% endblock %}
+{% block main %}
+<section class="wrap hero">
+  <p class="eyebrow">Data quality</p>
+  <h1>See the signal, participant by participant.</h1>
+  <p class="lead">
+    Average temporal signal-to-noise ratio (tSNR) of the preprocessed fMRI runs, in MNI space. Click
+    anywhere on a map to move the crosshair and read the value at that voxel.
+  </p>
+</section>
+
+<section class="wrap section" id="tsnr">
+  <h2>tSNR explorer</h2>
+  <div class="card viewer-card">
+    <div class="controls">
+      <label>Map <select id="tsnr-select" aria-label="Choose the tSNR map"></select></label>
+    </div>
+    <div class="bs" id="tsnr-viewer"></div>
+    <div class="fallback"><img src="img/tsnr_all.png" alt="Average tSNR across all datasets and participants, three orthogonal slices" loading="lazy"></div>
+    <p class="viewer-note">
+      Participants are averaged across the datasets they took part in; each dataset map pools its
+      participants. All maps share one colour scale (tSNR 0 to {{ tsnr_max }}), so they can be compared.
+      The viewer needs JavaScript; the static image shows the all-datasets average.
+    </p>
+  </div>
+</section>
+
+<section class="wrap section" id="coverage">
+  <h2>Coverage</h2>
+  <p class="muted">Fraction of participants with tSNR above {{ coverage_threshold }} at each voxel — a direct view of signal dropout.</p>
+  <div class="card viewer-card">
+    <div class="controls">
+      <label>Dataset <select id="coverage-select" aria-label="Choose the coverage map"></select></label>
+    </div>
+    <div class="bs" id="coverage-viewer"></div>
+    <div class="fallback"><img src="img/coverage_all.png" alt="Fraction of participants with usable tSNR, three orthogonal slices" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="wrap section" id="figures">
+  <h2>More validation, in the paper</h2>
+  <ul class="figures">
+    {% for f in figures %}
+    <li class="card figure">
+      <img src="img/{{ f.file }}" alt="{{ f.title }}" loading="lazy">
+      <h3>{{ f.title }}</h3>
+      <p>{{ f.text }}</p>
+      <a class="textlink" href="{{ links.paper }}/technical_validation.html">Read the validation section →</a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="brainsprite.js"></script>
+<script src="viewer.js"></script>
+{% endblock %}

@@ -1,0 +1,302 @@
+{
+  "n_datasets": 23,
+  "n_subjects": 6,
+  "fmri_per_subject_h": 183,
+  "fmri_total_h": 953,
+  "physiology_total_h": 2135,
+  "physiology_h": {
+    "ECG": 470,
+    "respiration": 535,
+    "plethysmograph": 491,
+    "electrodermal activity": 504,
+    "eye tracking": 136
+  },
+  "subjects": [
+    "sub-01",
+    "sub-02",
+    "sub-03",
+    "sub-04",
+    "sub-05",
+    "sub-06"
+  ],
+  "categories": [
+    {
+      "name": "Movies",
+      "emoji": "\ud83c\udf7f",
+      "color": "#2dd4bf",
+      "datasets": [
+        {
+          "name": "friends",
+          "category": "Movies",
+          "level": "stable",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "Heavily reused (Algonauts 2025 and follow-ups); validated by the common QC metrics only",
+          "fmri_h": 61.9,
+          "blurb": "About ten hours of fMRI per subject watching seasons 1 to 6 of the sitcom Friends.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/friends.html"
+        },
+        {
+          "name": "movie10",
+          "category": "Movies",
+          "level": "stable",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "Heavily reused (Algonauts 2025 and follow-ups); validated by the common QC metrics only",
+          "fmri_h": 10.3,
+          "blurb": "Neuroimaging collected while participants watched ten feature films, several of them repeated.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/movie10.html"
+        },
+        {
+          "name": "ood",
+          "category": "Movies",
+          "level": "stable",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "Held-out test set of the Algonauts 2025 challenge (out-of-distribution phase), still the active test set of the benchmark on Codabench; validated by the common QC metrics only",
+          "fmri_h": 2.0,
+          "blurb": "Out-of-distribution films and TV excerpts, held out to test how brain encoding models generalize.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/ood.html"
+        }
+      ]
+    },
+    {
+      "name": "Stories",
+      "emoji": "\ud83d\udcac",
+      "color": "#a78bfa",
+      "datasets": [
+        {
+          "name": "harrypotter",
+          "category": "Stories",
+          "level": "beta",
+          "badge": "\ud83d\udfe1 Beta",
+          "note": "",
+          "fmri_h": 1.4,
+          "blurb": "Word-by-word in-scanner reading of chapter 9 of Harry Potter and the Philosopher's Stone.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/harrypotter.html"
+        },
+        {
+          "name": "narratives",
+          "category": "Stories",
+          "level": "alpha",
+          "badge": "\ud83d\udfe0 Alpha",
+          "note": "",
+          "fmri_h": 9.7,
+          "blurb": "Listening to spoken stories, each followed by in-scanner free recall and recency judgments.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/narratives.html"
+        },
+        {
+          "name": "petit-prince",
+          "category": "Stories",
+          "level": "beta",
+          "badge": "\ud83d\udfe1 Beta",
+          "note": "",
+          "fmri_h": 3.2,
+          "blurb": "The full Le Petit Prince audiobook, heard once in French and once in English, using the stimuli of the Individual Brain Charting project.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/petit-prince.html"
+        }
+      ]
+    },
+    {
+      "name": "Videogames",
+      "emoji": "\ud83d\udc7e",
+      "color": "#f59e0b",
+      "datasets": [
+        {
+          "name": "mario",
+          "category": "Videogames",
+          "level": "stable",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "Reused in several papers beyond its own data paper",
+          "fmri_h": 18.4,
+          "blurb": "In-scanner gameplay of Super Mario Bros. (1985) across a discovery phase and a longer practice phase.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/mario.html"
+        },
+        {
+          "name": "mario3",
+          "category": "Videogames",
+          "level": "alpha",
+          "badge": "\ud83d\udfe0 Alpha",
+          "note": "",
+          "fmri_h": 9.9,
+          "blurb": "In-scanner gameplay of Super Mario Bros. 3, with frame-accurate replay files for every play.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/mario3.html"
+        },
+        {
+          "name": "mario_eeg",
+          "category": "Videogames",
+          "level": "alpha",
+          "badge": "\ud83d\udfe0 Alpha",
+          "note": "",
+          "fmri_h": 0.0,
+          "blurb": "Electroencephalography recorded outside the scanner while participants played Super Mario Bros.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/mario_eeg.html"
+        },
+        {
+          "name": "mariostars",
+          "category": "Videogames",
+          "level": "alpha",
+          "badge": "\ud83d\udfe0 Alpha",
+          "note": "",
+          "fmri_h": 6.9,
+          "blurb": "In-scanner gameplay of the Super Mario All-Stars remake of the original Super Mario Bros. levels.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/mariostars.html"
+        },
+        {
+          "name": "shinobi",
+          "category": "Videogames",
+          "level": "stable",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "",
+          "fmri_h": 10.4,
+          "blurb": "About ten hours of fMRI per subject playing the game Shinobi III: Return of the Ninja Master.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/shinobi.html"
+        }
+      ]
+    },
+    {
+      "name": "Taskscapes",
+      "emoji": "\ud83d\udd2c",
+      "color": "#60a5fa",
+      "datasets": [
+        {
+          "name": "emotion-videos",
+          "category": "Taskscapes",
+          "level": "alpha",
+          "badge": "\ud83d\udfe0 Alpha",
+          "note": "",
+          "fmri_h": 5.2,
+          "blurb": "Short silent video clips selected to evoke emotion, with concurrent cardiac, respiratory, electrodermal and eye-tracking recordings.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/emotion-videos.html"
+        },
+        {
+          "name": "multfs",
+          "category": "Taskscapes",
+          "level": "beta",
+          "badge": "\ud83d\udfe1 Beta",
+          "note": "",
+          "fmri_h": 5.0,
+          "blurb": "Visual working-memory task quizzing combinations of stimulus features across a range of difficulty levels.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/multfs.html"
+        },
+        {
+          "name": "mutemusic",
+          "category": "Taskscapes",
+          "level": "beta",
+          "badge": "\ud83d\udfe1 Beta",
+          "note": "",
+          "fmri_h": 3.3,
+          "blurb": "Listening to familiar and unfamiliar music with silent gaps, to study auditory imagery.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/mutemusic.html"
+        },
+        {
+          "name": "things",
+          "category": "Taskscapes",
+          "level": "stable",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "",
+          "fmri_h": 16.4,
+          "blurb": "Roughly 4000 images from 720 THINGS categories, each shown three times per subject.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/things.html"
+        },
+        {
+          "name": "triplets",
+          "category": "Taskscapes",
+          "level": "alpha",
+          "badge": "\ud83d\udfe0 Alpha",
+          "note": "",
+          "fmri_h": 7.8,
+          "blurb": "Word triplets in which participants pick the semantic odd one out.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/triplets.html"
+        }
+      ]
+    },
+    {
+      "name": "Functional localizers",
+      "emoji": "\ud83e\udded",
+      "color": "#f472b6",
+      "datasets": [
+        {
+          "name": "floc",
+          "category": "Functional localizers",
+          "level": "stable",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "",
+          "fmri_h": 0.8,
+          "blurb": "Functional localizer mapping category-sensitive visual regions from five classes of visual stimuli.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/floc.html"
+        },
+        {
+          "name": "hcptrt",
+          "category": "Functional localizers",
+          "level": "stable",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "",
+          "fmri_h": 7.3,
+          "blurb": "Fifteen repetitions of the full Human Connectome Project task battery, covering seven cognitive domains plus resting state.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/hcptrt.html"
+        },
+        {
+          "name": "langlocalizer",
+          "category": "Functional localizers",
+          "level": "beta",
+          "badge": "\ud83d\udfe1 Beta",
+          "note": "",
+          "fmri_h": 1.1,
+          "blurb": "Language localizer contrasting sentences with degraded controls to map language-selective cortex.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/langlocalizer.html"
+        },
+        {
+          "name": "retinotopy",
+          "category": "Functional localizers",
+          "level": "stable",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "",
+          "fmri_h": 1.4,
+          "blurb": "Retinotopic mapping of visual cortex from travelling-wave and bar-aperture stimuli.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/retinotopy.html"
+        }
+      ]
+    },
+    {
+      "name": "Others",
+      "emoji": "\ud83e\uddf0",
+      "color": "#94a3b8",
+      "datasets": [
+        {
+          "name": "anat",
+          "category": "Others",
+          "level": "reference",
+          "badge": "\ud83c\udfc6 Reference",
+          "note": "Used implicitly by every derivative",
+          "fmri_h": 0.0,
+          "blurb": "Longitudinal anatomical images of the brain and upper spinal cord, acquired about four times a year since 2018.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/anat.html"
+        },
+        {
+          "name": "gamepad",
+          "category": "Others",
+          "level": "stable",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "",
+          "fmri_h": 0.7,
+          "blurb": "Cued button-press task validating the CNeuroMod MRI-compatible videogame controller against a commercial gamepad.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/gamepad.html"
+        },
+        {
+          "name": "hearing",
+          "category": "Others",
+          "level": "stable",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "",
+          "fmri_h": 0.0,
+          "blurb": "Clinical audiology tests administered around MRI sessions to track the participants' hearing over the project.",
+          "docs_url": "https://docs.cneuromod.ca/datasets/hearing.html"
+        }
+      ]
+    }
+  ],
+  "maturity_counts": {
+    "reference": 1,
+    "stable": 11,
+    "beta": 5,
+    "alpha": 6
+  }
+}

@@ -1,0 +1,20 @@
+# cneuromod.dash
+
+Source of [dash.cneuromod.ca](https://dash.cneuromod.ca): a landing hub for Courtois NeuroMod with
+live headline numbers, the datasets by cognitive category, and brainsprite tSNR/coverage viewers.
+
+```bash
+uv sync
+uv run invoke fetch          # clone pinned upstreams into source_data/, fetch the MNI template
+uv run invoke run --force    # headline -> sprites -> site (output_data/site, committed)
+uv run invoke verify         # numbers match the tables; no third-party asset loads
+python -m http.server -d output_data/site
+```
+
+Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
+`cneuromod.all` (release 2026.12), `cneuromod.all.statistics` (numbers), `cneuromod.all.qa_figures`
+(tSNR NIfTIs from `invoke run-tsnr-niftis`), plus the figure sources for the validation cards.
+No number is typed into a template. Bump a pin deliberately, re-run, commit `output_data/site`.
+
+Dark theme and tokens ported from kitsumail.ai; Inter Variable is self-hosted (OFL, see
+`static/inter-LICENSE.txt`); `static/brainsprite.js` is vendored from brainsprite (MIT).

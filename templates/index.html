@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block title %}Courtois NeuroMod{% endblock %}
+{% block main %}
+<section class="wrap hero">
+  <p class="eyebrow">Courtois NeuroMod</p>
+  <h1>Deep sampling meets cognitive breadth.</h1>
+  <p class="lead">
+    A dense fMRI resource that follows {{ h.n_subjects }} individuals through
+    {{ h.n_datasets }} datasets spanning movies, stories, videogames, controlled tasks and functional
+    localizers: hundreds of hours of brain recording per person, to train and test models of
+    the individual brain.
+  </p>
+  <div class="actions">
+    <a class="btn" href="validation.html">See data quality</a>
+    <a class="btn ghost" href="#datasets">Browse the datasets</a>
+    <a class="btn ghost" href="{{ links.docs }}">Read the docs</a>
+  </div>
+  <ul class="stats">
+    <li class="stat"><b>{{ h.n_datasets }}</b><span>datasets</span></li>
+    <li class="stat"><b>{{ h.n_subjects }}</b><span>participants</span></li>
+    <li class="stat"><b>{{ '{:,}'.format(h.fmri_per_subject_h) }} h</b><span>of fMRI per participant</span></li>
+    <li class="stat"><b>{{ '{:,}'.format(h.fmri_total_h) }} h</b><span>of fMRI in total</span></li>
+    <li class="stat"><b>{{ '{:,}'.format(h.physiology_total_h) }} h</b><span>of physiology recordings ({{ h.physiology_h.keys() | list | join(', ') }})</span></li>
+  </ul>
+</section>
+
+<section class="wrap section" id="links">
+  <p class="eyebrow">Where things are</p>
+  <h2>Data, docs, paper and code</h2>
+  <ul class="grid linkcards">
+    <li class="card"><h3>Data</h3>
+      <ul>
+        <li><a class="textlink" href="{{ links.conp }}">CONP portal</a></li>
+        <li><a class="textlink" href="{{ links.zenodo }}">Zenodo DOI 10.5281/zenodo.8256585</a></li>
+        <li><a class="textlink" href="{{ links.access }}">Registered access</a></li>
+        <li><a class="textlink" href="{{ links.cneuromod_all }}/releases/tag/{{ release_tag }}">cneuromod.all release {{ release_tag }}</a></li>
+      </ul></li>
+    <li class="card"><h3>Documentation</h3>
+      <p>Dataset descriptions, access and download guides.</p>
+      <ul><li><a class="textlink" href="{{ links.docs }}">docs.cneuromod.ca</a></li></ul></li>
+    <li class="card"><h3>Paper</h3>
+      <p>The data descriptor, with validation analyses.</p>
+      <ul>
+        <li><a class="textlink" href="{{ links.paper }}">paper.cneuromod.ca</a></li>
+        <li><a class="textlink" href="{{ links.paper_repo }}/releases/tag/preprint-v1">Release preprint-v1</a></li>
+      </ul></li>
+    <li class="card"><h3>Code</h3>
+      <p>Every figure and number is regenerated from pinned releases.</p>
+      <ul>
+        <li><a class="textlink" href="{{ links.paper_repo }}">Paper repository</a></li>
+        <li><a class="textlink" href="{{ links.github }}">courtois-neuromod on GitHub</a></li>
+        <li><a class="textlink" href="{{ links.airoh }}">airoh</a></li>
+      </ul></li>
+    <li class="card"><h3>Release status</h3>
+      <p>What is released, per participant and dataset.</p>
+      <ul><li><a class="textlink" href="{{ links.stats }}">stats.cneuromod.ca</a></li></ul></li>
+  </ul>
+</section>
+
+<section class="wrap section" id="datasets">
+  <p class="eyebrow">Datasets</p>
+  <h2>{{ h.n_datasets }} datasets, grouped by what participants did</h2>
+  <p class="muted">
+    Maturity badges:
+    {% for level, label in maturity_legend %}<span class="chip">{{ label }} · {{ h.maturity_counts[level] }}</span> {% endfor %}
+    A dataset is <em>reference</em> or <em>stable</em> once validated or substantially reused, <em>beta</em>
+    when complete but not yet validated, and <em>alpha</em> while acquisition or release is ongoing.
+  </p>
+  {% for cat in h.categories %}{% if cat.datasets %}
+  <div class="category" style="--cat: {{ cat.color }}">
+    <h3><span aria-hidden="true">{{ cat.emoji }}</span> {{ cat.name }}</h3>
+    <ul class="grid">
+      {% for d in cat.datasets %}
+      <li><a class="card ds" style="--cat: {{ cat.color }}" href="{{ d.docs_url }}">
+        <span class="top"><h4>{{ d.name }}</h4><span class="chip">{{ d.badge }}</span></span>
+        <p>{{ d.blurb }}</p>
+        {% if d.fmri_h %}<span class="hours">{{ d.fmri_h }} h fMRI per participant</span>{% endif %}
+      </a></li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}{% endfor %}
+</section>
+{% endblock %}

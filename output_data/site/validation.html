@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data quality · CNeuroMod</title>
+<meta name="description" content="Temporal signal-to-noise maps of the CNeuroMod fMRI data, per participant and per dataset.">
+<meta name="color-scheme" content="dark">
+<link rel="preload" href="inter-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">CNeuroMod<span>.</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="index.html#datasets">Datasets</a>
+      <a href="validation.html" aria-current="page">Data quality</a>
+      <a href="index.html#links">Links</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="wrap hero">
+  <p class="eyebrow">Data quality</p>
+  <h1>See the signal, participant by participant.</h1>
+  <p class="lead">
+    Average temporal signal-to-noise ratio (tSNR) of the preprocessed fMRI runs, in MNI space. Click
+    anywhere on a map to move the crosshair and read the value at that voxel.
+  </p>
+</section>
+
+<section class="wrap section" id="tsnr">
+  <h2>tSNR explorer</h2>
+  <div class="card viewer-card">
+    <div class="controls">
+      <label>Map <select id="tsnr-select" aria-label="Choose the tSNR map"></select></label>
+    </div>
+    <div class="bs" id="tsnr-viewer"></div>
+    <div class="fallback"><img src="img/tsnr_all.png" alt="Average tSNR across all datasets and participants, three orthogonal slices" loading="lazy"></div>
+    <p class="viewer-note">
+      Participants are averaged across the datasets they took part in; each dataset map pools its
+      participants. All maps share one colour scale (tSNR 0 to 50), so they can be compared.
+      The viewer needs JavaScript; the static image shows the all-datasets average.
+    </p>
+  </div>
+</section>
+
+<section class="wrap section" id="coverage">
+  <h2>Coverage</h2>
+  <p class="muted">Fraction of participants with tSNR above 10 at each voxel — a direct view of signal dropout.</p>
+  <div class="card viewer-card">
+    <div class="controls">
+      <label>Dataset <select id="coverage-select" aria-label="Choose the coverage map"></select></label>
+    </div>
+    <div class="bs" id="coverage-viewer"></div>
+    <div class="fallback"><img src="img/coverage_all.png" alt="Fraction of participants with usable tSNR, three orthogonal slices" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="wrap section" id="figures">
+  <h2>More validation, in the paper</h2>
+  <ul class="figures">
+    
+    <li class="card figure">
+      <img src="img/qa_figure.png" alt="Image quality across datasets" loading="lazy">
+      <h3>Image quality across datasets</h3>
+      <p>Motion and tSNR for every functional run, against crowdsourced MRIQC norms.</p>
+      <a class="textlink" href="https://paper.cneuromod.ca/technical_validation.html">Read the validation section →</a>
+    </li>
+    
+    <li class="card figure">
+      <img src="img/connectome_figure.png" alt="Stable, state-dependent connectomes" loading="lazy">
+      <h3>Stable, state-dependent connectomes</h3>
+      <p>Functional connectomes are stable over years and shift with cognitive state.</p>
+      <a class="textlink" href="https://paper.cneuromod.ca/technical_validation.html">Read the validation section →</a>
+    </li>
+    
+    <li class="card figure">
+      <img src="img/fig_anat_stability.png" alt="Stability of brain structure" loading="lazy">
+      <h3>Stability of brain structure</h3>
+      <p>Grey matter volume across each participant&#39;s longitudinal sessions.</p>
+      <a class="textlink" href="https://paper.cneuromod.ca/technical_validation.html">Read the validation section →</a>
+    </li>
+    
+  </ul>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="https://docs.cneuromod.ca">Documentation</a>
+      <a href="https://paper.cneuromod.ca">Paper</a>
+      <a href="https://stats.cneuromod.ca">Release status</a>
+      <a href="https://github.com/courtois-neuromod">GitHub</a>
+    </nav>
+    <p>Courtois NeuroMod data are shared under a CC0 license with registered access.
+       Numbers on this site are generated from release 2026.12 of
+       <a href="https://github.com/courtois-neuromod/cneuromod.all"><code>cneuromod.all</code></a>; no trackers, no cookies,
+       no third-party requests.</p>
+  </div>
+</footer>
+
+<script src="brainsprite.js"></script>
+<script src="viewer.js"></script>
+
+</body>
+</html>
