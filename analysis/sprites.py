@@ -1,9 +1,9 @@
 """NIfTI -> brainsprite sprite PNGs + a JSON manifest the viewer reads.
 
-Brainsprite's own Python export (``viewer_substitute(base64=False)``) is broken on master and its
-package no longer imports with current nilearn, so the 17-line tiling helper is reproduced here
-(MIT, Pierre Bellec and the Brainsprite contributors) to stay layout-compatible with the
-vendored ``brainsprite.js``. Everything lives on the tSNR maps' own 2 mm grid: the T1 background is
+Brainsprite's Python export with ``base64=False`` (0.15.1) cannot write files yet
+(``_save_sprite`` references an undefined ``output_cmap``), so only the tiling helper is
+reproduced here (MIT, Pierre Bellec and the Brainsprite contributors) to stay layout-compatible
+with the vendored ``brainsprite.js`` (brainsprite 0.15.1, ``main``). Everything lives on the tSNR maps' own 2 mm grid: the T1 background is
 resampled onto it, so every sprite shares one geometry and a fixed colour scale.
 """
 
@@ -132,8 +132,9 @@ def build_sprites(nifti_dir, nilearn_dir, site_dir, tsnr, coverage):
     manifest = {
         "bg": "sprites/bg.png",
         "nbSlice": {"X": reference.shape[0], "Y": reference.shape[1], "Z": reference.shape[2]},
-        "numSlice": {"X": int(round(start[0])) - 1, "Y": int(round(start[1])) - 1,
-                     "Z": int(round(start[2])) - 1},
+        # brainsprite >= 0.15 reads coordinates as affine @ numSlice (0-based voxel index).
+        "numSlice": {"X": int(round(start[0])), "Y": int(round(start[1])),
+                     "Z": int(round(start[2]))},
         "affine": reference.affine.tolist(),
         "scales": {
             "tsnr": {"cmap": "sprites/cmap_tsnr.png", "min": tsnr["vmin"], "max": tsnr["vmax"],

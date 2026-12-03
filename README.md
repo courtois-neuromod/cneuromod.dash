@@ -17,4 +17,4 @@ Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
 No number is typed into a template. Bump a pin deliberately, re-run, commit `output_data/site`.
 
 Dark theme and tokens ported from kitsumail.ai; Inter Variable is self-hosted (OFL, see
-`static/inter-LICENSE.txt`); `static/brainsprite.js` is vendored from brainsprite (MIT).
+`static/inter-LICENSE.txt`); `static/brainsprite.js` is vendored from brainsprite 0.15.1, `main` (MIT).
