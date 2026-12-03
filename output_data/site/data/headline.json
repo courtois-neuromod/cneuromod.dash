@@ -22,6 +22,8 @@
   "categories": [
     {
       "name": "Movies",
+      "slug": "movies",
+      "short": "Movies",
       "emoji": "\ud83c\udf7f",
       "color": "#2dd4bf",
       "datasets": [
@@ -59,6 +61,8 @@
     },
     {
       "name": "Stories",
+      "slug": "stories",
+      "short": "Stories",
       "emoji": "\ud83d\udcac",
       "color": "#a78bfa",
       "datasets": [
@@ -96,6 +100,8 @@
     },
     {
       "name": "Videogames",
+      "slug": "videogames",
+      "short": "Videogames",
       "emoji": "\ud83d\udc7e",
       "color": "#f59e0b",
       "datasets": [
@@ -153,6 +159,8 @@
     },
     {
       "name": "Taskscapes",
+      "slug": "taskscapes",
+      "short": "Taskscapes",
       "emoji": "\ud83d\udd2c",
       "color": "#60a5fa",
       "datasets": [
@@ -210,6 +218,8 @@
     },
     {
       "name": "Functional localizers",
+      "slug": "localizers",
+      "short": "Localizers",
       "emoji": "\ud83e\udded",
       "color": "#f472b6",
       "datasets": [
@@ -257,6 +267,8 @@
     },
     {
       "name": "Others",
+      "slug": "others",
+      "short": "Others",
       "emoji": "\ud83e\uddf0",
       "color": "#94a3b8",
       "datasets": [

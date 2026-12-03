@@ -8,20 +8,22 @@ import pandas as pd
 
 ALLOWED_HOSTS = (
     "docs.cneuromod.ca", "paper.cneuromod.ca", "stats.cneuromod.ca", "github.com",
-    "portal.conp.ca", "doi.org",
+    "portal.conp.ca", "doi.org", "orcid.org",
 )
 
 
 def verify_site(site_dir, statistics_dir):
     site_dir = Path(site_dir)
     problems = []
-    for page in ("index.html", "validation.html"):
+    headline = json.loads((site_dir / "data" / "headline.json").read_text())
+    pages = ["index.html", "validation.html"]
+    pages += [f"{c['slug']}.html" for c in headline["categories"] if c["datasets"]]
+    for page in pages:
         if not (site_dir / page).exists():
             problems.append(f"{page} missing")
     if problems:
         return problems
 
-    headline = json.loads((site_dir / "data" / "headline.json").read_text())
     stats = Path(statistics_dir) / "output_data"
     summary = pd.read_csv(stats / "cneuromod_tidy_per_subject.csv")
     n = summary["dataset"].nunique()

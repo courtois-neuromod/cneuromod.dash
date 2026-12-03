@@ -25,9 +25,10 @@
   </ul>
   <nav class="pills" aria-label="Resources">
     <a class="pill" href="{{ links.paper }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a>
-    <a class="pill" href="{{ links.conp }}"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg>Data</a>
-    <a class="pill" href="{{ links.github }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>Code</a>
+    <a class="pill" href="{{ links.cneuromod_all }}"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg>Data</a>
+    <a class="pill" href="{{ links.paper_repo }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>Code</a>
     <a class="pill" href="{{ links.docs }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10.5 5 8 4.5 3 4.5v14c5 0 7.5.5 9 2 1.5-1.5 4-2 9-2v-14c-5 0-7.5.5-9 2zM12 6.5v14"/></svg>Docs</a>
+    <a class="pill" href="{{ links.stats }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8"/></svg>Release stats</a>
   </nav>
   <p class="lead">
     A dense fMRI resource that follows {{ h.n_subjects }} individuals through
@@ -44,61 +45,19 @@
   </ul>
 </section>
 
-<section class="wrap section" id="links">
-  <p class="eyebrow">Where things are</p>
-  <h2>Data, docs, paper and code</h2>
-  <ul class="grid linkcards">
-    <li class="card"><h3>Data</h3>
-      <ul>
-        <li><a class="textlink" href="{{ links.conp }}">CONP portal</a></li>
-        <li><a class="textlink" href="{{ links.zenodo }}">Zenodo DOI 10.5281/zenodo.8256585</a></li>
-        <li><a class="textlink" href="{{ links.access }}">Registered access</a></li>
-        <li><a class="textlink" href="{{ links.cneuromod_all }}/releases/tag/{{ release_tag }}">cneuromod.all release {{ release_tag }}</a></li>
-      </ul></li>
-    <li class="card"><h3>Documentation</h3>
-      <p>Dataset descriptions, access and download guides.</p>
-      <ul><li><a class="textlink" href="{{ links.docs }}">docs.cneuromod.ca</a></li></ul></li>
-    <li class="card"><h3>Paper</h3>
-      <p>The data descriptor, with validation analyses.</p>
-      <ul>
-        <li><a class="textlink" href="{{ links.paper }}">paper.cneuromod.ca</a></li>
-        <li><a class="textlink" href="{{ links.paper_repo }}/releases/tag/preprint-v1">Release preprint-v1</a></li>
-      </ul></li>
-    <li class="card"><h3>Code</h3>
-      <p>Every figure and number is regenerated from pinned releases.</p>
-      <ul>
-        <li><a class="textlink" href="{{ links.paper_repo }}">Paper repository</a></li>
-        <li><a class="textlink" href="{{ links.github }}">courtois-neuromod on GitHub</a></li>
-        <li><a class="textlink" href="{{ links.airoh }}">airoh</a></li>
-      </ul></li>
-    <li class="card"><h3>Release status</h3>
-      <p>What is released, per participant and dataset.</p>
-      <ul><li><a class="textlink" href="{{ links.stats }}">stats.cneuromod.ca</a></li></ul></li>
+<section class="wrap section" id="explore">
+  <h2 class="sr-only">Explore the dashboard</h2>
+  <ul class="tiles">
+    {%- for c in h.categories if c.datasets %}
+    <li><a class="tile" href="{{ c.slug }}.html" style="--cat: {{ c.color }}">
+      <span class="art" aria-hidden="true">{{ c.emoji }}</span>
+      <span class="label">{{ c.short }}<small>{{ c.datasets | length }} datasets</small></span>
+    </a></li>
+    {%- endfor %}
+    <li><a class="tile shot" href="validation.html" style="--cat: var(--teal)">
+      <span class="art"><img src="img/tsnr_all.png" alt="" loading="lazy"></span>
+      <span class="label">Data quality<small>tSNR and coverage maps</small></span>
+    </a></li>
   </ul>
-</section>
-
-<section class="wrap section" id="datasets">
-  <p class="eyebrow">Datasets</p>
-  <h2>{{ h.n_datasets }} datasets, grouped by what participants did</h2>
-  <p class="muted">
-    Maturity badges:
-    {% for level, label in maturity_legend %}<span class="chip">{{ label }} · {{ h.maturity_counts[level] }}</span> {% endfor %}
-    A dataset is <em>reference</em> or <em>stable</em> once validated or substantially reused, <em>beta</em>
-    when complete but not yet validated, and <em>alpha</em> while acquisition or release is ongoing.
-  </p>
-  {% for cat in h.categories %}{% if cat.datasets %}
-  <div class="category" style="--cat: {{ cat.color }}">
-    <h3><span aria-hidden="true">{{ cat.emoji }}</span> {{ cat.name }}</h3>
-    <ul class="grid">
-      {% for d in cat.datasets %}
-      <li><a class="card ds" style="--cat: {{ cat.color }}" href="{{ d.docs_url }}">
-        <span class="top"><h4>{{ d.name }}</h4><span class="chip">{{ d.badge }}</span></span>
-        <p>{{ d.blurb }}</p>
-        {% if d.fmri_h %}<span class="hours">{{ d.fmri_h }} h fMRI per participant</span>{% endif %}
-      </a></li>
-      {% endfor %}
-    </ul>
-  </div>
-  {% endif %}{% endfor %}
 </section>
 {% endblock %}

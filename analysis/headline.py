@@ -10,15 +10,15 @@ from pathlib import Path
 import pandas as pd
 import yaml
 
-# Display order and site-palette colour for each cognitive category (categories themselves
-# come from cneuromod_maturity.csv). Emoji mirror the paper's.
+# Display order, page slug, nav label, emoji and site-palette colour for each cognitive
+# category (categories themselves come from cneuromod_maturity.csv). Emoji mirror the paper's.
 CATEGORIES = [
-    ("Movies", "🍿", "#2dd4bf"),
-    ("Stories", "💬", "#a78bfa"),
-    ("Videogames", "👾", "#f59e0b"),
-    ("Taskscapes", "🔬", "#60a5fa"),
-    ("Functional localizers", "🧭", "#f472b6"),
-    ("Others", "🧰", "#94a3b8"),
+    ("Movies", "movies", "Movies", "🍿", "#2dd4bf"),
+    ("Stories", "stories", "Stories", "💬", "#a78bfa"),
+    ("Videogames", "videogames", "Videogames", "👾", "#f59e0b"),
+    ("Taskscapes", "taskscapes", "Taskscapes", "🔬", "#60a5fa"),
+    ("Functional localizers", "localizers", "Localizers", "🧭", "#f472b6"),
+    ("Others", "others", "Others", "🧰", "#94a3b8"),
 ]
 MATURITY = {
     "reference": ("🏆", "Reference"),
@@ -80,13 +80,15 @@ def build_headline(statistics_dir, cneuromod_dir, site_dir):
     headline["categories"] = [
         {
             "name": name,
+            "slug": slug,
+            "short": short,
             "emoji": emoji,
             "color": color,
             "datasets": sorted(
                 (d for d in datasets.values() if d["category"] == name), key=lambda d: d["name"]
             ),
         }
-        for name, emoji, color in CATEGORIES
+        for name, slug, short, emoji, color in CATEGORIES
     ]
     unknown = {d["category"] for d in datasets.values()} - {c[0] for c in CATEGORIES}
     if unknown:

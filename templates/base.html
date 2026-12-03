@@ -14,9 +14,10 @@
   <div class="wrap bar">
     <a class="brand" href="index.html">CNeuroMod</a>
     <nav class="links" aria-label="Main">
-      <a href="index.html#datasets"{% if page == 'index' %} aria-current="page"{% endif %}>Datasets</a>
+      {%- for c in h.categories if c.datasets %}
+      <a href="{{ c.slug }}.html" style="--cat: {{ c.color }}"{% if page == c.slug %} aria-current="page"{% endif %}>{{ c.short }}</a>
+      {%- endfor %}
       <a href="validation.html"{% if page == 'validation' %} aria-current="page"{% endif %}>Data quality</a>
-      <a href="index.html#links">Links</a>
     </nav>
   </div>
 </header>
@@ -28,8 +29,13 @@
     <nav aria-label="Footer">
       <a href="{{ links.docs }}">Documentation</a>
       <a href="{{ links.paper }}">Paper</a>
-      <a href="{{ links.stats }}">Release status</a>
+      <a href="{{ links.stats }}">Release stats</a>
+      <a href="{{ links.conp }}">CONP portal</a>
+      <a href="{{ links.zenodo }}">Zenodo</a>
+      <a href="{{ links.access }}">Registered access</a>
       <a href="{{ links.github }}">GitHub</a>
+      <a href="{{ links.paper_repo }}">Paper repository</a>
+      <a href="{{ links.airoh }}">airoh</a>
     </nav>
     <p>Courtois NeuroMod data are shared under a CC0 license with registered access.
        Numbers on this site are generated from release {{ release_tag }} of

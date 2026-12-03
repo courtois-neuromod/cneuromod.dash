@@ -79,6 +79,12 @@ def build_site(site_dir, upstream_dirs, release_tag=None):
     for page in ("index", "validation"):
         html = env.get_template(f"{page}.html").render(page=page, **context)
         (site_dir / f"{page}.html").write_text(html)
+    # One page per cognitive category, with its dataset cards.
+    for cat in headline["categories"]:
+        if not cat["datasets"]:
+            continue
+        html = env.get_template("category.html").render(page=cat["slug"], cat=cat, **context)
+        (site_dir / f"{cat['slug']}.html").write_text(html)
     (site_dir / ".nojekyll").write_text("")
     (site_dir / "CNAME").write_text("dash.cneuromod.ca\n")
     print(f"💾 site in {site_dir}")

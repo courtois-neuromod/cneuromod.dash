@@ -14,9 +14,13 @@
   <div class="wrap bar">
     <a class="brand" href="index.html">CNeuroMod</a>
     <nav class="links" aria-label="Main">
-      <a href="index.html#datasets" aria-current="page">Datasets</a>
+      <a href="movies.html" style="--cat: #2dd4bf">Movies</a>
+      <a href="stories.html" style="--cat: #a78bfa">Stories</a>
+      <a href="videogames.html" style="--cat: #f59e0b">Videogames</a>
+      <a href="taskscapes.html" style="--cat: #60a5fa">Taskscapes</a>
+      <a href="localizers.html" style="--cat: #f472b6">Localizers</a>
+      <a href="others.html" style="--cat: #94a3b8">Others</a>
       <a href="validation.html">Data quality</a>
-      <a href="index.html#links">Links</a>
     </nav>
   </div>
 </header>
@@ -95,9 +99,10 @@
   </ul>
   <nav class="pills" aria-label="Resources">
     <a class="pill" href="https://paper.cneuromod.ca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a>
-    <a class="pill" href="https://portal.conp.ca/dataset?id=projects/cneuromod"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg>Data</a>
-    <a class="pill" href="https://github.com/courtois-neuromod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>Code</a>
+    <a class="pill" href="https://github.com/courtois-neuromod/cneuromod.all"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg>Data</a>
+    <a class="pill" href="https://github.com/courtois-neuromod/cneuromod.paper"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>Code</a>
     <a class="pill" href="https://docs.cneuromod.ca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10.5 5 8 4.5 3 4.5v14c5 0 7.5.5 9 2 1.5-1.5 4-2 9-2v-14c-5 0-7.5.5-9 2zM12 6.5v14"/></svg>Docs</a>
+    <a class="pill" href="https://stats.cneuromod.ca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8"/></svg>Release stats</a>
   </nav>
   <p class="lead">
     A dense fMRI resource that follows 6 individuals through
@@ -114,229 +119,38 @@
   </ul>
 </section>
 
-<section class="wrap section" id="links">
-  <p class="eyebrow">Where things are</p>
-  <h2>Data, docs, paper and code</h2>
-  <ul class="grid linkcards">
-    <li class="card"><h3>Data</h3>
-      <ul>
-        <li><a class="textlink" href="https://portal.conp.ca/dataset?id=projects/cneuromod">CONP portal</a></li>
-        <li><a class="textlink" href="https://doi.org/10.5281/zenodo.8256585">Zenodo DOI 10.5281/zenodo.8256585</a></li>
-        <li><a class="textlink" href="https://docs.cneuromod.ca/ACCESS.html">Registered access</a></li>
-        <li><a class="textlink" href="https://github.com/courtois-neuromod/cneuromod.all/releases/tag/2026.12">cneuromod.all release 2026.12</a></li>
-      </ul></li>
-    <li class="card"><h3>Documentation</h3>
-      <p>Dataset descriptions, access and download guides.</p>
-      <ul><li><a class="textlink" href="https://docs.cneuromod.ca">docs.cneuromod.ca</a></li></ul></li>
-    <li class="card"><h3>Paper</h3>
-      <p>The data descriptor, with validation analyses.</p>
-      <ul>
-        <li><a class="textlink" href="https://paper.cneuromod.ca">paper.cneuromod.ca</a></li>
-        <li><a class="textlink" href="https://github.com/courtois-neuromod/cneuromod.paper/releases/tag/preprint-v1">Release preprint-v1</a></li>
-      </ul></li>
-    <li class="card"><h3>Code</h3>
-      <p>Every figure and number is regenerated from pinned releases.</p>
-      <ul>
-        <li><a class="textlink" href="https://github.com/courtois-neuromod/cneuromod.paper">Paper repository</a></li>
-        <li><a class="textlink" href="https://github.com/courtois-neuromod">courtois-neuromod on GitHub</a></li>
-        <li><a class="textlink" href="https://github.com/airoh-pipeline/airoh">airoh</a></li>
-      </ul></li>
-    <li class="card"><h3>Release status</h3>
-      <p>What is released, per participant and dataset.</p>
-      <ul><li><a class="textlink" href="https://stats.cneuromod.ca">stats.cneuromod.ca</a></li></ul></li>
+<section class="wrap section" id="explore">
+  <h2 class="sr-only">Explore the dashboard</h2>
+  <ul class="tiles">
+    <li><a class="tile" href="movies.html" style="--cat: #2dd4bf">
+      <span class="art" aria-hidden="true">🍿</span>
+      <span class="label">Movies<small>3 datasets</small></span>
+    </a></li>
+    <li><a class="tile" href="stories.html" style="--cat: #a78bfa">
+      <span class="art" aria-hidden="true">💬</span>
+      <span class="label">Stories<small>3 datasets</small></span>
+    </a></li>
+    <li><a class="tile" href="videogames.html" style="--cat: #f59e0b">
+      <span class="art" aria-hidden="true">👾</span>
+      <span class="label">Videogames<small>5 datasets</small></span>
+    </a></li>
+    <li><a class="tile" href="taskscapes.html" style="--cat: #60a5fa">
+      <span class="art" aria-hidden="true">🔬</span>
+      <span class="label">Taskscapes<small>5 datasets</small></span>
+    </a></li>
+    <li><a class="tile" href="localizers.html" style="--cat: #f472b6">
+      <span class="art" aria-hidden="true">🧭</span>
+      <span class="label">Localizers<small>4 datasets</small></span>
+    </a></li>
+    <li><a class="tile" href="others.html" style="--cat: #94a3b8">
+      <span class="art" aria-hidden="true">🧰</span>
+      <span class="label">Others<small>3 datasets</small></span>
+    </a></li>
+    <li><a class="tile shot" href="validation.html" style="--cat: var(--teal)">
+      <span class="art"><img src="img/tsnr_all.png" alt="" loading="lazy"></span>
+      <span class="label">Data quality<small>tSNR and coverage maps</small></span>
+    </a></li>
   </ul>
-</section>
-
-<section class="wrap section" id="datasets">
-  <p class="eyebrow">Datasets</p>
-  <h2>23 datasets, grouped by what participants did</h2>
-  <p class="muted">
-    Maturity badges:
-    <span class="chip">🏆 Reference · 1</span> <span class="chip">🟢 Stable · 11</span> <span class="chip">🟡 Beta · 5</span> <span class="chip">🟠 Alpha · 6</span> 
-    A dataset is <em>reference</em> or <em>stable</em> once validated or substantially reused, <em>beta</em>
-    when complete but not yet validated, and <em>alpha</em> while acquisition or release is ongoing.
-  </p>
-  
-  <div class="category" style="--cat: #2dd4bf">
-    <h3><span aria-hidden="true">🍿</span> Movies</h3>
-    <ul class="grid">
-      
-      <li><a class="card ds" style="--cat: #2dd4bf" href="https://docs.cneuromod.ca/datasets/friends.html">
-        <span class="top"><h4>friends</h4><span class="chip">🟢 Stable</span></span>
-        <p>About ten hours of fMRI per subject watching seasons 1 to 6 of the sitcom Friends.</p>
-        <span class="hours">61.9 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #2dd4bf" href="https://docs.cneuromod.ca/datasets/movie10.html">
-        <span class="top"><h4>movie10</h4><span class="chip">🟢 Stable</span></span>
-        <p>Neuroimaging collected while participants watched ten feature films, several of them repeated.</p>
-        <span class="hours">10.3 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #2dd4bf" href="https://docs.cneuromod.ca/datasets/ood.html">
-        <span class="top"><h4>ood</h4><span class="chip">🟢 Stable</span></span>
-        <p>Out-of-distribution films and TV excerpts, held out to test how brain encoding models generalize.</p>
-        <span class="hours">2.0 h fMRI per participant</span>
-      </a></li>
-      
-    </ul>
-  </div>
-  
-  <div class="category" style="--cat: #a78bfa">
-    <h3><span aria-hidden="true">💬</span> Stories</h3>
-    <ul class="grid">
-      
-      <li><a class="card ds" style="--cat: #a78bfa" href="https://docs.cneuromod.ca/datasets/harrypotter.html">
-        <span class="top"><h4>harrypotter</h4><span class="chip">🟡 Beta</span></span>
-        <p>Word-by-word in-scanner reading of chapter 9 of Harry Potter and the Philosopher&#39;s Stone.</p>
-        <span class="hours">1.4 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #a78bfa" href="https://docs.cneuromod.ca/datasets/narratives.html">
-        <span class="top"><h4>narratives</h4><span class="chip">🟠 Alpha</span></span>
-        <p>Listening to spoken stories, each followed by in-scanner free recall and recency judgments.</p>
-        <span class="hours">9.7 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #a78bfa" href="https://docs.cneuromod.ca/datasets/petit-prince.html">
-        <span class="top"><h4>petit-prince</h4><span class="chip">🟡 Beta</span></span>
-        <p>The full Le Petit Prince audiobook, heard once in French and once in English, using the stimuli of the Individual Brain Charting project.</p>
-        <span class="hours">3.2 h fMRI per participant</span>
-      </a></li>
-      
-    </ul>
-  </div>
-  
-  <div class="category" style="--cat: #f59e0b">
-    <h3><span aria-hidden="true">👾</span> Videogames</h3>
-    <ul class="grid">
-      
-      <li><a class="card ds" style="--cat: #f59e0b" href="https://docs.cneuromod.ca/datasets/mario.html">
-        <span class="top"><h4>mario</h4><span class="chip">🟢 Stable</span></span>
-        <p>In-scanner gameplay of Super Mario Bros. (1985) across a discovery phase and a longer practice phase.</p>
-        <span class="hours">18.4 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #f59e0b" href="https://docs.cneuromod.ca/datasets/mario3.html">
-        <span class="top"><h4>mario3</h4><span class="chip">🟠 Alpha</span></span>
-        <p>In-scanner gameplay of Super Mario Bros. 3, with frame-accurate replay files for every play.</p>
-        <span class="hours">9.9 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #f59e0b" href="https://docs.cneuromod.ca/datasets/mario_eeg.html">
-        <span class="top"><h4>mario_eeg</h4><span class="chip">🟠 Alpha</span></span>
-        <p>Electroencephalography recorded outside the scanner while participants played Super Mario Bros.</p>
-        
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #f59e0b" href="https://docs.cneuromod.ca/datasets/mariostars.html">
-        <span class="top"><h4>mariostars</h4><span class="chip">🟠 Alpha</span></span>
-        <p>In-scanner gameplay of the Super Mario All-Stars remake of the original Super Mario Bros. levels.</p>
-        <span class="hours">6.9 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #f59e0b" href="https://docs.cneuromod.ca/datasets/shinobi.html">
-        <span class="top"><h4>shinobi</h4><span class="chip">🟢 Stable</span></span>
-        <p>About ten hours of fMRI per subject playing the game Shinobi III: Return of the Ninja Master.</p>
-        <span class="hours">10.4 h fMRI per participant</span>
-      </a></li>
-      
-    </ul>
-  </div>
-  
-  <div class="category" style="--cat: #60a5fa">
-    <h3><span aria-hidden="true">🔬</span> Taskscapes</h3>
-    <ul class="grid">
-      
-      <li><a class="card ds" style="--cat: #60a5fa" href="https://docs.cneuromod.ca/datasets/emotion-videos.html">
-        <span class="top"><h4>emotion-videos</h4><span class="chip">🟠 Alpha</span></span>
-        <p>Short silent video clips selected to evoke emotion, with concurrent cardiac, respiratory, electrodermal and eye-tracking recordings.</p>
-        <span class="hours">5.2 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #60a5fa" href="https://docs.cneuromod.ca/datasets/multfs.html">
-        <span class="top"><h4>multfs</h4><span class="chip">🟡 Beta</span></span>
-        <p>Visual working-memory task quizzing combinations of stimulus features across a range of difficulty levels.</p>
-        <span class="hours">5.0 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #60a5fa" href="https://docs.cneuromod.ca/datasets/mutemusic.html">
-        <span class="top"><h4>mutemusic</h4><span class="chip">🟡 Beta</span></span>
-        <p>Listening to familiar and unfamiliar music with silent gaps, to study auditory imagery.</p>
-        <span class="hours">3.3 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #60a5fa" href="https://docs.cneuromod.ca/datasets/things.html">
-        <span class="top"><h4>things</h4><span class="chip">🟢 Stable</span></span>
-        <p>Roughly 4000 images from 720 THINGS categories, each shown three times per subject.</p>
-        <span class="hours">16.4 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #60a5fa" href="https://docs.cneuromod.ca/datasets/triplets.html">
-        <span class="top"><h4>triplets</h4><span class="chip">🟠 Alpha</span></span>
-        <p>Word triplets in which participants pick the semantic odd one out.</p>
-        <span class="hours">7.8 h fMRI per participant</span>
-      </a></li>
-      
-    </ul>
-  </div>
-  
-  <div class="category" style="--cat: #f472b6">
-    <h3><span aria-hidden="true">🧭</span> Functional localizers</h3>
-    <ul class="grid">
-      
-      <li><a class="card ds" style="--cat: #f472b6" href="https://docs.cneuromod.ca/datasets/floc.html">
-        <span class="top"><h4>floc</h4><span class="chip">🟢 Stable</span></span>
-        <p>Functional localizer mapping category-sensitive visual regions from five classes of visual stimuli.</p>
-        <span class="hours">0.8 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #f472b6" href="https://docs.cneuromod.ca/datasets/hcptrt.html">
-        <span class="top"><h4>hcptrt</h4><span class="chip">🟢 Stable</span></span>
-        <p>Fifteen repetitions of the full Human Connectome Project task battery, covering seven cognitive domains plus resting state.</p>
-        <span class="hours">7.3 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #f472b6" href="https://docs.cneuromod.ca/datasets/langlocalizer.html">
-        <span class="top"><h4>langlocalizer</h4><span class="chip">🟡 Beta</span></span>
-        <p>Language localizer contrasting sentences with degraded controls to map language-selective cortex.</p>
-        <span class="hours">1.1 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #f472b6" href="https://docs.cneuromod.ca/datasets/retinotopy.html">
-        <span class="top"><h4>retinotopy</h4><span class="chip">🟢 Stable</span></span>
-        <p>Retinotopic mapping of visual cortex from travelling-wave and bar-aperture stimuli.</p>
-        <span class="hours">1.4 h fMRI per participant</span>
-      </a></li>
-      
-    </ul>
-  </div>
-  
-  <div class="category" style="--cat: #94a3b8">
-    <h3><span aria-hidden="true">🧰</span> Others</h3>
-    <ul class="grid">
-      
-      <li><a class="card ds" style="--cat: #94a3b8" href="https://docs.cneuromod.ca/datasets/anat.html">
-        <span class="top"><h4>anat</h4><span class="chip">🏆 Reference</span></span>
-        <p>Longitudinal anatomical images of the brain and upper spinal cord, acquired about four times a year since 2018.</p>
-        
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #94a3b8" href="https://docs.cneuromod.ca/datasets/gamepad.html">
-        <span class="top"><h4>gamepad</h4><span class="chip">🟢 Stable</span></span>
-        <p>Cued button-press task validating the CNeuroMod MRI-compatible videogame controller against a commercial gamepad.</p>
-        <span class="hours">0.7 h fMRI per participant</span>
-      </a></li>
-      
-      <li><a class="card ds" style="--cat: #94a3b8" href="https://docs.cneuromod.ca/datasets/hearing.html">
-        <span class="top"><h4>hearing</h4><span class="chip">🟢 Stable</span></span>
-        <p>Clinical audiology tests administered around MRI sessions to track the participants&#39; hearing over the project.</p>
-        
-      </a></li>
-      
-    </ul>
-  </div>
-  
 </section>
 
 </main>
@@ -345,8 +159,13 @@
     <nav aria-label="Footer">
       <a href="https://docs.cneuromod.ca">Documentation</a>
       <a href="https://paper.cneuromod.ca">Paper</a>
-      <a href="https://stats.cneuromod.ca">Release status</a>
+      <a href="https://stats.cneuromod.ca">Release stats</a>
+      <a href="https://portal.conp.ca/dataset?id=projects/cneuromod">CONP portal</a>
+      <a href="https://doi.org/10.5281/zenodo.8256585">Zenodo</a>
+      <a href="https://docs.cneuromod.ca/ACCESS.html">Registered access</a>
       <a href="https://github.com/courtois-neuromod">GitHub</a>
+      <a href="https://github.com/courtois-neuromod/cneuromod.paper">Paper repository</a>
+      <a href="https://github.com/airoh-pipeline/airoh">airoh</a>
     </nav>
     <p>Courtois NeuroMod data are shared under a CC0 license with registered access.
        Numbers on this site are generated from release 2026.12 of

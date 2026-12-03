@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ cat.name }} · CNeuroMod{% endblock %}
+{% block description %}The {{ cat.name | lower }} datasets of Courtois NeuroMod.{% endblock %}
+{% block main %}
+<section class="wrap section cathead" style="--cat: {{ cat.color }}">
+  <span class="catemoji" aria-hidden="true">{{ cat.emoji }}</span>
+  <h1>{{ cat.name }}</h1>
+  <p class="muted">
+    {{ cat.datasets | length }} datasets{% set hrs = cat.datasets | sum(attribute='fmri_h') %}{% if hrs %} · {{ '%.0f' | format(hrs) }} h of fMRI per participant{% endif %}
+  </p>
+  <p class="muted small-text">
+    {% for level, label in maturity_legend %}<span class="chip">{{ label }}</span> {% endfor %}<br>
+    A dataset is <em>reference</em> or <em>stable</em> once validated or substantially reused, <em>beta</em>
+    when complete but not yet validated, and <em>alpha</em> while acquisition or release is ongoing.
+  </p>
+  <ul class="grid">
+    {% for d in cat.datasets %}
+    <li><a class="card ds" style="--cat: {{ cat.color }}" href="{{ d.docs_url }}">
+      <span class="top"><h2>{{ d.name }}</h2><span class="chip">{{ d.badge }}</span></span>
+      <p>{{ d.blurb }}</p>
+      {% if d.fmri_h %}<span class="hours">{{ d.fmri_h }} h fMRI per participant</span>{% endif %}
+    </a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}
