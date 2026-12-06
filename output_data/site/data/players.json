@@ -1,0 +1,12 @@
+[
+  {
+    "id": "friends",
+    "dataset": "friends",
+    "label": "Friends player",
+    "src": "friends/index.html",
+    "runs": 6,
+    "size_bytes": 2695005,
+    "brainsprite_version": "ab16f74",
+    "commit": "1dc9ec4fb4d68f1a29f88119db58c4c628bdec5f"
+  }
+]
