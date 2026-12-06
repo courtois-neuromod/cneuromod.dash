@@ -30,8 +30,8 @@
     "origin": "https://github.com/courtois-neuromod/cneuromod.all.connectome_stats"
   },
   "friends_dash": {
-    "ref": "ec3ec82",
-    "commit": "ec3ec82d03d975ad7da2bab72a2c8bee38c642c1",
+    "ref": "2355e81",
+    "commit": "2355e81b18766c8c8cdda5d79e069b1968ffdda5",
     "origin": "https://github.com/courtois-neuromod/friends.dash"
   },
   "release_tag": "2026.12"
