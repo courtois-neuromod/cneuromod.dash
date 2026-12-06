@@ -32,38 +32,52 @@
   <p class="muted">
     4 datasets · 11 h of fMRI per participant
   </p>
-  <p class="muted small-text">
-    <span class="chip">🏆 Reference</span> <span class="chip">🟢 Stable</span> <span class="chip">🟡 Beta</span> <span class="chip">🟠 Alpha</span> <br>
-    A dataset is <em>reference</em> or <em>stable</em> once validated or substantially reused, <em>beta</em>
-    when complete but not yet validated, and <em>alpha</em> while acquisition or release is ongoing.
-  </p>
-  <ul class="grid">
+</section>
+
+<section class="wrap section pickers" style="--cat: #f472b6">
+  <div class="tabs" role="tablist" aria-label="Functional localizers datasets">
+    <button type="button" role="tab" id="tab-floc" aria-controls="panel-floc" aria-describedby="tip-floc" aria-selected="true" title="Stable: validated or substantially reused.">floc 🟢</button>
+    <span class="sr-only" id="tip-floc">Stable: validated or substantially reused.</span>
+    <button type="button" role="tab" id="tab-hcptrt" aria-controls="panel-hcptrt" aria-describedby="tip-hcptrt" aria-selected="false" tabindex="-1" title="Stable: validated or substantially reused.">hcptrt 🟢</button>
+    <span class="sr-only" id="tip-hcptrt">Stable: validated or substantially reused.</span>
+    <button type="button" role="tab" id="tab-langlocalizer" aria-controls="panel-langlocalizer" aria-describedby="tip-langlocalizer" aria-selected="false" tabindex="-1" title="Beta: complete but not yet validated or substantially reused.">langlocalizer 🟡</button>
+    <span class="sr-only" id="tip-langlocalizer">Beta: complete but not yet validated or substantially reused.</span>
+    <button type="button" role="tab" id="tab-retinotopy" aria-controls="panel-retinotopy" aria-describedby="tip-retinotopy" aria-selected="false" tabindex="-1" title="Stable: validated or substantially reused.">retinotopy 🟢</button>
+    <span class="sr-only" id="tip-retinotopy">Stable: validated or substantially reused.</span>
+  </div>
+  
+  
+  <div class="tabpanel" role="tabpanel" id="panel-floc" aria-labelledby="tab-floc">
+    <h2 class="panel-title">floc <span class="chip">🟢 Stable</span></h2>
+    <p class="tab-lead">Functional localizer mapping category-sensitive visual regions from five classes of visual stimuli.</p>
+    <p class="muted">0.8 h of fMRI per participant · <a class="textlink" href="https://docs.cneuromod.ca/datasets/floc.html">Documentation</a></p>
     
-    <li><a class="card ds" style="--cat: #f472b6" href="https://docs.cneuromod.ca/datasets/floc.html">
-      <span class="top"><h2>floc</h2><span class="chip">🟢 Stable</span></span>
-      <p>Functional localizer mapping category-sensitive visual regions from five classes of visual stimuli.</p>
-      <span class="hours">0.8 h fMRI per participant</span>
-    </a></li>
+  </div>
+  
+  
+  <div class="tabpanel" role="tabpanel" id="panel-hcptrt" aria-labelledby="tab-hcptrt">
+    <h2 class="panel-title">hcptrt <span class="chip">🟢 Stable</span></h2>
+    <p class="tab-lead">Fifteen repetitions of the full Human Connectome Project task battery, covering seven cognitive domains plus resting state.</p>
+    <p class="muted">7.3 h of fMRI per participant · <a class="textlink" href="https://docs.cneuromod.ca/datasets/hcptrt.html">Documentation</a></p>
     
-    <li><a class="card ds" style="--cat: #f472b6" href="https://docs.cneuromod.ca/datasets/hcptrt.html">
-      <span class="top"><h2>hcptrt</h2><span class="chip">🟢 Stable</span></span>
-      <p>Fifteen repetitions of the full Human Connectome Project task battery, covering seven cognitive domains plus resting state.</p>
-      <span class="hours">7.3 h fMRI per participant</span>
-    </a></li>
+  </div>
+  
+  
+  <div class="tabpanel" role="tabpanel" id="panel-langlocalizer" aria-labelledby="tab-langlocalizer">
+    <h2 class="panel-title">langlocalizer <span class="chip">🟡 Beta</span></h2>
+    <p class="tab-lead">Language localizer contrasting sentences with degraded controls to map language-selective cortex.</p>
+    <p class="muted">1.1 h of fMRI per participant · <a class="textlink" href="https://docs.cneuromod.ca/datasets/langlocalizer.html">Documentation</a></p>
     
-    <li><a class="card ds" style="--cat: #f472b6" href="https://docs.cneuromod.ca/datasets/langlocalizer.html">
-      <span class="top"><h2>langlocalizer</h2><span class="chip">🟡 Beta</span></span>
-      <p>Language localizer contrasting sentences with degraded controls to map language-selective cortex.</p>
-      <span class="hours">1.1 h fMRI per participant</span>
-    </a></li>
+  </div>
+  
+  
+  <div class="tabpanel" role="tabpanel" id="panel-retinotopy" aria-labelledby="tab-retinotopy">
+    <h2 class="panel-title">retinotopy <span class="chip">🟢 Stable</span></h2>
+    <p class="tab-lead">Retinotopic mapping of visual cortex from travelling-wave and bar-aperture stimuli.</p>
+    <p class="muted">1.4 h of fMRI per participant · <a class="textlink" href="https://docs.cneuromod.ca/datasets/retinotopy.html">Documentation</a></p>
     
-    <li><a class="card ds" style="--cat: #f472b6" href="https://docs.cneuromod.ca/datasets/retinotopy.html">
-      <span class="top"><h2>retinotopy</h2><span class="chip">🟢 Stable</span></span>
-      <p>Retinotopic mapping of visual cortex from travelling-wave and bar-aperture stimuli.</p>
-      <span class="hours">1.4 h fMRI per participant</span>
-    </a></li>
-    
-  </ul>
+  </div>
+  
 </section>
 
 </main>
@@ -86,6 +100,9 @@
        no third-party requests.</p>
   </div>
 </footer>
+
+<script src="players.js"></script>
+<script src="tabs.js"></script>
 
 </body>
 </html>

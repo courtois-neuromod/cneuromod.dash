@@ -32,32 +32,45 @@
   <p class="muted">
     3 datasets · 74 h of fMRI per participant
   </p>
-  <p class="muted small-text">
-    <span class="chip">🏆 Reference</span> <span class="chip">🟢 Stable</span> <span class="chip">🟡 Beta</span> <span class="chip">🟠 Alpha</span> <br>
-    A dataset is <em>reference</em> or <em>stable</em> once validated or substantially reused, <em>beta</em>
-    when complete but not yet validated, and <em>alpha</em> while acquisition or release is ongoing.
-  </p>
-  <ul class="grid">
+</section>
+
+<section class="wrap section pickers" style="--cat: #2dd4bf">
+  <div class="tabs" role="tablist" aria-label="Movies datasets">
+    <button type="button" role="tab" id="tab-friends" aria-controls="panel-friends" aria-describedby="tip-friends" aria-selected="true" title="Stable: validated or substantially reused. Heavily reused (Algonauts 2025 and follow-ups); validated by the common QC metrics only.">friends 🟢</button>
+    <span class="sr-only" id="tip-friends">Stable: validated or substantially reused. Heavily reused (Algonauts 2025 and follow-ups); validated by the common QC metrics only.</span>
+    <button type="button" role="tab" id="tab-movie10" aria-controls="panel-movie10" aria-describedby="tip-movie10" aria-selected="false" tabindex="-1" title="Stable: validated or substantially reused. Heavily reused (Algonauts 2025 and follow-ups); validated by the common QC metrics only.">movie10 🟢</button>
+    <span class="sr-only" id="tip-movie10">Stable: validated or substantially reused. Heavily reused (Algonauts 2025 and follow-ups); validated by the common QC metrics only.</span>
+    <button type="button" role="tab" id="tab-ood" aria-controls="panel-ood" aria-describedby="tip-ood" aria-selected="false" tabindex="-1" title="Stable: validated or substantially reused. Held-out test set of the Algonauts 2025 challenge (out-of-distribution phase), still the active test set of the benchmark on Codabench; validated by the common QC metrics only.">ood 🟢</button>
+    <span class="sr-only" id="tip-ood">Stable: validated or substantially reused. Held-out test set of the Algonauts 2025 challenge (out-of-distribution phase), still the active test set of the benchmark on Codabench; validated by the common QC metrics only.</span>
+  </div>
+  
+  
+  <div class="tabpanel" role="tabpanel" id="panel-friends" aria-labelledby="tab-friends">
+    <h2 class="panel-title">friends <span class="chip">🟢 Stable</span></h2>
+    <p class="tab-lead">About ten hours of fMRI per subject watching seasons 1 to 6 of the sitcom Friends.</p>
+    <p class="muted">61.9 h of fMRI per participant · <a class="textlink" href="https://docs.cneuromod.ca/datasets/friends.html">Documentation</a></p>
     
-    <li><a class="card ds" style="--cat: #2dd4bf" href="https://docs.cneuromod.ca/datasets/friends.html">
-      <span class="top"><h2>friends</h2><span class="chip">🟢 Stable</span></span>
-      <p>About ten hours of fMRI per subject watching seasons 1 to 6 of the sitcom Friends.</p>
-      <span class="hours">61.9 h fMRI per participant</span>
-    </a></li>
+    <p class="muted small-text">Demo: video blurred and silent, played at 4x, participant sub-03. The full data are available with <a class="textlink" href="https://docs.cneuromod.ca/ACCESS.html">registered access</a>. <a class="textlink" href="friends/index.html">Open full window</a></p>
+    <iframe class="player-frame" data-src="friends/index.html" title="Friends player demo"></iframe>
     
-    <li><a class="card ds" style="--cat: #2dd4bf" href="https://docs.cneuromod.ca/datasets/movie10.html">
-      <span class="top"><h2>movie10</h2><span class="chip">🟢 Stable</span></span>
-      <p>Neuroimaging collected while participants watched ten feature films, several of them repeated.</p>
-      <span class="hours">10.3 h fMRI per participant</span>
-    </a></li>
+  </div>
+  
+  
+  <div class="tabpanel" role="tabpanel" id="panel-movie10" aria-labelledby="tab-movie10">
+    <h2 class="panel-title">movie10 <span class="chip">🟢 Stable</span></h2>
+    <p class="tab-lead">Neuroimaging collected while participants watched ten feature films, several of them repeated.</p>
+    <p class="muted">10.3 h of fMRI per participant · <a class="textlink" href="https://docs.cneuromod.ca/datasets/movie10.html">Documentation</a></p>
     
-    <li><a class="card ds" style="--cat: #2dd4bf" href="https://docs.cneuromod.ca/datasets/ood.html">
-      <span class="top"><h2>ood</h2><span class="chip">🟢 Stable</span></span>
-      <p>Out-of-distribution films and TV excerpts, held out to test how brain encoding models generalize.</p>
-      <span class="hours">2.0 h fMRI per participant</span>
-    </a></li>
+  </div>
+  
+  
+  <div class="tabpanel" role="tabpanel" id="panel-ood" aria-labelledby="tab-ood">
+    <h2 class="panel-title">ood <span class="chip">🟢 Stable</span></h2>
+    <p class="tab-lead">Out-of-distribution films and TV excerpts, held out to test how brain encoding models generalize.</p>
+    <p class="muted">2.0 h of fMRI per participant · <a class="textlink" href="https://docs.cneuromod.ca/datasets/ood.html">Documentation</a></p>
     
-  </ul>
+  </div>
+  
 </section>
 
 </main>
@@ -80,6 +93,9 @@
        no third-party requests.</p>
   </div>
 </footer>
+
+<script src="players.js"></script>
+<script src="tabs.js"></script>
 
 </body>
 </html>

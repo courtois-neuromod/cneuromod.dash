@@ -32,44 +32,62 @@
   <p class="muted">
     5 datasets · 38 h of fMRI per participant
   </p>
-  <p class="muted small-text">
-    <span class="chip">🏆 Reference</span> <span class="chip">🟢 Stable</span> <span class="chip">🟡 Beta</span> <span class="chip">🟠 Alpha</span> <br>
-    A dataset is <em>reference</em> or <em>stable</em> once validated or substantially reused, <em>beta</em>
-    when complete but not yet validated, and <em>alpha</em> while acquisition or release is ongoing.
-  </p>
-  <ul class="grid">
+</section>
+
+<section class="wrap section pickers" style="--cat: #60a5fa">
+  <div class="tabs" role="tablist" aria-label="Taskscapes datasets">
+    <button type="button" role="tab" id="tab-emotion-videos" aria-controls="panel-emotion-videos" aria-describedby="tip-emotion-videos" aria-selected="true" title="Alpha: acquisition or release still ongoing.">emotion-videos 🟠</button>
+    <span class="sr-only" id="tip-emotion-videos">Alpha: acquisition or release still ongoing.</span>
+    <button type="button" role="tab" id="tab-multfs" aria-controls="panel-multfs" aria-describedby="tip-multfs" aria-selected="false" tabindex="-1" title="Beta: complete but not yet validated or substantially reused.">multfs 🟡</button>
+    <span class="sr-only" id="tip-multfs">Beta: complete but not yet validated or substantially reused.</span>
+    <button type="button" role="tab" id="tab-mutemusic" aria-controls="panel-mutemusic" aria-describedby="tip-mutemusic" aria-selected="false" tabindex="-1" title="Beta: complete but not yet validated or substantially reused.">mutemusic 🟡</button>
+    <span class="sr-only" id="tip-mutemusic">Beta: complete but not yet validated or substantially reused.</span>
+    <button type="button" role="tab" id="tab-things" aria-controls="panel-things" aria-describedby="tip-things" aria-selected="false" tabindex="-1" title="Stable: validated or substantially reused.">things 🟢</button>
+    <span class="sr-only" id="tip-things">Stable: validated or substantially reused.</span>
+    <button type="button" role="tab" id="tab-triplets" aria-controls="panel-triplets" aria-describedby="tip-triplets" aria-selected="false" tabindex="-1" title="Alpha: acquisition or release still ongoing.">triplets 🟠</button>
+    <span class="sr-only" id="tip-triplets">Alpha: acquisition or release still ongoing.</span>
+  </div>
+  
+  
+  <div class="tabpanel" role="tabpanel" id="panel-emotion-videos" aria-labelledby="tab-emotion-videos">
+    <h2 class="panel-title">emotion-videos <span class="chip">🟠 Alpha</span></h2>
+    <p class="tab-lead">Short silent video clips selected to evoke emotion, with concurrent cardiac, respiratory, electrodermal and eye-tracking recordings.</p>
+    <p class="muted">5.2 h of fMRI per participant · <a class="textlink" href="https://docs.cneuromod.ca/datasets/emotion-videos.html">Documentation</a></p>
     
-    <li><a class="card ds" style="--cat: #60a5fa" href="https://docs.cneuromod.ca/datasets/emotion-videos.html">
-      <span class="top"><h2>emotion-videos</h2><span class="chip">🟠 Alpha</span></span>
-      <p>Short silent video clips selected to evoke emotion, with concurrent cardiac, respiratory, electrodermal and eye-tracking recordings.</p>
-      <span class="hours">5.2 h fMRI per participant</span>
-    </a></li>
+  </div>
+  
+  
+  <div class="tabpanel" role="tabpanel" id="panel-multfs" aria-labelledby="tab-multfs">
+    <h2 class="panel-title">multfs <span class="chip">🟡 Beta</span></h2>
+    <p class="tab-lead">Visual working-memory task quizzing combinations of stimulus features across a range of difficulty levels.</p>
+    <p class="muted">5.0 h of fMRI per participant · <a class="textlink" href="https://docs.cneuromod.ca/datasets/multfs.html">Documentation</a></p>
     
-    <li><a class="card ds" style="--cat: #60a5fa" href="https://docs.cneuromod.ca/datasets/multfs.html">
-      <span class="top"><h2>multfs</h2><span class="chip">🟡 Beta</span></span>
-      <p>Visual working-memory task quizzing combinations of stimulus features across a range of difficulty levels.</p>
-      <span class="hours">5.0 h fMRI per participant</span>
-    </a></li>
+  </div>
+  
+  
+  <div class="tabpanel" role="tabpanel" id="panel-mutemusic" aria-labelledby="tab-mutemusic">
+    <h2 class="panel-title">mutemusic <span class="chip">🟡 Beta</span></h2>
+    <p class="tab-lead">Listening to familiar and unfamiliar music with silent gaps, to study auditory imagery.</p>
+    <p class="muted">3.3 h of fMRI per participant · <a class="textlink" href="https://docs.cneuromod.ca/datasets/mutemusic.html">Documentation</a></p>
     
-    <li><a class="card ds" style="--cat: #60a5fa" href="https://docs.cneuromod.ca/datasets/mutemusic.html">
-      <span class="top"><h2>mutemusic</h2><span class="chip">🟡 Beta</span></span>
-      <p>Listening to familiar and unfamiliar music with silent gaps, to study auditory imagery.</p>
-      <span class="hours">3.3 h fMRI per participant</span>
-    </a></li>
+  </div>
+  
+  
+  <div class="tabpanel" role="tabpanel" id="panel-things" aria-labelledby="tab-things">
+    <h2 class="panel-title">things <span class="chip">🟢 Stable</span></h2>
+    <p class="tab-lead">Roughly 4000 images from 720 THINGS categories, each shown three times per subject.</p>
+    <p class="muted">16.4 h of fMRI per participant · <a class="textlink" href="https://docs.cneuromod.ca/datasets/things.html">Documentation</a></p>
     
-    <li><a class="card ds" style="--cat: #60a5fa" href="https://docs.cneuromod.ca/datasets/things.html">
-      <span class="top"><h2>things</h2><span class="chip">🟢 Stable</span></span>
-      <p>Roughly 4000 images from 720 THINGS categories, each shown three times per subject.</p>
-      <span class="hours">16.4 h fMRI per participant</span>
-    </a></li>
+  </div>
+  
+  
+  <div class="tabpanel" role="tabpanel" id="panel-triplets" aria-labelledby="tab-triplets">
+    <h2 class="panel-title">triplets <span class="chip">🟠 Alpha</span></h2>
+    <p class="tab-lead">Word triplets in which participants pick the semantic odd one out.</p>
+    <p class="muted">7.8 h of fMRI per participant · <a class="textlink" href="https://docs.cneuromod.ca/datasets/triplets.html">Documentation</a></p>
     
-    <li><a class="card ds" style="--cat: #60a5fa" href="https://docs.cneuromod.ca/datasets/triplets.html">
-      <span class="top"><h2>triplets</h2><span class="chip">🟠 Alpha</span></span>
-      <p>Word triplets in which participants pick the semantic odd one out.</p>
-      <span class="hours">7.8 h fMRI per participant</span>
-    </a></li>
-    
-  </ul>
+  </div>
+  
 </section>
 
 </main>
@@ -92,6 +110,9 @@
        no third-party requests.</p>
   </div>
 </footer>
+
+<script src="players.js"></script>
+<script src="tabs.js"></script>
 
 </body>
 </html>
