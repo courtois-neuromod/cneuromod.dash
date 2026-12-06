@@ -1,20 +1,35 @@
 # cneuromod.dash
 
 Source of [dash.cneuromod.ca](https://dash.cneuromod.ca): a landing hub for Courtois NeuroMod with
-live headline numbers, the datasets by cognitive category, and brainsprite tSNR/coverage viewers.
+live headline numbers, the datasets by cognitive category, brainsprite tSNR/coverage viewers, and
+the Friends player demo.
 
 ```bash
 uv sync
 uv run invoke fetch          # clone pinned upstreams into source_data/, fetch the MNI template
-uv run invoke run --force    # headline -> sprites -> site (output_data/site, committed)
-uv run invoke verify         # numbers match the tables; no third-party asset loads
-uv run invoke serve          # http://localhost:8000 (the viewers do not work from file://)
+uv run invoke run --force    # headline -> sprites -> players -> site (output_data/site, committed)
+uv run invoke verify         # numbers match the tables; no third-party loads; player and size budgets
+uv run invoke serve          # http://localhost:8000, with HTTP Range (the player seeks its mp4)
 ```
 
 Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
 `cneuromod.all` (release 2026.12), `cneuromod.all.statistics` (numbers), `cneuromod.all.qa_figures`
-(tSNR NIfTIs from `invoke run-tsnr-niftis`), plus the figure sources for the validation cards.
+(tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash` (the embedded demo player and demo
+bundle), plus the figure sources for the validation cards.
 No number is typed into a template. Bump a pin deliberately, re-run, commit `output_data/site`.
+
+Each category page is a dataset selector: one tab per dataset, labelled with its maturity emoji
+(the level, its definition and the dataset's note on hover), and a short overview in the panel
+(blurb, fMRI hours, documentation link). `movies.html#friends` deep-links to a tab.
+
+Players are config entries (`players:` in `invoke.yaml`): `run-players` copies a prebuilt player
+to `site/<id>/` and its demo bundle to `site/<id>/bundle/`, and lists them in
+`site/data/players.json`; the matching dataset panel embeds it in a lazy-loaded same-origin
+iframe (loaded when the tab is first shown, paused when the tab is left). The Friends player comes
+from friends.dash's tracked `output_data/demo_player/` and `output_data/demo/` (sub-03, six
+blurred, silent 60 s clips played at 4x), with its own pinned brainsprite build. `verify` checks
+the demo bundle is complete, under its size budget and has no audio track, and that the whole
+site stays under `site_budget_bytes`.
 
 Sprites, colour scaling and PNG encoding come from the brainsprite Python library (`viewer_substitute.fit`).
 
