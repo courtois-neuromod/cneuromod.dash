@@ -7,7 +7,6 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
 from .authors import load_authors
-from .headline import MATURITY
 
 ROOT = Path(__file__).resolve().parent.parent
 LINKS = {
@@ -43,12 +42,14 @@ def build_site(site_dir, upstream_dirs, release_tag=None):
     site_dir = Path(site_dir)
     headline = json.loads((site_dir / "data" / "headline.json").read_text())
     sprites = json.loads((site_dir / "data" / "sprites.json").read_text())
+    players_json = site_dir / "data" / "players.json"
+    players = json.loads(players_json.read_text()) if players_json.exists() else []
 
     (site_dir / "logos").mkdir(exist_ok=True)
     for logo in (ROOT / "static" / "logos").glob("*.png"):
         shutil.copy(logo, site_dir / "logos" / logo.name)
-    for name in ("app.css", "viewer.js", "brainsprite.js", "inter-variable.woff2",
-                 "inter-LICENSE.txt"):
+    for name in ("app.css", "viewer.js", "tabs.js", "players.js", "brainsprite.js",
+                 "inter-variable.woff2", "inter-LICENSE.txt"):
         shutil.copy(ROOT / "static" / name, site_dir / name)
 
     figures = []
@@ -70,7 +71,7 @@ def build_site(site_dir, upstream_dirs, release_tag=None):
         "h": headline,
         "links": LINKS,
         "release_tag": tag,
-        "maturity_legend": [(k, f"{e} {name}") for k, (e, name) in MATURITY.items()],
+        "players": {p["dataset"]: p for p in players},
         "tsnr_max": sprites["scales"]["tsnr"]["max"],
         "coverage_thresholds": sprites["scales"]["coverage"]["thresholds"],
         "figures": figures,

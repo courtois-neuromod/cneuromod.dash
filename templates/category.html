@@ -8,19 +8,30 @@
   <p class="muted">
     {{ cat.datasets | length }} datasets{% set hrs = cat.datasets | sum(attribute='fmri_h') %}{% if hrs %} · {{ '%.0f' | format(hrs) }} h of fMRI per participant{% endif %}
   </p>
-  <p class="muted small-text">
-    {% for level, label in maturity_legend %}<span class="chip">{{ label }}</span> {% endfor %}<br>
-    A dataset is <em>reference</em> or <em>stable</em> once validated or substantially reused, <em>beta</em>
-    when complete but not yet validated, and <em>alpha</em> while acquisition or release is ongoing.
-  </p>
-  <ul class="grid">
-    {% for d in cat.datasets %}
-    <li><a class="card ds" style="--cat: {{ cat.color }}" href="{{ d.docs_url }}">
-      <span class="top"><h2>{{ d.name }}</h2><span class="chip">{{ d.badge }}</span></span>
-      <p>{{ d.blurb }}</p>
-      {% if d.fmri_h %}<span class="hours">{{ d.fmri_h }} h fMRI per participant</span>{% endif %}
-    </a></li>
-    {% endfor %}
-  </ul>
 </section>
+
+<section class="wrap section pickers" style="--cat: {{ cat.color }}">
+  <div class="tabs" role="tablist" aria-label="{{ cat.name }} datasets">
+    {%- for d in cat.datasets %}
+    <button type="button" role="tab" id="tab-{{ d.name }}" aria-controls="panel-{{ d.name }}" aria-describedby="tip-{{ d.name }}" aria-selected="{{ 'true' if loop.first else 'false' }}"{% if not loop.first %} tabindex="-1"{% endif %} title="{{ d.label }}: {{ d.definition }}.{% if d.note %} {{ d.note | trim('.') }}.{% endif %}">{{ d.name }} {{ d.emoji }}</button>
+    <span class="sr-only" id="tip-{{ d.name }}">{{ d.label }}: {{ d.definition }}.{% if d.note %} {{ d.note | trim('.') }}.{% endif %}</span>
+    {%- endfor %}
+  </div>
+  {% for d in cat.datasets %}
+  {% set player = players.get(d.name) %}
+  <div class="tabpanel" role="tabpanel" id="panel-{{ d.name }}" aria-labelledby="tab-{{ d.name }}">
+    <h2 class="panel-title">{{ d.name }} <span class="chip">{{ d.badge }}</span></h2>
+    <p class="tab-lead">{{ d.blurb }}</p>
+    <p class="muted">{% if d.fmri_h %}{{ d.fmri_h }} h of fMRI per participant · {% endif %}<a class="textlink" href="{{ d.docs_url }}">Documentation</a></p>
+    {% if player %}
+    <p class="muted small-text">Demo: video blurred and silent, played at 4x, participant sub-03. The full data are available with <a class="textlink" href="{{ links.access }}">registered access</a>. <a class="textlink" href="{{ player.src }}">Open full window</a></p>
+    <iframe class="player-frame" data-src="{{ player.src }}" title="{{ player.label }} demo"></iframe>
+    {% endif %}
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}
+{% block scripts %}
+{% if players %}<script src="players.js"></script>{% endif %}
+<script src="tabs.js"></script>
 {% endblock %}

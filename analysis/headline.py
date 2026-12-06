@@ -20,11 +20,12 @@ CATEGORIES = [
     ("Functional localizers", "localizers", "Localizers", "🧭", "#f472b6"),
     ("Others", "others", "Others", "🧰", "#94a3b8"),
 ]
+# level -> (emoji, label, definition shown on hover)
 MATURITY = {
-    "reference": ("🏆", "Reference"),
-    "stable": ("🟢", "Stable"),
-    "beta": ("🟡", "Beta"),
-    "alpha": ("🟠", "Alpha"),
+    "reference": ("🏆", "Reference", "validated and substantially reused"),
+    "stable": ("🟢", "Stable", "validated or substantially reused"),
+    "beta": ("🟡", "Beta", "complete but not yet validated or substantially reused"),
+    "alpha": ("🟠", "Alpha", "acquisition or release still ongoing"),
 }
 DOCS = "https://docs.cneuromod.ca"
 PHYSIO_LABEL = {"ECG": "ECG", "Resp.": "respiration", "PPG": "plethysmograph",
@@ -66,11 +67,14 @@ def build_headline(statistics_dir, cneuromod_dir, site_dir):
     fmri = per_subject[per_subject["modality"] == "fMRI"].groupby("dataset")["value"].sum()
     datasets = {}
     for row in maturity.itertuples():
-        emoji, label = MATURITY[row.level]
+        emoji, label, definition = MATURITY[row.level]
         datasets[row.dataset] = {
             "name": row.dataset,
             "category": row.category,
             "level": row.level,
+            "emoji": emoji,
+            "label": label,
+            "definition": definition,
             "badge": f"{emoji} {label}",
             "note": row.note,
             "fmri_h": round(float(fmri.get(row.dataset, 0)), 1),
