@@ -175,10 +175,10 @@ a:focus-visible, summary:focus-visible, select:focus-visible, button:focus-visib
 .panel-title { font-size: 1.3rem; margin: 1.5rem 0 0; }
 html.tabs-js .panel-title { display: none; }
 .tabpanel:not([hidden]) + .tabpanel:not([hidden]) { margin-top: 1rem; }
-.player-frame {
-	display: block; width: 100%; height: min(calc(100vh - 64px), 1000px); margin-top: 0.8rem;
-	background: #000; border: 1px solid var(--line); border-radius: var(--radius);
-}
+.dscard { margin-top: 1.2rem; max-width: 60rem; }
+.dscard .tab-lead { margin-top: 0; color: var(--text); }
+.dscard p:last-child { margin-bottom: 0; }
+.btn.big { font-size: 1.15rem; padding: 1rem 2rem; margin: 0.6rem 0 0.4rem; }
 .tab-lead { color: var(--muted); margin: 1.2rem 0 0; max-width: 60rem; }
 .tab-lead + .viewer-card { margin-top: 1rem; }
 

@@ -46,7 +46,7 @@ def _has_audio_track(path):
 
 
 def _check_player(site_dir, player):
-    """Problems with one embedded player under site/<id>/."""
+    """Problems with one player under site/<id>/."""
     pid = player["id"]
     root = site_dir / pid
     bundle = root / "bundle"
@@ -64,8 +64,6 @@ def _check_player(site_dir, player):
     except (OSError, ValueError) as err:
         problems.append(f"player {pid}: config.json unreadable ({err})")
         config = {}
-    if config.get("embedded") is not True:
-        problems.append(f"player {pid}: config.json lacks embedded: true")
     if not config.get("brainsprite_version"):
         problems.append(f"player {pid}: config.json lacks brainsprite_version")
 
@@ -156,6 +154,12 @@ def verify_site(site_dir, statistics_dir, players=(), site_budget_bytes=None):
             _check_hosts(str(f.relative_to(site_dir)), f.read_text(errors="replace"),
                          problems, markup=False)
         problems += _check_player(site_dir, player)
+        # The dataset's category page links to the player (the card's "Open the demo" button).
+        page = next((f"{c['slug']}.html" for c in headline["categories"]
+                     if any(d["name"] == player["dataset"] for d in c["datasets"])), None)
+        href = f'href="{player["id"]}/index.html"'
+        if page and href not in (site_dir / page).read_text():
+            problems.append(f"{page}: no link to {player['id']}/index.html")
     manifest = json.loads((site_dir / "data" / "sprites.json").read_text())
     for m in manifest["maps"]:
         if not (site_dir / m["sprite"]).exists():

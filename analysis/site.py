@@ -48,7 +48,7 @@ def build_site(site_dir, upstream_dirs, release_tag=None):
     (site_dir / "logos").mkdir(exist_ok=True)
     for logo in (ROOT / "static" / "logos").glob("*.png"):
         shutil.copy(logo, site_dir / "logos" / logo.name)
-    for name in ("app.css", "viewer.js", "tabs.js", "players.js", "brainsprite.js",
+    for name in ("app.css", "viewer.js", "tabs.js", "brainsprite.js",
                  "inter-variable.woff2", "inter-LICENSE.txt"):
         shutil.copy(ROOT / "static" / name, site_dir / name)
 

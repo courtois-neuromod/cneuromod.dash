@@ -21,17 +21,18 @@
   {% set player = players.get(d.name) %}
   <div class="tabpanel" role="tabpanel" id="panel-{{ d.name }}" aria-labelledby="tab-{{ d.name }}">
     <h2 class="panel-title">{{ d.name }} <span class="chip">{{ d.badge }}</span></h2>
-    <p class="tab-lead">{{ d.blurb }}</p>
-    <p class="muted">{% if d.fmri_h %}{{ d.fmri_h }} h of fMRI per participant · {% endif %}<a class="textlink" href="{{ d.docs_url }}">Documentation</a></p>
-    {% if player %}
-    <p class="muted small-text">Demo: video blurred and silent, played at 4x, participant sub-03. The full data are available with <a class="textlink" href="{{ links.access }}">registered access</a>. <a class="textlink" href="{{ player.src }}">Open full window</a></p>
-    <iframe class="player-frame" data-src="{{ player.src }}" title="{{ player.label }} demo"></iframe>
-    {% endif %}
+    <div class="card dscard">
+      <p class="tab-lead">{{ d.blurb }}</p>
+      <p class="muted">{% if d.fmri_h %}{{ d.fmri_h }} h of fMRI per participant · {% endif %}<a class="textlink" href="{{ d.docs_url }}">Documentation</a></p>
+      {% if player %}
+      <a class="btn big" href="{{ player.src }}">▶ Open the demo</a>
+      <p class="muted small-text">Video, brain activity and physiology of participant sub-03, on one clock. Six 60 s clips, video blurred and silent. The full data are available with <a class="textlink" href="{{ links.access }}">registered access</a>.</p>
+      {% endif %}
+    </div>
   </div>
   {% endfor %}
 </section>
 {% endblock %}
 {% block scripts %}
-{% if players %}<script src="players.js"></script>{% endif %}
 <script src="tabs.js"></script>
 {% endblock %}

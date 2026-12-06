@@ -24,10 +24,9 @@ Each category page is a dataset selector: one tab per dataset, labelled with its
 
 Players are config entries (`players:` in `invoke.yaml`): `run-players` copies a prebuilt player
 to `site/<id>/` and its demo bundle to `site/<id>/bundle/`, and lists them in
-`site/data/players.json`; the matching dataset panel embeds it in a lazy-loaded same-origin
-iframe (loaded when the tab is first shown, paused when the tab is left). The Friends player comes
-from friends.dash's tracked `output_data/demo_player/` and `output_data/demo/` (sub-03, six
-blurred, silent 60 s clips played at 4x), with its own pinned brainsprite build. `verify` checks
+`site/data/players.json`; the matching dataset card links to it with an "Open the demo"
+button. The Friends player comes from friends.dash's tracked `output_data/demo_player/` and
+`output_data/demo/` (sub-03, six blurred, silent 60 s clips played at 4x), with its own pinned brainsprite build. `verify` checks
 the demo bundle is complete, under its size budget and has no audio track, and that the whole
 site stays under `site_budget_bytes`.
 
