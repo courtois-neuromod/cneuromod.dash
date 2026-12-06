@@ -12,7 +12,109 @@ ALLOWED_HOSTS = (
 )
 
 
-def verify_site(site_dir, statistics_dir):
+_IFRAME = re.compile(r"<iframe\b[^>]*>", re.I)
+_IFRAME_SRC = re.compile(r"\b(?:data-src|src)=\"([^\"]*)\"")
+
+
+def _has_audio_track(path):
+    """True if an MP4 has a track with handler type 'soun' (moov/trak/mdia/hdlr box walk)."""
+    data = Path(path).read_bytes()
+
+    def walk(start, end, depth=0):
+        pos = start
+        while pos + 8 <= end:
+            size = int.from_bytes(data[pos:pos + 4], "big")
+            kind = data[pos + 4:pos + 8]
+            header = 8
+            if size == 1:
+                size = int.from_bytes(data[pos + 8:pos + 16], "big")
+                header = 16
+            elif size == 0:
+                size = end - pos
+            if size < header:
+                return False
+            box_end = min(pos + size, end)
+            if kind == b"hdlr":  # version/flags (4), pre_defined (4), handler_type (4)
+                if data[pos + header + 8:pos + header + 12] == b"soun":
+                    return True
+            elif kind in (b"moov", b"trak", b"mdia") and walk(pos + header, box_end, depth + 1):
+                return True
+            pos += size
+        return False
+
+    return walk(0, len(data))
+
+
+def _check_player(site_dir, player):
+    """Problems with one embedded player under site/<id>/."""
+    pid = player["id"]
+    root = site_dir / pid
+    bundle = root / "bundle"
+    problems = []
+    if not (root / "index.html").exists():
+        return [f"player {pid}: {pid}/index.html missing"]
+    try:
+        index = json.loads((bundle / "index.json").read_text())
+    except (OSError, ValueError) as err:
+        return [f"player {pid}: bundle/index.json unreadable ({err})"]
+    if index.get("kind") != "demo":
+        problems.append(f"player {pid}: bundle kind is {index.get('kind')!r}, not 'demo'")
+    try:
+        config = json.loads((root / "config.json").read_text())
+    except (OSError, ValueError) as err:
+        problems.append(f"player {pid}: config.json unreadable ({err})")
+        config = {}
+    if config.get("embedded") is not True:
+        problems.append(f"player {pid}: config.json lacks embedded: true")
+    if not config.get("brainsprite_version"):
+        problems.append(f"player {pid}: config.json lacks brainsprite_version")
+
+    needed = [bundle / "index.json"]
+    for seg in index.get("segments", []):
+        for key in ("video", "events", "gaze_model", "audio_envelope"):
+            if seg.get(key):
+                needed.append(bundle / seg[key])
+        for key in ("gaze_model", "audio_envelope"):  # descriptor's binary sits next to it
+            if seg.get(key):
+                needed.append((bundle / seg[key]).with_suffix(".bin"))
+    for run in index.get("runs", []):
+        base = bundle / run["path"]
+        needed += [base / "meta.json"]
+        needed += [base / f"{lane}.bin" for lane, on in run.get("lanes", {}).items() if on]
+    for sub in index.get("subjects", []):
+        if sub.get("atlas"):
+            needed += [bundle / sub["atlas"] / n for n in ("bg.png", "labels.png", "parcels.json")]
+    for path in needed:
+        if not path.exists():
+            problems.append(f"player {pid}: missing {path.relative_to(site_dir)}")
+
+    files = [f for f in root.rglob("*") if f.is_file()]
+    for f in files:
+        if "max_file_bytes" in player and f.stat().st_size > player["max_file_bytes"]:
+            problems.append(f"player {pid}: {f.relative_to(site_dir)} is {f.stat().st_size} B, "
+                            f"over max_file_bytes {player['max_file_bytes']}")
+    total = sum(f.stat().st_size for f in files)
+    if "max_total_bytes" in player and total > player["max_total_bytes"]:
+        problems.append(f"player {pid}: {total} B total, over max_total_bytes "
+                        f"{player['max_total_bytes']}")
+    for mp4 in bundle.rglob("video.mp4"):
+        if _has_audio_track(mp4):
+            problems.append(f"player {pid}: {mp4.relative_to(site_dir)} has an audio track")
+    print(f"   player {pid}: {total / 1e6:.1f} MB")
+    return problems
+
+
+def _check_hosts(label, text, problems, markup):
+    if markup:
+        for tag in re.findall(r"<(?:script|link|img|iframe|source)[^>]*>", text):
+            if re.search(r"(?:src|href)=\"https?://", tag):
+                problems.append(f"{label}: external asset load in {tag[:80]}")
+    for host in set(re.findall(r"https?://([^/\"'#?\s)]+)", text)):
+        if not host.endswith(ALLOWED_HOSTS):
+            problems.append(f"{label}: unexpected host {host}")
+
+
+def verify_site(site_dir, statistics_dir, players=(), site_budget_bytes=None):
     site_dir = Path(site_dir)
     problems = []
     headline = json.loads((site_dir / "data" / "headline.json").read_text())
@@ -34,16 +136,33 @@ def verify_site(site_dir, statistics_dir):
         problems.append(f"fmri_per_subject_h {headline['fmri_per_subject_h']} != {fmri}")
 
     # No third-party asset loads: every external URL is an <a href> to an allowed host.
-    for html in site_dir.glob("*.html"):
+    # Every page (recursively), plus the js/json of each player, is scanned.
+    for html in sorted(site_dir.rglob("*.html")):
+        rel = html.relative_to(site_dir)
         text = html.read_text()
-        for tag in re.findall(r"<(?:script|link|img|iframe|source)[^>]*>", text):
-            if re.search(r"(?:src|href)=\"https?://", tag):
-                problems.append(f"{html.name}: external asset load in {tag[:80]}")
-        for host in set(re.findall(r"https?://([^/\"'#?]+)", text)):
-            if not host.endswith(ALLOWED_HOSTS):
-                problems.append(f"{html.name}: unexpected host {host}")
+        _check_hosts(str(rel), text, problems, markup=True)
+        for tag in _IFRAME.findall(text):
+            src = _IFRAME_SRC.search(tag)
+            target = src.group(1) if src else None
+            if not target:
+                problems.append(f"{rel}: iframe without src or data-src")
+            elif re.match(r"([a-z][a-z0-9+.-]*:|//|/)", target, re.I):
+                problems.append(f"{rel}: iframe src is not relative: {target}")
+            elif not (html.parent / target.split("#")[0].split("?")[0]).exists():
+                problems.append(f"{rel}: iframe target {target} does not exist")
+    for player in players:
+        pdir = site_dir / player["id"]
+        for f in sorted([*pdir.rglob("*.js"), *pdir.rglob("*.json")]):
+            _check_hosts(str(f.relative_to(site_dir)), f.read_text(errors="replace"),
+                         problems, markup=False)
+        problems += _check_player(site_dir, player)
     manifest = json.loads((site_dir / "data" / "sprites.json").read_text())
     for m in manifest["maps"]:
         if not (site_dir / m["sprite"]).exists():
             problems.append(f"missing sprite {m['sprite']}")
+    total = sum(f.stat().st_size for f in site_dir.rglob("*") if f.is_file())
+    print(f"   site total: {total / 1e6:.1f} MB"
+          + (f" (budget {site_budget_bytes / 1e6:.0f} MB)" if site_budget_bytes else ""))
+    if site_budget_bytes and total > site_budget_bytes:
+        problems.append(f"site is {total} B, over site_budget_bytes {site_budget_bytes}")
     return problems

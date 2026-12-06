@@ -47,6 +47,27 @@ upstream:
     source: ../cneuromod.paper/source_data/connectome_stats
     output_dir: source_data/connectome_stats
     ref: 1566b02   # same pin as the paper repo
+  friends_dash:
+    # Built demo player (output_data/demo_player) and demo bundle (output_data/demo).
+    url: https://github.com/courtois-neuromod/friends.dash
+    source: ../friends.dash
+    output_dir: source_data/friends_dash
+    ref: 1dc9ec4   # adds the embedded demo_player
+
+# Players embedded in dataset panels. `run-players` copies player_dir to site/<id>/ and
+# bundle_dir to site/<id>/bundle/ (both relative to the upstream checkout).
+players:
+  - id: friends                    # served under site/friends/
+    dataset: friends               # the dataset tab whose panel embeds it
+    label: Friends player
+    upstream: friends_dash
+    player_dir: output_data/demo_player
+    bundle_dir: output_data/demo
+    max_total_bytes: 6000000       # same budget as friends.dash demo.max_total_bytes
+    max_file_bytes: 2000000
+
+# The whole site stays under this (bytes); `verify` fails above it.
+site_budget_bytes: 60000000
 
 # Shared colour scales (fixed across subjects/datasets so maps are comparable).
 tsnr:

@@ -115,36 +115,49 @@ def run_site(c):
     )
 
 
-@task(pre=[run_headline, run_sprites, run_site])
+@task
+def run_players(c):
+    """Copy the friends.dash demo player and bundle into output_data/site/<id>/."""
+    from analysis.players import build_players
+
+    site = Path(c.config.get("site_dir"))
+    headline = json.loads((site / "data" / "headline.json").read_text())
+    known = [d["name"] for cat in headline["categories"] for d in cat["datasets"]]
+    build_players(site, c.config.get("players", []),
+                  {name: _src(c, name) for name in _upstream(c)}, known)
+
+
+@task(pre=[run_headline, run_sprites, run_players, run_site])
 def run_all(c):
     pass
 
 
 @task(help={"force": "Delete generated site files first."})
 def run(c, force=False):
-    """Full pipeline: headline -> sprites -> site. Run `invoke fetch` first."""
+    """Full pipeline: headline -> sprites -> players -> site. Run `invoke fetch` first."""
     if force:
         clean(c)
     run_headline(c)
     run_sprites(c)
+    run_players(c)
     run_site(c)
     print("all analyses completed")
 
 
 @task(help={"port": "Preferred port (default 8000); the next free one is used if busy."})
 def serve(c, port=8000):
-    """Serve output_data/site over http (the viewers do not work from file://)."""
-    import socket
+    """Serve output_data/site over http with Range support (viewers need http, not file://)."""
+    from analysis.serve import make_server
 
-    port = int(port)
-    for candidate in range(port, port + 50):
-        with socket.socket() as s:
-            if s.connect_ex(("127.0.0.1", candidate)) != 0:
-                break
-    else:
-        raise Exit(f"no free port in {port}-{port + 49}")
-    print(f"🌐 http://localhost:{candidate}/  (Ctrl-C to stop)", flush=True)
-    c.run(f"python -m http.server -d {c.config.get('site_dir')} {candidate}", pty=False)
+    server = make_server(c.config.get("site_dir"), port=int(port), fallback=50)
+    print(f"🌐 http://localhost:{server.server_port}/  (Ctrl-C to stop; HTTP Range supported)",
+          flush=True)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()
 
 
 @task
@@ -152,7 +165,11 @@ def verify(c):
     """Check the generated site: headline matches the tables, no third-party loads."""
     from analysis.verify import verify_site
 
-    problems = verify_site(Path(c.config.get("site_dir")), _src(c, "statistics"))
+    problems = verify_site(
+        Path(c.config.get("site_dir")), _src(c, "statistics"),
+        players=c.config.get("players", []),
+        site_budget_bytes=c.config.get("site_budget_bytes"),
+    )
     if problems:
         for p in problems:
             print(f"❌ {p}")
