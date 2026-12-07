@@ -5,9 +5,9 @@
     "label": "Friends player",
     "src": "friends/index.html",
     "runs": 6,
-    "size_bytes": 2369763,
-    "brainsprite_version": "7ea4e77",
-    "commit": "121db6ce4e66921360d68dba8e8cfccda07e6efb"
+    "size_bytes": 2381022,
+    "brainsprite_version": "d736912",
+    "commit": "c9ea2df14ab22eff965fb0ceaebbd2df02a41d5f"
   },
   {
     "id": "movie10",
@@ -15,9 +15,9 @@
     "label": "movie10 player",
     "src": "movie10/index.html",
     "runs": 4,
-    "size_bytes": 2088494,
-    "brainsprite_version": "7ea4e77",
-    "commit": "4fef6c9ab2b072c0d99a0c3e735570ea306916c2"
+    "size_bytes": 2099753,
+    "brainsprite_version": "d736912",
+    "commit": "e4a2cc9fb4e753b4bb91c7587630d112d1231a20"
   },
   {
     "id": "shinobi",
@@ -25,8 +25,8 @@
     "label": "Shinobi player",
     "src": "shinobi/index.html",
     "runs": 3,
-    "size_bytes": 3514963,
-    "brainsprite_version": "7ea4e77",
-    "commit": "7da99e1160c02fad506117c316bf7c4d8e446da2"
+    "size_bytes": 3518170,
+    "brainsprite_version": "d736912",
+    "commit": "6fd9825c64a585f2e3e469ebb8596231ac4f1cad"
   }
 ]

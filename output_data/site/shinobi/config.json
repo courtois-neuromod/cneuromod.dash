@@ -23,7 +23,11 @@
     "interpolate": true,
     "threshold_z": 0.5,
     "opacity": 0.8,
-    "default_view": "surface"
+    "default_view": "surface",
+    "outline": {
+      "color": "#ffffff",
+      "width": 2
+    }
   },
   "lanes": {
     "buttons": true
@@ -77,5 +81,5 @@
       }
     ]
   },
-  "brainsprite_version": "7ea4e77"
+  "brainsprite_version": "d736912"
 }

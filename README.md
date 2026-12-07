@@ -37,7 +37,8 @@ The Shinobi player comes from shinobi.dash (sub-01, three 60 s clips that each c
 level, the gameplay sharp and silent): each run's video is its replays put back on the run clock,
 the current level shows as a chip, hits, kills, deaths, level starts and clears flash as badges,
 and the button presses scroll as a piano roll under the same cursor as the physiology.
-All three players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`). All three dashboards build on the same shared code,
+All three players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`), and the selected parcel
+is outlined in white on the brain, on the surface and in the volume. All three dashboards build on the same shared code,
 cndash (`courtois-neuromod/cneuromod.dash.code`). The atlas backgrounds (the MNI template,
 `bg.webp` at WebP q85, and the surface montage `surf_bg.png`) are the same in every player:
 `run-players` moves them to `site/shared/templates/<sha8>/`, one copy per content hash, and
