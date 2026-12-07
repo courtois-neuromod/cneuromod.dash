@@ -117,7 +117,7 @@ def run_site(c):
 
 @task
 def run_players(c):
-    """Copy the friends.dash demo player and bundle into output_data/site/<id>/."""
+    """Copy each dataset dashboard's demo player and bundle into output_data/site/<id>/."""
     from analysis.players import build_players
 
     site = Path(c.config.get("site_dir"))

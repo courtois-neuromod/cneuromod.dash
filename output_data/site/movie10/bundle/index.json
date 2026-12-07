@@ -1,0 +1,146 @@
+{
+ "format_version": "0.7.0",
+ "group_label": "Movie",
+ "groups": [
+  {
+   "id": "bourne",
+   "label": "The Bourne Supremacy",
+   "segments": [
+    "bourne01"
+   ]
+  },
+  {
+   "id": "figures",
+   "label": "Hidden Figures",
+   "segments": [
+    "figures01"
+   ]
+  },
+  {
+   "id": "life",
+   "label": "Life (BBC series, disc 1)",
+   "segments": [
+    "life01"
+   ]
+  },
+  {
+   "id": "wolf",
+   "label": "The Wolf of Wall Street",
+   "segments": [
+    "wolf01"
+   ]
+  }
+ ],
+ "kind": "demo",
+ "runs": [
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": true
+   },
+   "path": "sub-01/bourne01",
+   "run": "bourne01",
+   "segment": "bourne01",
+   "session": "ses-001",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": true
+   },
+   "path": "sub-01/figures01",
+   "run": "figures01",
+   "segment": "figures01",
+   "session": "ses-007",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": true
+   },
+   "path": "sub-01/life01",
+   "run": "life01",
+   "segment": "life01",
+   "session": "ses-006",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": true
+   },
+   "path": "sub-01/wolf01",
+   "run": "wolf01",
+   "segment": "wolf01",
+   "session": "ses-003",
+   "subject": "sub-01"
+  }
+ ],
+ "segments": [
+  {
+   "audio_envelope": "stim/bourne01/audio_envelope.json",
+   "duration_s": 15.0,
+   "fps": 30.0,
+   "group": "bourne",
+   "has_audio": false,
+   "height": 240,
+   "id": "bourne01",
+   "label": "Part 1",
+   "source_start_s": 240.0,
+   "video": "stim/bourne01/video.mp4",
+   "width": 568
+  },
+  {
+   "audio_envelope": "stim/figures01/audio_envelope.json",
+   "duration_s": 15.0,
+   "fps": 30.0,
+   "group": "figures",
+   "has_audio": false,
+   "height": 240,
+   "id": "figures01",
+   "label": "Part 1",
+   "source_start_s": 180.0,
+   "video": "stim/figures01/video.mp4",
+   "width": 568
+  },
+  {
+   "audio_envelope": "stim/life01/audio_envelope.json",
+   "duration_s": 15.0,
+   "fps": 30.0,
+   "group": "life",
+   "has_audio": false,
+   "height": 240,
+   "id": "life01",
+   "label": "Part 1",
+   "source_start_s": 420.0,
+   "video": "stim/life01/video.mp4",
+   "width": 568
+  },
+  {
+   "audio_envelope": "stim/wolf01/audio_envelope.json",
+   "duration_s": 15.0,
+   "fps": 30.0,
+   "group": "wolf",
+   "has_audio": false,
+   "height": 240,
+   "id": "wolf01",
+   "label": "Part 1",
+   "source_start_s": 300.0,
+   "video": "stim/wolf01/video.mp4",
+   "width": 568
+  }
+ ],
+ "subjects": [
+  {
+   "atlas": "atlas/sub-01",
+   "id": "sub-01"
+  }
+ ],
+ "time_scale": 4
+}

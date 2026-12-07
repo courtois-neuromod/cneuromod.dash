@@ -34,5 +34,10 @@
     "commit": "b6f479e6f432e89ce23fdfb2827edb38300e8bcb",
     "origin": "https://github.com/courtois-neuromod/friends.dash"
   },
+  "movie10_dash": {
+    "ref": "c19715e",
+    "commit": "c19715e6418b9f5eb7573e01acd6d2ce83171898",
+    "origin": "https://github.com/courtois-neuromod/movie10.dash"
+  },
   "release_tag": "2026.12"
 }

@@ -1,4 +1,4 @@
-"""Copy the built demo players (from friends.dash) into the site."""
+"""Copy the built demo players (from friends.dash, movie10.dash, ...) into the site."""
 
 import json
 import shutil

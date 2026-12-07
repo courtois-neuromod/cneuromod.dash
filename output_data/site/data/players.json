@@ -8,5 +8,15 @@
     "size_bytes": 2857127,
     "brainsprite_version": "7ea4e77",
     "commit": "b6f479e6f432e89ce23fdfb2827edb38300e8bcb"
+  },
+  {
+    "id": "movie10",
+    "dataset": "movie10",
+    "label": "movie10 player",
+    "src": "movie10/index.html",
+    "runs": 4,
+    "size_bytes": 2520399,
+    "brainsprite_version": "7ea4e77",
+    "commit": "c19715e6418b9f5eb7573e01acd6d2ce83171898"
   }
 ]

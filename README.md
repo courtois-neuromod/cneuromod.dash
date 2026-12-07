@@ -14,8 +14,8 @@ uv run invoke serve          # http://localhost:8000, with HTTP Range (the playe
 
 Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
 `cneuromod.all` (release 2026.12), `cneuromod.all.statistics` (numbers), `cneuromod.all.qa_figures`
-(tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash` (the embedded demo player and demo
-bundle), plus the figure sources for the validation cards.
+(tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash` and `movie10.dash` (the embedded
+demo players and demo bundles), plus the figure sources for the validation cards.
 No number is typed into a template. Bump a pin deliberately, re-run, commit `output_data/site`.
 
 Each category page is a dataset selector: one tab per dataset, labelled with its maturity emoji
@@ -30,8 +30,11 @@ button. The Friends player comes from friends.dash's tracked `output_data/demo_p
 Its brain lane opens on the cortical surface (an fsaverage5 montage) and switches to the volume
 (three slices, every parcel including subcortex and cerebellum) with its `surface | volume` control.
 The video carries the annotations of the events lane: the sentence being said as a subtitle that fills word by word as it is spoken, the
-current scene, and a flash at each shot cut, in the colour of their rows (an `annotations` checkbox hides them). `verify` checks
-the demo bundle is complete, under its size budget and has no audio track, and that the whole
+current scene, and a flash at each shot cut, in the colour of their rows (an `annotations` checkbox hides them).
+The movie10 player comes the same way from movie10.dash (sub-01, one 60 s clip per film, no
+annotations: no events lane, no video overlays). Both dashboards build on the same shared code,
+cndash (`courtois-neuromod/cneuromod.dash.code`). `verify` checks each
+demo bundle is complete, under its size budget and has no audio track, and that the whole
 site stays under `site_budget_bytes`.
 
 Sprites, colour scaling and PNG encoding come from the brainsprite Python library (`viewer_substitute.fit`).
