@@ -29,7 +29,7 @@ button. The Friends player comes from friends.dash's tracked `output_data/demo_p
 `output_data/demo/` (sub-03, six blurred, silent 60 s clips played at 4x), with its own pinned brainsprite build.
 Its brain lane opens on the cortical surface (an fsaverage5 montage) and switches to the volume
 (three slices, every parcel including subcortex and cerebellum) with its `surface | volume` control.
-The video carries the annotations of the events lane: the sentence being said as a subtitle, the
+The video carries the annotations of the events lane: the sentence being said as a subtitle that fills word by word as it is spoken, the
 current scene, and a flash at each shot cut, in the colour of their rows (an `annotations` checkbox hides them). `verify` checks
 the demo bundle is complete, under its size budget and has no audio track, and that the whole
 site stays under `site_budget_bytes`.
