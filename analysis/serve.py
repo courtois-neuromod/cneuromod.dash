@@ -23,7 +23,7 @@ _RANGE = re.compile(r"^bytes=(\d*)-(\d*)$")
 MIME = {
     ".js": "text/javascript", ".mjs": "text/javascript", ".bin": "application/octet-stream",
     ".mp4": "video/mp4", ".json": "application/json", ".css": "text/css",
-    ".html": "text/html", ".png": "image/png", ".woff2": "font/woff2",
+    ".html": "text/html", ".png": "image/png", ".webp": "image/webp", ".woff2": "font/woff2",
 }
 
 

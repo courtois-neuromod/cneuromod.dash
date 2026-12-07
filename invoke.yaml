@@ -52,13 +52,13 @@ upstream:
     url: https://github.com/courtois-neuromod/friends.dash
     source: ../friends.dash
     output_dir: source_data/friends_dash
-    ref: 093973a   # player: lane time readouts on the clip clock, from 0
+    ref: 121db6c   # demo: format 0.8.0, background as WebP (bg_file)
   movie10_dash:
     # Built demo player (output_data/demo_player) and demo bundle (output_data/demo).
     url: https://github.com/courtois-neuromod/movie10.dash
     source: ../movie10.dash
     output_dir: source_data/movie10_dash
-    ref: 191353c   # player: lane time readouts on the clip clock, from 0
+    ref: 4fef6c9   # demo: format 0.8.0, background as WebP (bg_file)
 
 # Players linked from dataset cards ("Open the demo"). `run-players` copies player_dir to site/<id>/ and
 # bundle_dir to site/<id>/bundle/ (both relative to the upstream checkout).

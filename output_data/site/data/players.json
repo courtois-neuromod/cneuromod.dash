@@ -5,9 +5,9 @@
     "label": "Friends player",
     "src": "friends/index.html",
     "runs": 6,
-    "size_bytes": 6283748,
+    "size_bytes": 2369763,
     "brainsprite_version": "7ea4e77",
-    "commit": "093973ab052e97f88c98080c6d8d8913d8eccc5b"
+    "commit": "121db6ce4e66921360d68dba8e8cfccda07e6efb"
   },
   {
     "id": "movie10",
@@ -15,8 +15,8 @@
     "label": "movie10 player",
     "src": "movie10/index.html",
     "runs": 4,
-    "size_bytes": 6002479,
+    "size_bytes": 2088494,
     "brainsprite_version": "7ea4e77",
-    "commit": "191353c543afe15d17bd055b03003f3ca5ef7e1f"
+    "commit": "4fef6c9ab2b072c0d99a0c3e735570ea306916c2"
   }
 ]

@@ -34,9 +34,13 @@ current scene, and a flash at each shot cut, in the colour of their rows (an `an
 The movie10 player comes the same way from movie10.dash (sub-01, one 60 s clip per film, the
 speech track only: subtitles from the movie10.annotations transcripts, no scenes or shot cuts).
 Both players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`). Both dashboards build on the same shared code,
-cndash (`courtois-neuromod/cneuromod.dash.code`). `verify` checks each
-demo bundle is complete, under its size budget and has no audio track, and that the whole
-site stays under `site_budget_bytes`.
+cndash (`courtois-neuromod/cneuromod.dash.code`). The atlas backgrounds (the MNI template,
+`bg.webp` at WebP q85, and the surface montage `surf_bg.png`) are the same in every player:
+`run-players` moves them to `site/shared/templates/<sha8>/`, one copy per content hash, and
+points each bundle's `parcels.json` `bg_file` at it (bundle format `0.8.0`; an older bundle keeps
+its own copies). A new demo thus adds about 2 MB, its own videos, labels and data. `verify` checks each
+demo bundle is complete, its backgrounds are in `shared/`, it is under its size budget and has no
+audio track, and that the whole site stays under `site_budget_bytes`.
 
 Sprites, colour scaling and PNG encoding come from the brainsprite Python library (`viewer_substitute.fit`).
 

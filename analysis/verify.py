@@ -1,6 +1,7 @@
 """Checks on the generated site."""
 
 import json
+import os
 import re
 from pathlib import Path
 
@@ -45,6 +46,25 @@ def _has_audio_track(path):
     return walk(0, len(data))
 
 
+def _backgrounds(site_dir, pid, atlas_dir, problems):
+    """The background pictures parcels.json names (`bg_file`, `surface.bg_file`; defaults
+    bg.png / surf_bg.png). Each must sit in site/shared/ (players.py hoists them there, so a
+    template is served once for all players)."""
+    try:
+        pj = json.loads((atlas_dir / "parcels.json").read_text())
+    except (OSError, ValueError):
+        return []  # reported as missing by the caller
+    blocks = [(pj, "bg.png")] + ([(pj["surface"], "surf_bg.png")] if "surface" in pj else [])
+    out = []
+    for block, default in blocks:
+        path = (atlas_dir / block.get("bg_file", default)).resolve()
+        if not path.is_relative_to((site_dir / "shared").resolve()):
+            problems.append(f"player {pid}: background {block.get('bg_file', default)} of "
+                            f"{atlas_dir.relative_to(site_dir)} is not in shared/")
+        out.append(path)
+    return out
+
+
 def _check_player(site_dir, player):
     """Problems with one player under site/<id>/."""
     pid = player["id"]
@@ -81,10 +101,11 @@ def _check_player(site_dir, player):
         needed += [base / f"{lane}.bin" for lane, on in run.get("lanes", {}).items() if on]
     for sub in index.get("subjects", []):
         if sub.get("atlas"):
-            needed += [bundle / sub["atlas"] / n for n in ("bg.png", "labels.png", "parcels.json")]
+            needed += [bundle / sub["atlas"] / n for n in ("labels.png", "parcels.json")]
+            needed += _backgrounds(site_dir, pid, bundle / sub["atlas"], problems)
     for path in needed:
         if not path.exists():
-            problems.append(f"player {pid}: missing {path.relative_to(site_dir)}")
+            problems.append(f"player {pid}: missing {os.path.relpath(path, site_dir)}")
 
     files = [f for f in root.rglob("*") if f.is_file()]
     for f in files:

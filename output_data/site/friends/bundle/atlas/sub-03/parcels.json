@@ -1,4 +1,5 @@
 {
+ "bg_file": "../../../../shared/templates/6795df28/bg.webp",
  "bg_sprite": {
   "affine": [
    [
@@ -12548,6 +12549,7 @@
   }
  },
  "surface": {
+  "bg_file": "../../../../shared/templates/aa66c100/surf_bg.png",
   "centers": [
    [
     184,
