@@ -27,12 +27,13 @@ to `site/<id>/` and its demo bundle to `site/<id>/bundle/`, and lists them in
 `site/data/players.json`; the matching dataset card links to it with an "Open the demo"
 button. The Friends player comes from friends.dash's tracked `output_data/demo_player/` and
 `output_data/demo/` (sub-03, six blurred, silent 60 s clips played at 4x), with its own pinned brainsprite build.
-Its brain lane opens on the cortical surface (an fsaverage5 montage) and switches to the volume
-(three slices, every parcel including subcortex and cerebellum) with its `surface | volume` control.
+Its brain lane opens on the cortical surface (an fsaverage montage, rendered at dpi 200) and switches to the volume
+(three slices over the 1 mm MNI152NLin2009cAsym T1, every parcel including subcortex and cerebellum) with its `surface | volume` control.
 The video carries the annotations of the events lane: the sentence being said as a subtitle that fills word by word as it is spoken, the
 current scene, and a flash at each shot cut, in the colour of their rows (an `annotations` checkbox hides them).
-The movie10 player comes the same way from movie10.dash (sub-01, one 60 s clip per film, no
-annotations: no events lane, no video overlays). Both dashboards build on the same shared code,
+The movie10 player comes the same way from movie10.dash (sub-01, one 60 s clip per film, the
+speech track only: subtitles from the movie10.annotations transcripts, no scenes or shot cuts).
+Both players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`). Both dashboards build on the same shared code,
 cndash (`courtois-neuromod/cneuromod.dash.code`). `verify` checks each
 demo bundle is complete, under its size budget and has no audio track, and that the whole
 site stays under `site_budget_bytes`.

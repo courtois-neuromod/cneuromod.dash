@@ -1,0 +1,274 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 0.525,
+     "label": "Then suddenly there are three.",
+     "onset_s": 0.94,
+     "words": [
+      {
+       "duration_s": 0.096,
+       "onset_s": 0.94,
+       "text": "Then"
+      },
+      {
+       "duration_s": 0.156,
+       "onset_s": 1.048,
+       "text": "suddenly"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 1.222,
+       "text": "there"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 1.274,
+       "text": "are"
+      },
+      {
+       "duration_s": 0.143,
+       "onset_s": 1.322,
+       "text": "three."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.48,
+     "label": "The female is slower to realize",
+     "onset_s": 4.4875,
+     "words": [
+      {
+       "duration_s": 0.078,
+       "onset_s": 4.4875,
+       "text": "The"
+      },
+      {
+       "duration_s": 0.102,
+       "onset_s": 4.5715,
+       "text": "female"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 4.6855,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 4.7395,
+       "text": "slower"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 4.8235,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.088,
+       "onset_s": 4.8795,
+       "text": "realize"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.725,
+     "label": "the danger, and the cheetahs switch targets.",
+     "onset_s": 4.9775,
+     "words": [
+      {
+       "duration_s": 0.044,
+       "onset_s": 4.9775,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.112,
+       "onset_s": 5.0295,
+       "text": "danger,"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 5.1595,
+       "text": "and"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 5.2115,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.126,
+       "onset_s": 5.2515,
+       "text": "cheetahs"
+      },
+      {
+       "duration_s": 0.066,
+       "onset_s": 5.3875,
+       "text": "switch"
+      },
+      {
+       "duration_s": 0.237,
+       "onset_s": 5.4655,
+       "text": "targets."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.652,
+     "label": "It takes the combined effort and weight of",
+     "onset_s": 12.4825,
+     "words": [
+      {
+       "duration_s": 0.084,
+       "onset_s": 12.4825,
+       "text": "It"
+      },
+      {
+       "duration_s": 0.072,
+       "onset_s": 12.5745,
+       "text": "takes"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 12.6545,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.132,
+       "onset_s": 12.7045,
+       "text": "combined"
+      },
+      {
+       "duration_s": 0.084,
+       "onset_s": 12.8545,
+       "text": "effort"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 12.9505,
+       "text": "and"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 13.0125,
+       "text": "weight"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 13.0745,
+       "text": "of"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.986,
+     "label": "all three brothers to bring down this powerful bird.",
+     "onset_s": 13.1485,
+     "words": [
+      {
+       "duration_s": 0.072,
+       "onset_s": 13.1485,
+       "text": "all"
+      },
+      {
+       "duration_s": 0.074,
+       "onset_s": 13.2365,
+       "text": "three"
+      },
+      {
+       "duration_s": 0.184,
+       "onset_s": 13.3265,
+       "text": "brothers"
+      },
+      {
+       "duration_s": 0.074,
+       "onset_s": 13.5565,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 13.6365,
+       "text": "bring"
+      },
+      {
+       "duration_s": 0.064,
+       "onset_s": 13.7005,
+       "text": "down"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 13.7785,
+       "text": "this"
+      },
+      {
+       "duration_s": 0.122,
+       "onset_s": 13.8425,
+       "text": "powerful"
+      },
+      {
+       "duration_s": 0.156,
+       "onset_s": 13.9785,
+       "text": "bird."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.8315,
+     "label": "Even now, the ostrich could land a fatal kick.",
+     "onset_s": 14.1685,
+     "words": [
+      {
+       "duration_s": 0.092,
+       "onset_s": 14.1685,
+       "text": "Even"
+      },
+      {
+       "duration_s": 0.068,
+       "onset_s": 14.2765,
+       "text": "now,"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 14.3585,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.132,
+       "onset_s": 14.4065,
+       "text": "ostrich"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 14.5505,
+       "text": "could"
+      },
+      {
+       "duration_s": 0.072,
+       "onset_s": 14.6045,
+       "text": "land"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 14.6945,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.096,
+       "onset_s": 14.7465,
+       "text": "fatal"
+      },
+      {
+       "duration_s": 0.1475,
+       "onset_s": 14.8525,
+       "text": "kick."
+      }
+     ]
+    }
+   ],
+   "id": "speech",
+   "kind": "interval",
+   "label": "Speech"
+  }
+ ]
+}

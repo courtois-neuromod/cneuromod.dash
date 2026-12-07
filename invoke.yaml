@@ -52,13 +52,13 @@ upstream:
     url: https://github.com/courtois-neuromod/friends.dash
     source: ../friends.dash
     output_dir: source_data/friends_dash
-    ref: b6f479e   # the cndash split (format 0.7.0: seasons -> groups)
+    ref: 29958c0   # 1 mm asym T1, fsaverage surface at dpi 200
   movie10_dash:
     # Built demo player (output_data/demo_player) and demo bundle (output_data/demo).
     url: https://github.com/courtois-neuromod/movie10.dash
     source: ../movie10.dash
     output_dir: source_data/movie10_dash
-    ref: c19715e   # one 60 s clip per film
+    ref: 622ded9   # speech subtitles, default parcel 174, 1 mm asym T1, fsaverage at dpi 200
 
 # Players linked from dataset cards ("Open the demo"). `run-players` copies player_dir to site/<id>/ and
 # bundle_dir to site/<id>/bundle/ (both relative to the upstream checkout).
@@ -69,19 +69,19 @@ players:
     upstream: friends_dash
     player_dir: output_data/demo_player
     bundle_dir: output_data/demo
-    max_total_bytes: 6000000       # same budget as friends.dash demo.max_total_bytes
-    max_file_bytes: 2000000
+    max_total_bytes: 9000000       # same budget as friends.dash demo.max_total_bytes
+    max_file_bytes: 4500000
   - id: movie10                    # served under site/movie10/
     dataset: movie10
     label: movie10 player
     upstream: movie10_dash
     player_dir: output_data/demo_player
     bundle_dir: output_data/demo
-    max_total_bytes: 6000000       # same budget as movie10.dash demo.max_total_bytes
-    max_file_bytes: 2000000
+    max_total_bytes: 9000000       # same budget as movie10.dash demo.max_total_bytes
+    max_file_bytes: 4500000
 
 # The whole site stays under this (bytes); `verify` fails above it.
-site_budget_bytes: 60000000
+site_budget_bytes: 70000000
 
 # Shared colour scales (fixed across subjects/datasets so maps are comparable).
 tsnr:

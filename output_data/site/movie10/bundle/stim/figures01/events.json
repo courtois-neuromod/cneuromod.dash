@@ -1,0 +1,662 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 0.478,
+     "label": "We all gonna end up unemployed riding around",
+     "onset_s": 0.0285,
+     "words": [
+      {
+       "duration_s": 0.068,
+       "onset_s": 0.0285,
+       "text": "We"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 0.1045,
+       "text": "all"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 0.1545,
+       "text": "gonna"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 0.1985,
+       "text": "end"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 0.2285,
+       "text": "up"
+      },
+      {
+       "duration_s": 0.128,
+       "onset_s": 0.2585,
+       "text": "unemployed"
+      },
+      {
+       "duration_s": 0.062,
+       "onset_s": 0.3945,
+       "text": "riding"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 0.4645,
+       "text": "around"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.492,
+     "label": "in this pile of junk to work every day.",
+     "onset_s": 0.5145,
+     "words": [
+      {
+       "duration_s": 0.024,
+       "onset_s": 0.5145,
+       "text": "in"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 0.5405,
+       "text": "this"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 0.5845,
+       "text": "pile"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 0.6425,
+       "text": "of"
+      },
+      {
+       "duration_s": 0.076,
+       "onset_s": 0.6945,
+       "text": "junk"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 0.7765,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 0.8325,
+       "text": "work"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 0.8925,
+       "text": "every"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 0.9365,
+       "text": "day."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.576,
+     "label": "You're welcome to walk the 16 miles or",
+     "onset_s": 1.0245,
+     "words": [
+      {
+       "duration_s": 0.056,
+       "onset_s": 1.0245,
+       "text": "You're"
+      },
+      {
+       "duration_s": 0.064,
+       "onset_s": 1.0865,
+       "text": "welcome"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 1.1565,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 1.1885,
+       "text": "walk"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 1.2345,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.08,
+       "onset_s": 1.2925,
+       "text": "16"
+      },
+      {
+       "duration_s": 0.132,
+       "onset_s": 1.3925,
+       "text": "miles"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 1.5485,
+       "text": "or"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.331,
+     "label": "sit in the back of the bus.",
+     "onset_s": 1.6565,
+     "words": [
+      {
+       "duration_s": 0.04,
+       "onset_s": 1.6565,
+       "text": "sit"
+      },
+      {
+       "duration_s": 0.024,
+       "onset_s": 1.7045,
+       "text": "in"
+      },
+      {
+       "duration_s": 0.024,
+       "onset_s": 1.7305,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 1.7585,
+       "text": "back"
+      },
+      {
+       "duration_s": 0.022,
+       "onset_s": 1.7965,
+       "text": "of"
+      },
+      {
+       "duration_s": 0.024,
+       "onset_s": 1.8205,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.139,
+       "onset_s": 1.8485,
+       "text": "bus."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.345,
+     "label": "I won't do neither.",
+     "onset_s": 2.3125,
+     "words": [
+      {
+       "duration_s": 0.078,
+       "onset_s": 2.3125,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 2.3965,
+       "text": "won't"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 2.4545,
+       "text": "do"
+      },
+      {
+       "duration_s": 0.161,
+       "onset_s": 2.4965,
+       "text": "neither."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.345,
+     "label": "I'll hitchhike.",
+     "onset_s": 2.9025,
+     "words": [
+      {
+       "duration_s": 0.104,
+       "onset_s": 2.9025,
+       "text": "I'll"
+      },
+      {
+       "duration_s": 0.233,
+       "onset_s": 3.0145,
+       "text": "hitchhike."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.235,
+     "label": "Girls.",
+     "onset_s": 4.285,
+     "words": [
+      {
+       "duration_s": 0.235,
+       "onset_s": 4.285,
+       "text": "Girls."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.47,
+     "label": "No crime in a broken down car.",
+     "onset_s": 6.105,
+     "words": [
+      {
+       "duration_s": 0.09,
+       "onset_s": 6.105,
+       "text": "No"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 6.205,
+       "text": "crime"
+      },
+      {
+       "duration_s": 0.03,
+       "onset_s": 6.267,
+       "text": "in"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 6.301,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.068,
+       "onset_s": 6.331,
+       "text": "broken"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 6.407,
+       "text": "down"
+      },
+      {
+       "duration_s": 0.11,
+       "onset_s": 6.465,
+       "text": "car."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.456,
+     "label": "No crime being negro neither.",
+     "onset_s": 6.605,
+     "words": [
+      {
+       "duration_s": 0.064,
+       "onset_s": 6.605,
+       "text": "No"
+      },
+      {
+       "duration_s": 0.074,
+       "onset_s": 6.677,
+       "text": "crime"
+      },
+      {
+       "duration_s": 0.064,
+       "onset_s": 6.763,
+       "text": "being"
+      },
+      {
+       "duration_s": 0.096,
+       "onset_s": 6.841,
+       "text": "negro"
+      },
+      {
+       "duration_s": 0.11,
+       "onset_s": 6.951,
+       "text": "neither."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.348,
+     "label": "Button it up, Mary.",
+     "onset_s": 7.083,
+     "words": [
+      {
+       "duration_s": 0.076,
+       "onset_s": 7.083,
+       "text": "Button"
+      },
+      {
+       "duration_s": 0.024,
+       "onset_s": 7.167,
+       "text": "it"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 7.193,
+       "text": "up,"
+      },
+      {
+       "duration_s": 0.186,
+       "onset_s": 7.245,
+       "text": "Mary."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.628,
+     "label": "Nobody wants to go to jail behind your mouth.",
+     "onset_s": 7.473,
+     "words": [
+      {
+       "duration_s": 0.11,
+       "onset_s": 7.473,
+       "text": "Nobody"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 7.589,
+       "text": "wants"
+      },
+      {
+       "duration_s": 0.02,
+       "onset_s": 7.621,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.018,
+       "onset_s": 7.643,
+       "text": "go"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 7.663,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.118,
+       "onset_s": 7.707,
+       "text": "jail"
+      },
+      {
+       "duration_s": 0.082,
+       "onset_s": 7.855,
+       "text": "behind"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 7.951,
+       "text": "your"
+      },
+      {
+       "duration_s": 0.078,
+       "onset_s": 8.023,
+       "text": "mouth."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.387,
+     "label": "I'll do my best, sugar.",
+     "onset_s": 8.113,
+     "words": [
+      {
+       "duration_s": 0.04,
+       "onset_s": 8.113,
+       "text": "I'll"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 8.159,
+       "text": "do"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 8.199,
+       "text": "my"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 8.247,
+       "text": "best,"
+      },
+      {
+       "duration_s": 0.195,
+       "onset_s": 8.305,
+       "text": "sugar."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.722,
+     "label": "Not a great place for three of y'all be having car trouble.",
+     "onset_s": 11.7375,
+     "words": [
+      {
+       "duration_s": 0.072,
+       "onset_s": 11.7375,
+       "text": "Not"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 11.8135,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 11.8435,
+       "text": "great"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 11.9055,
+       "text": "place"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 11.9595,
+       "text": "for"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 12.0015,
+       "text": "three"
+      },
+      {
+       "duration_s": 0.022,
+       "onset_s": 12.0415,
+       "text": "of"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 12.0655,
+       "text": "y'all"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 12.1275,
+       "text": "be"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 12.1795,
+       "text": "having"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 12.2375,
+       "text": "car"
+      },
+      {
+       "duration_s": 0.162,
+       "onset_s": 12.2975,
+       "text": "trouble."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.42,
+     "label": "We didn't pick the place, officer.",
+     "onset_s": 12.5035,
+     "words": [
+      {
+       "duration_s": 0.066,
+       "onset_s": 12.5035,
+       "text": "We"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 12.5735,
+       "text": "didn't"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 12.6115,
+       "text": "pick"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 12.6595,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.082,
+       "onset_s": 12.7015,
+       "text": "place,"
+      },
+      {
+       "duration_s": 0.118,
+       "onset_s": 12.8055,
+       "text": "officer."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.26,
+     "label": "It picked us.",
+     "onset_s": 12.9355,
+     "words": [
+      {
+       "duration_s": 0.04,
+       "onset_s": 12.9355,
+       "text": "It"
+      },
+      {
+       "duration_s": 0.076,
+       "onset_s": 12.9815,
+       "text": "picked"
+      },
+      {
+       "duration_s": 0.128,
+       "onset_s": 13.0675,
+       "text": "us."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.386,
+     "label": "You being disrespectful?",
+     "onset_s": 13.2315,
+     "words": [
+      {
+       "duration_s": 0.064,
+       "onset_s": 13.2315,
+       "text": "You"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 13.3015,
+       "text": "being"
+      },
+      {
+       "duration_s": 0.26,
+       "onset_s": 13.3575,
+       "text": "disrespectful?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.245,
+     "label": "No sir.",
+     "onset_s": 13.6575,
+     "words": [
+      {
+       "duration_s": 0.08,
+       "onset_s": 13.6575,
+       "text": "No"
+      },
+      {
+       "duration_s": 0.155,
+       "onset_s": 13.7475,
+       "text": "sir."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.356,
+     "label": "You have identification number?",
+     "onset_s": 14.0575,
+     "words": [
+      {
+       "duration_s": 0.072,
+       "onset_s": 14.0575,
+       "text": "You"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 14.1335,
+       "text": "have"
+      },
+      {
+       "duration_s": 0.146,
+       "onset_s": 14.1715,
+       "text": "identification"
+      },
+      {
+       "duration_s": 0.086,
+       "onset_s": 14.3275,
+       "text": "number?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.132,
+     "label": "Yes.",
+     "onset_s": 14.4355,
+     "words": [
+      {
+       "duration_s": 0.132,
+       "onset_s": 14.4355,
+       "text": "Yes."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.225,
+     "label": "Yes sir.",
+     "onset_s": 14.5975,
+     "words": [
+      {
+       "duration_s": 0.074,
+       "onset_s": 14.5975,
+       "text": "Yes"
+      },
+      {
+       "duration_s": 0.143,
+       "onset_s": 14.6795,
+       "text": "sir."
+      }
+     ]
+    }
+   ],
+   "id": "speech",
+   "kind": "interval",
+   "label": "Speech"
+  }
+ ]
+}

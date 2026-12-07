@@ -1,0 +1,854 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 0.434,
+     "label": "I want one final go round.",
+     "onset_s": 0.8525,
+     "words": [
+      {
+       "duration_s": 0.078,
+       "onset_s": 0.8525,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 0.9365,
+       "text": "want"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 0.9845,
+       "text": "one"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 1.0345,
+       "text": "final"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 1.1005,
+       "text": "go"
+      },
+      {
+       "duration_s": 0.132,
+       "onset_s": 1.1545,
+       "text": "round."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.324,
+     "label": "All teams listen up.",
+     "onset_s": 1.3245,
+     "words": [
+      {
+       "duration_s": 0.078,
+       "onset_s": 1.3245,
+       "text": "All"
+      },
+      {
+       "duration_s": 0.074,
+       "onset_s": 1.4125,
+       "text": "teams"
+      },
+      {
+       "duration_s": 0.062,
+       "onset_s": 1.4945,
+       "text": "listen"
+      },
+      {
+       "duration_s": 0.084,
+       "onset_s": 1.5645,
+       "text": "up."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.492,
+     "label": "We are standing by for final green.",
+     "onset_s": 1.6705,
+     "words": [
+      {
+       "duration_s": 0.056,
+       "onset_s": 1.6705,
+       "text": "We"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 1.7345,
+       "text": "are"
+      },
+      {
+       "duration_s": 0.084,
+       "onset_s": 1.7925,
+       "text": "standing"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 1.8845,
+       "text": "by"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 1.9585,
+       "text": "for"
+      },
+      {
+       "duration_s": 0.062,
+       "onset_s": 2.0225,
+       "text": "final"
+      },
+      {
+       "duration_s": 0.064,
+       "onset_s": 2.0985,
+       "text": "green."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.4985,
+     "label": "Survey two, I need to know when you've got eyes.",
+     "onset_s": 2.1725,
+     "words": [
+      {
+       "duration_s": 0.058,
+       "onset_s": 2.1725,
+       "text": "Survey"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 2.2365,
+       "text": "two,"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 2.2925,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 2.3285,
+       "text": "need"
+      },
+      {
+       "duration_s": 0.02,
+       "onset_s": 2.3585,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.024,
+       "onset_s": 2.3805,
+       "text": "know"
+      },
+      {
+       "duration_s": 0.02,
+       "onset_s": 2.4085,
+       "text": "when"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 2.4305,
+       "text": "you've"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 2.4605,
+       "text": "got"
+      },
+      {
+       "duration_s": 0.1665,
+       "onset_s": 2.5045,
+       "text": "eyes."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.2235,
+     "label": "This is survey two.",
+     "onset_s": 2.7205,
+     "words": [
+      {
+       "duration_s": 0.0655,
+       "onset_s": 2.7205,
+       "text": "This"
+      },
+      {
+       "duration_s": 0.03,
+       "onset_s": 2.788,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 2.824,
+       "text": "survey"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 2.902,
+       "text": "two."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.223,
+     "label": "I have eyes.",
+     "onset_s": 2.952,
+     "words": [
+      {
+       "duration_s": 0.03,
+       "onset_s": 2.952,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 2.986,
+       "text": "have"
+      },
+      {
+       "duration_s": 0.151,
+       "onset_s": 3.024,
+       "text": "eyes."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.255,
+     "label": "Copy that.",
+     "onset_s": 3.27,
+     "words": [
+      {
+       "duration_s": 0.104,
+       "onset_s": 3.27,
+       "text": "Copy"
+      },
+      {
+       "duration_s": 0.143,
+       "onset_s": 3.382,
+       "text": "that."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.395,
+     "label": "Survey one, this is Hub.",
+     "onset_s": 3.83,
+     "words": [
+      {
+       "duration_s": 0.124,
+       "onset_s": 3.83,
+       "text": "Survey"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 3.962,
+       "text": "one,"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 4.004,
+       "text": "this"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 4.036,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.151,
+       "onset_s": 4.074,
+       "text": "Hub."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.385,
+     "label": "Do you have visual contact?",
+     "onset_s": 4.41,
+     "words": [
+      {
+       "duration_s": 0.066,
+       "onset_s": 4.41,
+       "text": "Do"
+      },
+      {
+       "duration_s": 0.03,
+       "onset_s": 4.478,
+       "text": "you"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 4.514,
+       "text": "have"
+      },
+      {
+       "duration_s": 0.074,
+       "onset_s": 4.554,
+       "text": "visual"
+      },
+      {
+       "duration_s": 0.151,
+       "onset_s": 4.644,
+       "text": "contact?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.53,
+     "label": "Hub, this is survey one.",
+     "onset_s": 5.14,
+     "words": [
+      {
+       "duration_s": 0.184,
+       "onset_s": 5.14,
+       "text": "Hub,"
+      },
+      {
+       "duration_s": 0.072,
+       "onset_s": 5.362,
+       "text": "this"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 5.442,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.098,
+       "onset_s": 5.508,
+       "text": "survey"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 5.618,
+       "text": "one."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.355,
+     "label": "Mobile one is in motion.",
+     "onset_s": 5.68,
+     "words": [
+      {
+       "duration_s": 0.07,
+       "onset_s": 5.68,
+       "text": "Mobile"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 5.76,
+       "text": "one"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 5.804,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 5.836,
+       "text": "in"
+      },
+      {
+       "duration_s": 0.161,
+       "onset_s": 5.874,
+       "text": "motion."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.475,
+     "label": "Survey three, that is good.",
+     "onset_s": 7.04,
+     "words": [
+      {
+       "duration_s": 0.14,
+       "onset_s": 7.04,
+       "text": "Survey"
+      },
+      {
+       "duration_s": 0.08,
+       "onset_s": 7.19,
+       "text": "three,"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 7.29,
+       "text": "that"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 7.336,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.141,
+       "onset_s": 7.374,
+       "text": "good."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.142,
+     "label": "Hub.",
+     "onset_s": 8.36,
+     "words": [
+      {
+       "duration_s": 0.142,
+       "onset_s": 8.36,
+       "text": "Hub."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.574,
+     "label": "Director Marshall, Langley.",
+     "onset_s": 8.526,
+     "words": [
+      {
+       "duration_s": 0.076,
+       "onset_s": 8.526,
+       "text": "Director"
+      },
+      {
+       "duration_s": 0.096,
+       "onset_s": 8.616,
+       "text": "Marshall,"
+      },
+      {
+       "duration_s": 0.374,
+       "onset_s": 8.726,
+       "text": "Langley."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.16,
+     "label": "Langley.",
+     "onset_s": 9.3225,
+     "words": [
+      {
+       "duration_s": 0.16,
+       "onset_s": 9.3225,
+       "text": "Langley."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.255,
+     "label": "Stand by, please.",
+     "onset_s": 9.5025,
+     "words": [
+      {
+       "duration_s": 0.054,
+       "onset_s": 9.5025,
+       "text": "Stand"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 9.5645,
+       "text": "by,"
+      },
+      {
+       "duration_s": 0.143,
+       "onset_s": 9.6145,
+       "text": "please."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.54,
+     "label": "Martin, come here.",
+     "onset_s": 10.2125,
+     "words": [
+      {
+       "duration_s": 0.225,
+       "onset_s": 10.2125,
+       "text": "Martin,"
+      },
+      {
+       "duration_s": 0.09,
+       "onset_s": 10.5125,
+       "text": "come"
+      },
+      {
+       "duration_s": 0.14,
+       "onset_s": 10.6125,
+       "text": "here."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.448,
+     "label": "So is Donny and Jack Weller.",
+     "onset_s": 10.7925,
+     "words": [
+      {
+       "duration_s": 0.068,
+       "onset_s": 10.7925,
+       "text": "So"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 10.8665,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.056,
+       "onset_s": 10.8985,
+       "text": "Donny"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 10.9585,
+       "text": "and"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 10.9965,
+       "text": "Jack"
+      },
+      {
+       "duration_s": 0.196,
+       "onset_s": 11.0445,
+       "text": "Weller."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.64,
+     "label": "We understand you're using the full allocation for this buy.",
+     "onset_s": 11.2865,
+     "words": [
+      {
+       "duration_s": 0.074,
+       "onset_s": 11.2865,
+       "text": "We"
+      },
+      {
+       "duration_s": 0.058,
+       "onset_s": 11.3665,
+       "text": "understand"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 11.4385,
+       "text": "you're"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 11.4785,
+       "text": "using"
+      },
+      {
+       "duration_s": 0.03,
+       "onset_s": 11.5245,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 11.5585,
+       "text": "full"
+      },
+      {
+       "duration_s": 0.114,
+       "onset_s": 11.6045,
+       "text": "allocation"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 11.7305,
+       "text": "for"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 11.7685,
+       "text": "this"
+      },
+      {
+       "duration_s": 0.104,
+       "onset_s": 11.8225,
+       "text": "buy."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.32,
+     "label": "It's where we came out.",
+     "onset_s": 11.9545,
+     "words": [
+      {
+       "duration_s": 0.066,
+       "onset_s": 11.9545,
+       "text": "It's"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 12.0265,
+       "text": "where"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 12.0665,
+       "text": "we"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 12.0985,
+       "text": "came"
+      },
+      {
+       "duration_s": 0.122,
+       "onset_s": 12.1525,
+       "text": "out."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.306,
+     "label": "It's a lot of money, Pam.",
+     "onset_s": 12.3085,
+     "words": [
+      {
+       "duration_s": 0.062,
+       "onset_s": 12.3085,
+       "text": "It's"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 12.3765,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 12.4085,
+       "text": "lot"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 12.4385,
+       "text": "of"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 12.4685,
+       "text": "money,"
+      },
+      {
+       "duration_s": 0.1,
+       "onset_s": 12.5145,
+       "text": "Pam."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.418,
+     "label": "For a thief, a mole.",
+     "onset_s": 12.6385,
+     "words": [
+      {
+       "duration_s": 0.046,
+       "onset_s": 12.6385,
+       "text": "For"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 12.6885,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.11,
+       "onset_s": 12.7265,
+       "text": "thief,"
+      },
+      {
+       "duration_s": 0.056,
+       "onset_s": 12.8645,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.13,
+       "onset_s": 12.9265,
+       "text": "mole."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.406,
+     "label": "If it does nothing more than narrow the list of",
+     "onset_s": 13.0845,
+     "words": [
+      {
+       "duration_s": 0.05,
+       "onset_s": 13.0845,
+       "text": "If"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 13.1385,
+       "text": "it"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 13.1685,
+       "text": "does"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 13.2065,
+       "text": "nothing"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 13.2545,
+       "text": "more"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 13.2965,
+       "text": "than"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 13.3285,
+       "text": "narrow"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 13.3865,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 13.4185,
+       "text": "list"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 13.4565,
+       "text": "of"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.514,
+     "label": "suspects, it's a bargain at ten times the price.",
+     "onset_s": 13.4965,
+     "words": [
+      {
+       "duration_s": 0.084,
+       "onset_s": 13.4965,
+       "text": "suspects,"
+      },
+      {
+       "duration_s": 0.022,
+       "onset_s": 13.5865,
+       "text": "it's"
+      },
+      {
+       "duration_s": 0.018,
+       "onset_s": 13.6105,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.064,
+       "onset_s": 13.6305,
+       "text": "bargain"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 13.6985,
+       "text": "at"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 13.7285,
+       "text": "ten"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 13.7665,
+       "text": "times"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 13.8225,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.152,
+       "onset_s": 13.8585,
+       "text": "price."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.451,
+     "label": "Hub, this is survey two.",
+     "onset_s": 14.0565,
+     "words": [
+      {
+       "duration_s": 0.098,
+       "onset_s": 14.0565,
+       "text": "Hub,"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 14.1685,
+       "text": "this"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 14.2165,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.096,
+       "onset_s": 14.2565,
+       "text": "survey"
+      },
+      {
+       "duration_s": 0.145,
+       "onset_s": 14.3625,
+       "text": "two."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.3875,
+     "label": "Escort is breaking off.",
+     "onset_s": 14.6125,
+     "words": [
+      {
+       "duration_s": 0.12,
+       "onset_s": 14.6125,
+       "text": "Escort"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 14.7425,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.086,
+       "onset_s": 14.7865,
+       "text": "breaking"
+      },
+      {
+       "duration_s": 0.1175,
+       "onset_s": 14.8825,
+       "text": "off."
+      }
+     ]
+    }
+   ],
+   "id": "speech",
+   "kind": "interval",
+   "label": "Speech"
+  }
+ ]
+}

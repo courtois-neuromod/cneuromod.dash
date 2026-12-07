@@ -1,0 +1,1167 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 0.015,
+     "label": "You are lower than pond scum.",
+     "onset_s": 0.0,
+     "words": [
+      {
+       "duration_s": 0.0,
+       "onset_s": 0.0,
+       "text": "You"
+      },
+      {
+       "duration_s": 0.0,
+       "onset_s": 0.0,
+       "text": "are"
+      },
+      {
+       "duration_s": 0.0,
+       "onset_s": 0.0,
+       "text": "lower"
+      },
+      {
+       "duration_s": 0.0,
+       "onset_s": 0.0,
+       "text": "than"
+      },
+      {
+       "duration_s": 0.0,
+       "onset_s": 0.0,
+       "text": "pond"
+      },
+      {
+       "duration_s": 0.015,
+       "onset_s": 0.0,
+       "text": "scum."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.895,
+     "label": "You got a problem with that, Jordan?",
+     "onset_s": 0.18,
+     "words": [
+      {
+       "duration_s": 0.072,
+       "onset_s": 0.18,
+       "text": "You"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 0.256,
+       "text": "got"
+      },
+      {
+       "duration_s": 0.02,
+       "onset_s": 0.286,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 0.308,
+       "text": "problem"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 0.368,
+       "text": "with"
+      },
+      {
+       "duration_s": 0.141,
+       "onset_s": 0.414,
+       "text": "that,"
+      },
+      {
+       "duration_s": 0.245,
+       "onset_s": 0.83,
+       "text": "Jordan?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.18,
+     "label": "No.",
+     "onset_s": 1.23,
+     "words": [
+      {
+       "duration_s": 0.18,
+       "onset_s": 1.23,
+       "text": "No."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.2275,
+     "label": "No problem at all.",
+     "onset_s": 1.45,
+     "words": [
+      {
+       "duration_s": 0.08,
+       "onset_s": 1.45,
+       "text": "No"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 1.54,
+       "text": "problem"
+      },
+      {
+       "duration_s": 0.03,
+       "onset_s": 1.592,
+       "text": "at"
+      },
+      {
+       "duration_s": 0.0515,
+       "onset_s": 1.626,
+       "text": "all."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.0585,
+     "label": "Good.",
+     "onset_s": 1.69,
+     "words": [
+      {
+       "duration_s": 0.0585,
+       "onset_s": 1.69,
+       "text": "Good."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.322,
+     "label": "Because that is what you are.",
+     "onset_s": 1.7605,
+     "words": [
+      {
+       "duration_s": 0.052,
+       "onset_s": 1.7605,
+       "text": "Because"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 1.8225,
+       "text": "that"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 1.8665,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 1.9065,
+       "text": "what"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 1.9545,
+       "text": "you"
+      },
+      {
+       "duration_s": 0.078,
+       "onset_s": 2.0045,
+       "text": "are."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.255,
+     "label": "Pond scum.",
+     "onset_s": 2.1025,
+     "words": [
+      {
+       "duration_s": 0.08,
+       "onset_s": 2.1025,
+       "text": "Pond"
+      },
+      {
+       "duration_s": 0.165,
+       "onset_s": 2.1925,
+       "text": "scum."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.682,
+     "label": "Your job is connector, which means that you will",
+     "onset_s": 2.4525,
+     "words": [
+      {
+       "duration_s": 0.09,
+       "onset_s": 2.4525,
+       "text": "Your"
+      },
+      {
+       "duration_s": 0.056,
+       "onset_s": 2.5525,
+       "text": "job"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 2.6205,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.13,
+       "onset_s": 2.6825,
+       "text": "connector,"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 2.8225,
+       "text": "which"
+      },
+      {
+       "duration_s": 0.116,
+       "onset_s": 2.8825,
+       "text": "means"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 3.0305,
+       "text": "that"
+      },
+      {
+       "duration_s": 0.02,
+       "onset_s": 3.0885,
+       "text": "you"
+      },
+      {
+       "duration_s": 0.024,
+       "onset_s": 3.1105,
+       "text": "will"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.534,
+     "label": "be dialing the phone over 500 times a",
+     "onset_s": 3.1385,
+     "words": [
+      {
+       "duration_s": 0.026,
+       "onset_s": 3.1385,
+       "text": "be"
+      },
+      {
+       "duration_s": 0.082,
+       "onset_s": 3.1685,
+       "text": "dialing"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 3.2565,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 3.2885,
+       "text": "phone"
+      },
+      {
+       "duration_s": 0.058,
+       "onset_s": 3.3505,
+       "text": "over"
+      },
+      {
+       "duration_s": 0.132,
+       "onset_s": 3.4205,
+       "text": "500"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 3.5625,
+       "text": "times"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 3.6225,
+       "text": "a"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.844,
+     "label": "day trying to connect me with wealthy business owners.",
+     "onset_s": 3.6825,
+     "words": [
+      {
+       "duration_s": 0.104,
+       "onset_s": 3.6825,
+       "text": "day"
+      },
+      {
+       "duration_s": 0.074,
+       "onset_s": 3.8145,
+       "text": "trying"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 3.9005,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.076,
+       "onset_s": 3.9545,
+       "text": "connect"
+      },
+      {
+       "duration_s": 0.068,
+       "onset_s": 4.0465,
+       "text": "me"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 4.1285,
+       "text": "with"
+      },
+      {
+       "duration_s": 0.106,
+       "onset_s": 4.1925,
+       "text": "wealthy"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 4.3105,
+       "text": "business"
+      },
+      {
+       "duration_s": 0.13,
+       "onset_s": 4.3965,
+       "text": "owners."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.54,
+     "label": "And until you pass your series seven, that",
+     "onset_s": 4.5545,
+     "words": [
+      {
+       "duration_s": 0.068,
+       "onset_s": 4.5545,
+       "text": "And"
+      },
+      {
+       "duration_s": 0.056,
+       "onset_s": 4.6325,
+       "text": "until"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 4.7005,
+       "text": "you"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 4.7465,
+       "text": "pass"
+      },
+      {
+       "duration_s": 0.03,
+       "onset_s": 4.7945,
+       "text": "your"
+      },
+      {
+       "duration_s": 0.086,
+       "onset_s": 4.8285,
+       "text": "series"
+      },
+      {
+       "duration_s": 0.094,
+       "onset_s": 4.9385,
+       "text": "seven,"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 5.0525,
+       "text": "that"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.314,
+     "label": "is all you're gonna fucking be doing.",
+     "onset_s": 5.0985,
+     "words": [
+      {
+       "duration_s": 0.026,
+       "onset_s": 5.0985,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 5.1285,
+       "text": "all"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 5.1585,
+       "text": "you're"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 5.1965,
+       "text": "gonna"
+      },
+      {
+       "duration_s": 0.072,
+       "onset_s": 5.2285,
+       "text": "fucking"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 5.3065,
+       "text": "be"
+      },
+      {
+       "duration_s": 0.074,
+       "onset_s": 5.3385,
+       "text": "doing."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.162,
+     "label": "Sit.",
+     "onset_s": 5.4325,
+     "words": [
+      {
+       "duration_s": 0.162,
+       "onset_s": 5.4325,
+       "text": "Sit."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.179,
+     "label": "Sit.",
+     "onset_s": 5.6385,
+     "words": [
+      {
+       "duration_s": 0.179,
+       "onset_s": 5.6385,
+       "text": "Sit."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.898,
+     "label": "Just so you know, last year I made over $300,000.",
+     "onset_s": 6.1725,
+     "words": [
+      {
+       "duration_s": 0.078,
+       "onset_s": 6.1725,
+       "text": "Just"
+      },
+      {
+       "duration_s": 0.022,
+       "onset_s": 6.2565,
+       "text": "so"
+      },
+      {
+       "duration_s": 0.024,
+       "onset_s": 6.2805,
+       "text": "you"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 6.3085,
+       "text": "know,"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 6.3545,
+       "text": "last"
+      },
+      {
+       "duration_s": 0.08,
+       "onset_s": 6.4125,
+       "text": "year"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 6.5125,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 6.5585,
+       "text": "made"
+      },
+      {
+       "duration_s": 0.062,
+       "onset_s": 6.5885,
+       "text": "over"
+      },
+      {
+       "duration_s": 0.404,
+       "onset_s": 6.6665,
+       "text": "$300,000."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.681,
+     "label": "The other guy you'll be working for, he made over a million.",
+     "onset_s": 7.0865,
+     "words": [
+      {
+       "duration_s": 0.038,
+       "onset_s": 7.0865,
+       "text": "The"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 7.1285,
+       "text": "other"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 7.1665,
+       "text": "guy"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 7.2065,
+       "text": "you'll"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 7.2385,
+       "text": "be"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 7.2685,
+       "text": "working"
+      },
+      {
+       "duration_s": 0.112,
+       "onset_s": 7.3305,
+       "text": "for,"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 7.4725,
+       "text": "he"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 7.5285,
+       "text": "made"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 7.5585,
+       "text": "over"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 7.5965,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.139,
+       "onset_s": 7.6285,
+       "text": "million."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.345,
+     "label": "A million dollars?",
+     "onset_s": 7.9425,
+     "words": [
+      {
+       "duration_s": 0.078,
+       "onset_s": 7.9425,
+       "text": "A"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 8.0265,
+       "text": "million"
+      },
+      {
+       "duration_s": 0.173,
+       "onset_s": 8.1145,
+       "text": "dollars?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.756,
+     "label": "I can only imagine what a douchebag that guy must be.",
+     "onset_s": 8.39,
+     "words": [
+      {
+       "duration_s": 0.072,
+       "onset_s": 8.39,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 8.466,
+       "text": "can"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 8.496,
+       "text": "only"
+      },
+      {
+       "duration_s": 0.072,
+       "onset_s": 8.542,
+       "text": "imagine"
+      },
+      {
+       "duration_s": 0.03,
+       "onset_s": 8.622,
+       "text": "what"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 8.656,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.12,
+       "onset_s": 8.686,
+       "text": "douchebag"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 8.818,
+       "text": "that"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 8.88,
+       "text": "guy"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 8.94,
+       "text": "must"
+      },
+      {
+       "duration_s": 0.146,
+       "onset_s": 9.0,
+       "text": "be."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.496,
+     "label": "Jordan Belfort?",
+     "onset_s": 9.188,
+     "words": [
+      {
+       "duration_s": 0.25,
+       "onset_s": 9.188,
+       "text": "Jordan"
+      },
+      {
+       "duration_s": 0.2,
+       "onset_s": 9.484,
+       "text": "Belfort?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.046,
+     "label": "Yeah.",
+     "onset_s": 9.692,
+     "words": [
+      {
+       "duration_s": 0.046,
+       "onset_s": 9.692,
+       "text": "Yeah."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.12,
+     "label": "Yes, sir.",
+     "onset_s": 9.744,
+     "words": [
+      {
+       "duration_s": 0.044,
+       "onset_s": 9.744,
+       "text": "Yes,"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 9.794,
+       "text": "sir."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.2,
+     "label": "Mark Hanna.",
+     "onset_s": 9.882,
+     "words": [
+      {
+       "duration_s": 0.058,
+       "onset_s": 9.882,
+       "text": "Mark"
+      },
+      {
+       "duration_s": 0.132,
+       "onset_s": 9.95,
+       "text": "Hanna."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.244,
+     "label": "Pleasure to meet you.",
+     "onset_s": 10.106,
+     "words": [
+      {
+       "duration_s": 0.082,
+       "onset_s": 10.106,
+       "text": "Pleasure"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 10.194,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 10.226,
+       "text": "meet"
+      },
+      {
+       "duration_s": 0.078,
+       "onset_s": 10.272,
+       "text": "you."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.21,
+     "label": "And you as well.",
+     "onset_s": 10.37,
+     "words": [
+      {
+       "duration_s": 0.06,
+       "onset_s": 10.37,
+       "text": "And"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 10.44,
+       "text": "you"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 10.484,
+       "text": "as"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 10.532,
+       "text": "well."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.498,
+     "label": "I see you've already met the village asshole.",
+     "onset_s": 10.59,
+     "words": [
+      {
+       "duration_s": 0.032,
+       "onset_s": 10.59,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 10.626,
+       "text": "see"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 10.664,
+       "text": "you've"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 10.712,
+       "text": "already"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 10.778,
+       "text": "met"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 10.816,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 10.846,
+       "text": "village"
+      },
+      {
+       "duration_s": 0.16,
+       "onset_s": 10.928,
+       "text": "asshole."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.284,
+     "label": "Smile and dial.",
+     "onset_s": 11.114,
+     "words": [
+      {
+       "duration_s": 0.102,
+       "onset_s": 11.114,
+       "text": "Smile"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 11.228,
+       "text": "and"
+      },
+      {
+       "duration_s": 0.132,
+       "onset_s": 11.266,
+       "text": "dial."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.626,
+     "label": "And don't pick up your fucking head until one.",
+     "onset_s": 11.434,
+     "words": [
+      {
+       "duration_s": 0.064,
+       "onset_s": 11.434,
+       "text": "And"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 11.504,
+       "text": "don't"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 11.544,
+       "text": "pick"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 11.592,
+       "text": "up"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 11.634,
+       "text": "your"
+      },
+      {
+       "duration_s": 0.092,
+       "onset_s": 11.698,
+       "text": "fucking"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 11.8,
+       "text": "head"
+      },
+      {
+       "duration_s": 0.072,
+       "onset_s": 11.852,
+       "text": "until"
+      },
+      {
+       "duration_s": 0.118,
+       "onset_s": 11.942,
+       "text": "one."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.358,
+     "label": "Hey, fuck him.",
+     "onset_s": 12.09,
+     "words": [
+      {
+       "duration_s": 0.146,
+       "onset_s": 12.09,
+       "text": "Hey,"
+      },
+      {
+       "duration_s": 0.076,
+       "onset_s": 12.268,
+       "text": "fuck"
+      },
+      {
+       "duration_s": 0.096,
+       "onset_s": 12.352,
+       "text": "him."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.31,
+     "label": "I'm the senior broker here.",
+     "onset_s": 12.474,
+     "words": [
+      {
+       "duration_s": 0.054,
+       "onset_s": 12.474,
+       "text": "I'm"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 12.534,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.064,
+       "onset_s": 12.566,
+       "text": "senior"
+      },
+      {
+       "duration_s": 0.094,
+       "onset_s": 12.64,
+       "text": "broker"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 12.742,
+       "text": "here."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.372,
+     "label": "He's just a worthless piker.",
+     "onset_s": 12.792,
+     "words": [
+      {
+       "duration_s": 0.04,
+       "onset_s": 12.792,
+       "text": "He's"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 12.836,
+       "text": "just"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 12.874,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.084,
+       "onset_s": 12.906,
+       "text": "worthless"
+      },
+      {
+       "duration_s": 0.164,
+       "onset_s": 13.0,
+       "text": "piker."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.353,
+     "label": "Why don't you blow me, Hannah?",
+     "onset_s": 13.192,
+     "words": [
+      {
+       "duration_s": 0.044,
+       "onset_s": 13.192,
+       "text": "Why"
+      },
+      {
+       "duration_s": 0.024,
+       "onset_s": 13.238,
+       "text": "don't"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 13.266,
+       "text": "you"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 13.296,
+       "text": "blow"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 13.344,
+       "text": "me,"
+      },
+      {
+       "duration_s": 0.169,
+       "onset_s": 13.376,
+       "text": "Hannah?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.81,
+     "label": "Now, did you really pitch a stock in your job interview?",
+     "onset_s": 13.62,
+     "words": [
+      {
+       "duration_s": 0.078,
+       "onset_s": 13.62,
+       "text": "Now,"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 13.704,
+       "text": "did"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 13.736,
+       "text": "you"
+      },
+      {
+       "duration_s": 0.058,
+       "onset_s": 13.774,
+       "text": "really"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 13.846,
+       "text": "pitch"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 13.91,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.164,
+       "onset_s": 13.962,
+       "text": "stock"
+      },
+      {
+       "duration_s": 0.064,
+       "onset_s": 14.168,
+       "text": "in"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 14.236,
+       "text": "your"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 14.282,
+       "text": "job"
+      },
+      {
+       "duration_s": 0.098,
+       "onset_s": 14.332,
+       "text": "interview?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.328,
+     "label": "I had to do something to stand out.",
+     "onset_s": 14.45,
+     "words": [
+      {
+       "duration_s": 0.042,
+       "onset_s": 14.45,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 14.496,
+       "text": "had"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 14.526,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 14.556,
+       "text": "do"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 14.594,
+       "text": "something"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 14.642,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 14.684,
+       "text": "stand"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 14.74,
+       "text": "out."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.09,
+     "label": "Right, sir?",
+     "onset_s": 14.784,
+     "words": [
+      {
+       "duration_s": 0.04,
+       "onset_s": 14.784,
+       "text": "Right,"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 14.832,
+       "text": "sir?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.118,
+     "label": "I.",
+     "onset_s": 14.882,
+     "words": [
+      {
+       "duration_s": 0.118,
+       "onset_s": 14.882,
+       "text": "I."
+      }
+     ]
+    }
+   ],
+   "id": "speech",
+   "kind": "interval",
+   "label": "Speech"
+  }
+ ]
+}

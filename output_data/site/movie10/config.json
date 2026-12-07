@@ -14,7 +14,7 @@
   ],
   "default_speed": 0.25,
   "autoplay": true,
-  "default_parcel": null,
+  "default_parcel": 174,
   "window_s": 10,
   "hemodynamic_shift_s": 5,
   "shift_by_default": true,
@@ -31,6 +31,8 @@
     "parcel": true
   },
   "extra_lanes": [],
-  "tracks": [],
+  "tracks": [
+    "speech"
+  ],
   "brainsprite_version": "7ea4e77"
 }

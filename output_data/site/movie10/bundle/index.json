@@ -86,6 +86,7 @@
   {
    "audio_envelope": "stim/bourne01/audio_envelope.json",
    "duration_s": 15.0,
+   "events": "stim/bourne01/events.json",
    "fps": 30.0,
    "group": "bourne",
    "has_audio": false,
@@ -99,6 +100,7 @@
   {
    "audio_envelope": "stim/figures01/audio_envelope.json",
    "duration_s": 15.0,
+   "events": "stim/figures01/events.json",
    "fps": 30.0,
    "group": "figures",
    "has_audio": false,
@@ -112,6 +114,7 @@
   {
    "audio_envelope": "stim/life01/audio_envelope.json",
    "duration_s": 15.0,
+   "events": "stim/life01/events.json",
    "fps": 30.0,
    "group": "life",
    "has_audio": false,
@@ -125,6 +128,7 @@
   {
    "audio_envelope": "stim/wolf01/audio_envelope.json",
    "duration_s": 15.0,
+   "events": "stim/wolf01/events.json",
    "fps": 30.0,
    "group": "wolf",
    "has_audio": false,
