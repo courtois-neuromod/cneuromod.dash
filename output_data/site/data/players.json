@@ -5,8 +5,8 @@
     "label": "Friends player",
     "src": "friends/index.html",
     "runs": 6,
-    "size_bytes": 2855879,
+    "size_bytes": 2857127,
     "brainsprite_version": "7ea4e77",
-    "commit": "17590bc9da41c2ddd844e59cd191131b15df979b"
+    "commit": "b6f479e6f432e89ce23fdfb2827edb38300e8bcb"
   }
 ]
