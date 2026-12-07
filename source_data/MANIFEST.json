@@ -30,13 +30,13 @@
     "origin": "https://github.com/courtois-neuromod/cneuromod.all.connectome_stats"
   },
   "friends_dash": {
-    "ref": "3b89a9e",
-    "commit": "3b89a9edfee556a6722ed4d94dfcf7eda7af5c82",
+    "ref": "093973a",
+    "commit": "093973ab052e97f88c98080c6d8d8913d8eccc5b",
     "origin": "https://github.com/courtois-neuromod/friends.dash"
   },
   "movie10_dash": {
-    "ref": "bf1a65e",
-    "commit": "bf1a65e6af81c01b50142cf4c90c1548824462bb",
+    "ref": "191353c",
+    "commit": "191353c543afe15d17bd055b03003f3ca5ef7e1f",
     "origin": "https://github.com/courtois-neuromod/movie10.dash"
   },
   "release_tag": "2026.12"
