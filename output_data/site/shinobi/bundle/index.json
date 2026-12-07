@@ -1,0 +1,108 @@
+{
+ "format_version": "0.8.0",
+ "group_label": "Session",
+ "groups": [
+  {
+   "id": "ses-002",
+   "label": "Session 2",
+   "segments": [
+    "sub01-ses002-run01",
+    "sub01-ses002-run03"
+   ]
+  },
+  {
+   "id": "ses-005",
+   "label": "Session 5",
+   "segments": [
+    "sub01-ses005-run01"
+   ]
+  }
+ ],
+ "kind": "demo",
+ "runs": [
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": true
+   },
+   "path": "sub-01/sub01-ses002-run01",
+   "run": "sub01-ses002-run01",
+   "segment": "sub01-ses002-run01",
+   "session": "ses-002",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": true
+   },
+   "path": "sub-01/sub01-ses002-run03",
+   "run": "sub01-ses002-run03",
+   "segment": "sub01-ses002-run03",
+   "session": "ses-002",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": true
+   },
+   "path": "sub-01/sub01-ses005-run01",
+   "run": "sub01-ses005-run01",
+   "segment": "sub01-ses005-run01",
+   "session": "ses-005",
+   "subject": "sub-01"
+  }
+ ],
+ "segments": [
+  {
+   "duration_s": 15.0,
+   "events": "stim/sub01-ses002-run01/events.json",
+   "fps": 60.0,
+   "group": "ses-002",
+   "has_audio": false,
+   "height": 224,
+   "id": "sub01-ses002-run01",
+   "label": "Level 1 to level 4",
+   "source_start_s": 140.0,
+   "video": "stim/sub01-ses002-run01/video.mp4",
+   "width": 320
+  },
+  {
+   "duration_s": 15.0,
+   "events": "stim/sub01-ses002-run03/events.json",
+   "fps": 60.0,
+   "group": "ses-002",
+   "has_audio": false,
+   "height": 224,
+   "id": "sub01-ses002-run03",
+   "label": "Level 5 to level 1, after a clear",
+   "source_start_s": 392.0,
+   "video": "stim/sub01-ses002-run03/video.mp4",
+   "width": 320
+  },
+  {
+   "duration_s": 15.0,
+   "events": "stim/sub01-ses005-run01/events.json",
+   "fps": 60.0,
+   "group": "ses-005",
+   "has_audio": false,
+   "height": 224,
+   "id": "sub01-ses005-run01",
+   "label": "Level 4 to level 5, after a death",
+   "source_start_s": 260.0,
+   "video": "stim/sub01-ses005-run01/video.mp4",
+   "width": 320
+  }
+ ],
+ "subjects": [
+  {
+   "atlas": "atlas/sub-01",
+   "id": "sub-01"
+  }
+ ],
+ "time_scale": 4
+}

@@ -18,5 +18,15 @@
     "size_bytes": 2088494,
     "brainsprite_version": "7ea4e77",
     "commit": "4fef6c9ab2b072c0d99a0c3e735570ea306916c2"
+  },
+  {
+    "id": "shinobi",
+    "dataset": "shinobi",
+    "label": "Shinobi player",
+    "src": "shinobi/index.html",
+    "runs": 3,
+    "size_bytes": 3514963,
+    "brainsprite_version": "7ea4e77",
+    "commit": "7da99e1160c02fad506117c316bf7c4d8e446da2"
   }
 ]

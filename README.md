@@ -14,7 +14,7 @@ uv run invoke serve          # http://localhost:8000, with HTTP Range (the playe
 
 Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
 `cneuromod.all` (release 2026.12), `cneuromod.all.statistics` (numbers), `cneuromod.all.qa_figures`
-(tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash` and `movie10.dash` (the embedded
+(tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash`, `movie10.dash` and `shinobi.dash` (the embedded
 demo players and demo bundles), plus the figure sources for the validation cards.
 No number is typed into a template. Bump a pin deliberately, re-run, commit `output_data/site`.
 
@@ -33,7 +33,11 @@ The video carries the annotations of the events lane: the sentence being said as
 current scene, and a flash at each shot cut, in the colour of their rows (an `annotations` checkbox hides them).
 The movie10 player comes the same way from movie10.dash (sub-01, one 60 s clip per film, the
 speech track only: subtitles from the movie10.annotations transcripts, no scenes or shot cuts).
-Both players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`). Both dashboards build on the same shared code,
+The Shinobi player comes from shinobi.dash (sub-01, three 60 s clips that each cross a change of
+level, the gameplay sharp and silent): each run's video is its replays put back on the run clock,
+the current level shows as a chip, hits, kills, deaths, level starts and clears flash as badges,
+and the button presses scroll as a piano roll under the same cursor as the physiology.
+All three players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`). All three dashboards build on the same shared code,
 cndash (`courtois-neuromod/cneuromod.dash.code`). The atlas backgrounds (the MNI template,
 `bg.webp` at WebP q85, and the surface montage `surf_bg.png`) are the same in every player:
 `run-players` moves them to `site/shared/templates/<sha8>/`, one copy per content hash, and

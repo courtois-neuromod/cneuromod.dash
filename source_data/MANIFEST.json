@@ -39,5 +39,10 @@
     "commit": "4fef6c9ab2b072c0d99a0c3e735570ea306916c2",
     "origin": "https://github.com/courtois-neuromod/movie10.dash"
   },
+  "shinobi_dash": {
+    "ref": "7da99e1",
+    "commit": "7da99e1160c02fad506117c316bf7c4d8e446da2",
+    "origin": "https://github.com/courtois-neuromod/shinobi.dash"
+  },
   "release_tag": "2026.12"
 }

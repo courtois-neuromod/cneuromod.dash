@@ -1,0 +1,728 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 6.2955,
+     "label": "Level 4",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 7.23825,
+     "label": "Level 5",
+     "onset_s": 7.76175
+    }
+   ],
+   "id": "levels",
+   "kind": "interval",
+   "label": "Level"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Damage",
+     "onset_s": 5.2565
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Damage",
+     "onset_s": 5.72375
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Damage",
+     "onset_s": 9.37225
+    }
+   ],
+   "id": "damage",
+   "kind": "point",
+   "label": "Damage"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 3.39575
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 9.00925
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 9.635
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 10.03125
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 10.17725
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 10.5195
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 11.47075
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 11.83375
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 13.83625
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 14.15325
+    }
+   ],
+   "id": "kills",
+   "kind": "point",
+   "label": "Kills"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Deaths",
+     "onset_s": 5.72375
+    }
+   ],
+   "id": "deaths",
+   "kind": "point",
+   "label": "Deaths"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Health",
+     "onset_s": 6.287
+    }
+   ],
+   "id": "health",
+   "kind": "point",
+   "label": "Health"
+  },
+  {
+   "events": [],
+   "id": "cleared",
+   "kind": "point",
+   "label": "Level cleared"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.05425,
+     "label": "Left",
+     "onset_s": 1.4515
+    },
+    {
+     "duration_s": 0.04175,
+     "label": "Left",
+     "onset_s": 1.89375
+    },
+    {
+     "duration_s": 0.42975,
+     "label": "Left",
+     "onset_s": 5.05625
+    },
+    {
+     "duration_s": 0.06675,
+     "label": "Left",
+     "onset_s": 5.6695
+    },
+    {
+     "duration_s": 0.06675,
+     "label": "Left",
+     "onset_s": 5.76125
+    }
+   ],
+   "id": "left",
+   "kind": "interval",
+   "label": "Left"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.08725,
+     "label": "Right",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 0.0375,
+     "label": "Right",
+     "onset_s": 0.125
+    },
+    {
+     "duration_s": 0.025,
+     "label": "Right",
+     "onset_s": 0.2125
+    },
+    {
+     "duration_s": 0.2085,
+     "label": "Right",
+     "onset_s": 0.271
+    },
+    {
+     "duration_s": 0.58825,
+     "label": "Right",
+     "onset_s": 0.57125
+    },
+    {
+     "duration_s": 0.025,
+     "label": "Right",
+     "onset_s": 1.58925
+    },
+    {
+     "duration_s": 0.171,
+     "label": "Right",
+     "onset_s": 2.0775
+    },
+    {
+     "duration_s": 0.69675,
+     "label": "Right",
+     "onset_s": 2.336
+    },
+    {
+     "duration_s": 0.04175,
+     "label": "Right",
+     "onset_s": 3.06625
+    },
+    {
+     "duration_s": 0.2545,
+     "label": "Right",
+     "onset_s": 3.592
+    },
+    {
+     "duration_s": 0.5675,
+     "label": "Right",
+     "onset_s": 3.9215
+    },
+    {
+     "duration_s": 0.2295,
+     "label": "Right",
+     "onset_s": 4.53475
+    },
+    {
+     "duration_s": 0.217,
+     "label": "Right",
+     "onset_s": 4.81425
+    },
+    {
+     "duration_s": 0.0625,
+     "label": "Right",
+     "onset_s": 5.49025
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Right",
+     "onset_s": 6.237
+    },
+    {
+     "duration_s": 0.02075,
+     "label": "Right",
+     "onset_s": 7.93275
+    },
+    {
+     "duration_s": 0.993,
+     "label": "Right",
+     "onset_s": 7.98275
+    },
+    {
+     "duration_s": 0.0375,
+     "label": "Right",
+     "onset_s": 9.07175
+    },
+    {
+     "duration_s": 0.28375,
+     "label": "Right",
+     "onset_s": 9.151
+    },
+    {
+     "duration_s": 0.1335,
+     "label": "Right",
+     "onset_s": 9.48475
+    },
+    {
+     "duration_s": 1.844,
+     "label": "Right",
+     "onset_s": 9.66425
+    },
+    {
+     "duration_s": 0.01675,
+     "label": "Right",
+     "onset_s": 11.54575
+    },
+    {
+     "duration_s": 0.317,
+     "label": "Right",
+     "onset_s": 11.59175
+    },
+    {
+     "duration_s": 0.7135,
+     "label": "Right",
+     "onset_s": 12.04225
+    },
+    {
+     "duration_s": 0.02075,
+     "label": "Right",
+     "onset_s": 12.78075
+    },
+    {
+     "duration_s": 0.8345,
+     "label": "Right",
+     "onset_s": 12.8265
+    },
+    {
+     "duration_s": 1.139,
+     "label": "Right",
+     "onset_s": 13.77375
+    },
+    {
+     "duration_s": 0.01675,
+     "label": "Right",
+     "onset_s": 14.9585
+    },
+    {
+     "duration_s": 0.00825,
+     "label": "Right",
+     "onset_s": 14.99175
+    }
+   ],
+   "id": "right",
+   "kind": "interval",
+   "label": "Right"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.1585,
+     "label": "Up",
+     "onset_s": 0.225
+    },
+    {
+     "duration_s": 0.196,
+     "label": "Up",
+     "onset_s": 0.5045
+    },
+    {
+     "duration_s": 0.75525,
+     "label": "Up",
+     "onset_s": 4.7975
+    },
+    {
+     "duration_s": 0.0125,
+     "label": "Up",
+     "onset_s": 5.6695
+    },
+    {
+     "duration_s": 0.04175,
+     "label": "Up",
+     "onset_s": 5.6905
+    }
+   ],
+   "id": "up",
+   "kind": "interval",
+   "label": "Up"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.02475,
+     "label": "Down",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 0.1085,
+     "label": "Down",
+     "onset_s": 0.7215
+    },
+    {
+     "duration_s": 0.071,
+     "label": "Down",
+     "onset_s": 1.08025
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Down",
+     "onset_s": 1.3265
+    },
+    {
+     "duration_s": 0.04175,
+     "label": "Down",
+     "onset_s": 1.802
+    },
+    {
+     "duration_s": 0.13775,
+     "label": "Down",
+     "onset_s": 2.16925
+    },
+    {
+     "duration_s": 0.10025,
+     "label": "Down",
+     "onset_s": 2.5405
+    },
+    {
+     "duration_s": 0.0585,
+     "label": "Down",
+     "onset_s": 3.3415
+    },
+    {
+     "duration_s": 0.0875,
+     "label": "Down",
+     "onset_s": 3.6545
+    },
+    {
+     "duration_s": 0.1335,
+     "label": "Down",
+     "onset_s": 4.347
+    },
+    {
+     "duration_s": 0.26275,
+     "label": "Down",
+     "onset_s": 8.96325
+    },
+    {
+     "duration_s": 0.10425,
+     "label": "Down",
+     "onset_s": 9.39725
+    },
+    {
+     "duration_s": 0.23375,
+     "label": "Down",
+     "onset_s": 9.5975
+    },
+    {
+     "duration_s": 0.4215,
+     "label": "Down",
+     "onset_s": 9.927
+    },
+    {
+     "duration_s": 0.30875,
+     "label": "Down",
+     "onset_s": 10.43175
+    },
+    {
+     "duration_s": 0.242,
+     "label": "Down",
+     "onset_s": 14.0365
+    }
+   ],
+   "id": "down",
+   "kind": "interval",
+   "label": "Down"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.046,
+     "label": "Jump",
+     "onset_s": 0.12075
+    },
+    {
+     "duration_s": 0.0375,
+     "label": "Jump",
+     "onset_s": 0.3085
+    },
+    {
+     "duration_s": 0.046,
+     "label": "Jump",
+     "onset_s": 0.46275
+    },
+    {
+     "duration_s": 0.0835,
+     "label": "Jump",
+     "onset_s": 0.60475
+    },
+    {
+     "duration_s": 0.0335,
+     "label": "Jump",
+     "onset_s": 1.6645
+    },
+    {
+     "duration_s": 0.0625,
+     "label": "Jump",
+     "onset_s": 2.09
+    },
+    {
+     "duration_s": 0.07925,
+     "label": "Jump",
+     "onset_s": 2.48625
+    },
+    {
+     "duration_s": 0.25025,
+     "label": "Jump",
+     "onset_s": 2.7365
+    },
+    {
+     "duration_s": 0.0875,
+     "label": "Jump",
+     "onset_s": 3.26225
+    },
+    {
+     "duration_s": 0.0585,
+     "label": "Jump",
+     "onset_s": 3.6045
+    },
+    {
+     "duration_s": 0.14175,
+     "label": "Jump",
+     "onset_s": 3.92575
+    },
+    {
+     "duration_s": 0.121,
+     "label": "Jump",
+     "onset_s": 4.24275
+    },
+    {
+     "duration_s": 0.09175,
+     "label": "Jump",
+     "onset_s": 4.53475
+    },
+    {
+     "duration_s": 0.0585,
+     "label": "Jump",
+     "onset_s": 4.6975
+    },
+    {
+     "duration_s": 0.15025,
+     "label": "Jump",
+     "onset_s": 5.01025
+    },
+    {
+     "duration_s": 0.10025,
+     "label": "Jump",
+     "onset_s": 5.582
+    },
+    {
+     "duration_s": 0.25025,
+     "label": "Jump",
+     "onset_s": 5.707
+    },
+    {
+     "duration_s": 0.0585,
+     "label": "Jump",
+     "onset_s": 6.2285
+    },
+    {
+     "duration_s": 0.0375,
+     "label": "Jump",
+     "onset_s": 8.92575
+    },
+    {
+     "duration_s": 0.071,
+     "label": "Jump",
+     "onset_s": 9.322
+    },
+    {
+     "duration_s": 0.00825,
+     "label": "Jump",
+     "onset_s": 9.41375
+    },
+    {
+     "duration_s": 0.0335,
+     "label": "Jump",
+     "onset_s": 9.55575
+    },
+    {
+     "duration_s": 0.071,
+     "label": "Jump",
+     "onset_s": 9.881
+    },
+    {
+     "duration_s": 0.0585,
+     "label": "Jump",
+     "onset_s": 10.38175
+    },
+    {
+     "duration_s": 0.15425,
+     "label": "Jump",
+     "onset_s": 10.78225
+    },
+    {
+     "duration_s": 0.13775,
+     "label": "Jump",
+     "onset_s": 11.942
+    },
+    {
+     "duration_s": 0.171,
+     "label": "Jump",
+     "onset_s": 12.184
+    },
+    {
+     "duration_s": 0.23375,
+     "label": "Jump",
+     "onset_s": 12.48025
+    },
+    {
+     "duration_s": 0.13775,
+     "label": "Jump",
+     "onset_s": 13.27725
+    },
+    {
+     "duration_s": 0.12925,
+     "label": "Jump",
+     "onset_s": 13.92375
+    },
+    {
+     "duration_s": 0.0875,
+     "label": "Jump",
+     "onset_s": 14.34925
+    },
+    {
+     "duration_s": 0.10425,
+     "label": "Jump",
+     "onset_s": 14.658
+    }
+   ],
+   "id": "jump",
+   "kind": "interval",
+   "label": "Jump"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.00825,
+     "label": "Attack",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 0.04175,
+     "label": "Attack",
+     "onset_s": 0.759
+    },
+    {
+     "duration_s": 0.0335,
+     "label": "Attack",
+     "onset_s": 1.09275
+    },
+    {
+     "duration_s": 0.02925,
+     "label": "Attack",
+     "onset_s": 1.33075
+    },
+    {
+     "duration_s": 0.02925,
+     "label": "Attack",
+     "onset_s": 1.81875
+    },
+    {
+     "duration_s": 0.02925,
+     "label": "Attack",
+     "onset_s": 2.599
+    },
+    {
+     "duration_s": 0.02925,
+     "label": "Attack",
+     "onset_s": 3.375
+    },
+    {
+     "duration_s": 0.02925,
+     "label": "Attack",
+     "onset_s": 3.68375
+    },
+    {
+     "duration_s": 0.0375,
+     "label": "Attack",
+     "onset_s": 4.38875
+    },
+    {
+     "duration_s": 0.1335,
+     "label": "Attack",
+     "onset_s": 5.73625
+    },
+    {
+     "duration_s": 0.0335,
+     "label": "Attack",
+     "onset_s": 8.98825
+    },
+    {
+     "duration_s": 0.0125,
+     "label": "Attack",
+     "onset_s": 9.464
+    },
+    {
+     "duration_s": 0.046,
+     "label": "Attack",
+     "onset_s": 9.614
+    },
+    {
+     "duration_s": 0.0335,
+     "label": "Attack",
+     "onset_s": 9.75175
+    },
+    {
+     "duration_s": 0.04175,
+     "label": "Attack",
+     "onset_s": 9.98125
+    },
+    {
+     "duration_s": 0.0375,
+     "label": "Attack",
+     "onset_s": 10.1355
+    },
+    {
+     "duration_s": 0.0375,
+     "label": "Attack",
+     "onset_s": 10.2775
+    },
+    {
+     "duration_s": 0.0375,
+     "label": "Attack",
+     "onset_s": 10.4735
+    },
+    {
+     "duration_s": 0.07925,
+     "label": "Attack",
+     "onset_s": 10.6195
+    },
+    {
+     "duration_s": 0.0335,
+     "label": "Attack",
+     "onset_s": 11.44975
+    },
+    {
+     "duration_s": 0.02925,
+     "label": "Attack",
+     "onset_s": 11.746
+    },
+    {
+     "duration_s": 0.02925,
+     "label": "Attack",
+     "onset_s": 13.6485
+    },
+    {
+     "duration_s": 0.0375,
+     "label": "Attack",
+     "onset_s": 13.81525
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Attack",
+     "onset_s": 14.07825
+    }
+   ],
+   "id": "attack",
+   "kind": "interval",
+   "label": "Attack"
+  }
+ ]
+}
