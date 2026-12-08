@@ -39,8 +39,8 @@
     "caption": "Gameplay, button presses, brain activity and physiology of participant sub-01, on one clock, with the game events as captions. Four 60 s clips, one per level (World 1-1, 1-2, 4-1, 5-1), silent.",
     "src": "mario/index.html",
     "runs": 4,
-    "size_bytes": 1966725,
+    "size_bytes": 1967091,
     "brainsprite_version": "d736912",
-    "commit": "5d45cbbf8cbc232476c70edf847b70c9c90d62fe"
+    "commit": "660d68deb8d5cd0e7471a0c9f4c4fe0a7e59b42f"
   }
 ]
