@@ -45,8 +45,12 @@ and clears flash as badges.
 The mariostars player comes from mariostars.dash (sub-01, the *Super Mario All-Stars* remake,
 256x224), built like the Mario one, with four 60 s clips that each cross a change of level
 (after a clear, a game over and a warp zone); mariostars has no physiology, so it has no physio lane.
-All five players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`), and the selected parcel
-is outlined in white on the brain, on the surface and in the volume. All five dashboards build on the same shared code,
+The Mario 3 player comes from mario3.dash (sub-01, *Super Mario Bros. 3*, 240x224), built like
+the mariostars one, with four 60 s clips of busy play (World 1-2 and 1-3, World 4-1 and 4-2, the
+World 7 airship, World 5-8 and 7-3); levels can be named ("World 7 Airship"), goal cards flash as
+a badge, and mario3 has no physiology either.
+All six players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`), and the selected parcel
+is outlined in white on the brain, on the surface and in the volume. All six dashboards build on the same shared code,
 cndash (`courtois-neuromod/cneuromod.dash.code`). The atlas backgrounds (the MNI template,
 `bg.webp` at WebP q85, and the surface montage `surf_bg.png`) are the same in every player:
 `run-players` moves them to `site/shared/templates/<sha8>/`, one copy per content hash, and

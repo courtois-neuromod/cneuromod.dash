@@ -54,5 +54,10 @@
     "commit": "9dda03a4af30d57d46449753c9c350cb4be7d5fe",
     "origin": "https://github.com/courtois-neuromod/mariostars.dash"
   },
+  "mario3_dash": {
+    "ref": "af52034",
+    "commit": "af52034d981d57ebfc17b6daab35c1ae33d6fbcd",
+    "origin": "https://github.com/courtois-neuromod/mario3.dash"
+  },
   "release_tag": "2026.12"
 }

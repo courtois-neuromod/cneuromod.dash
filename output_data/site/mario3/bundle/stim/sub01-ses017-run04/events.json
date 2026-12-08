@@ -1,0 +1,661 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 1.2265,
+     "label": "World 7 Airship",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 13.25625,
+     "label": "World 7 Airship",
+     "onset_s": 1.74375
+    }
+   ],
+   "id": "levels",
+   "kind": "interval",
+   "label": "Level"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.208,
+     "label": "A projectile is visible on screen: a blast from a magic wand.",
+     "onset_s": 0.199
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player is killed by an enemy or a harmful object.",
+     "onset_s": 0.407
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The screen starts scrolling on its own and pushes the player forward.",
+     "onset_s": 1.74375
+    },
+    {
+     "duration_s": 0.5,
+     "label": "An enemy is visible on screen: an airship propeller, a spinning object on the airship.",
+     "onset_s": 2.46325
+    },
+    {
+     "duration_s": 0.5,
+     "label": "An enemy is visible on screen: a fire jet, a hazard shooting flames upward.",
+     "onset_s": 2.96325
+    },
+    {
+     "duration_s": 0.5,
+     "label": "An enemy is visible on screen: an airship propeller, a spinning object on the airship.",
+     "onset_s": 6.05725
+    },
+    {
+     "duration_s": 0.2405,
+     "label": "An item is visible on screen: a Super Mushroom that makes Mario grow.",
+     "onset_s": 6.55725
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player picks up a power-up such as a mushroom, flower or leaf.",
+     "onset_s": 6.79775
+    },
+    {
+     "duration_s": 0.5,
+     "label": "An enemy is visible on screen: a fire jet, a hazard shooting flames upward.",
+     "onset_s": 8.8485
+    },
+    {
+     "duration_s": 0.43275,
+     "label": "An enemy is visible on screen: a Rocky Wrench, an enemy that pops up and throws wrenches.",
+     "onset_s": 11.43575
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy with a projectile or another attack: a Rocky Wrench, an enemy that pops up and throws wrenches.",
+     "onset_s": 11.8685
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy with a projectile or another attack: a Rocky Wrench, an enemy that pops up and throws wrenches.",
+     "onset_s": 12.55075
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player is hit and gets hurt but survives.",
+     "onset_s": 13.64875
+    },
+    {
+     "duration_s": 0.1665,
+     "label": "The player defeats an enemy with a projectile or another attack: a Rocky Wrench, an enemy that pops up and throws wrenches.",
+     "onset_s": 14.15625
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player is killed by an enemy or a harmful object.",
+     "onset_s": 14.32275
+    }
+   ],
+   "id": "captions",
+   "kind": "interval",
+   "label": "Captions"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 11.8685
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 12.55075
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 14.15625
+    }
+   ],
+   "id": "kills",
+   "kind": "point",
+   "label": "Kills"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Damage",
+     "onset_s": 13.64875
+    }
+   ],
+   "id": "damage",
+   "kind": "point",
+   "label": "Damage"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Deaths",
+     "onset_s": 0.407
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Deaths",
+     "onset_s": 14.32275
+    }
+   ],
+   "id": "deaths",
+   "kind": "point",
+   "label": "Deaths"
+  },
+  {
+   "events": [],
+   "id": "coins",
+   "kind": "point",
+   "label": "Coins"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Power-ups",
+     "onset_s": 6.79775
+    }
+   ],
+   "id": "powerups",
+   "kind": "point",
+   "label": "Power-ups"
+  },
+  {
+   "events": [],
+   "id": "cards",
+   "kind": "point",
+   "label": "Goal cards"
+  },
+  {
+   "events": [],
+   "id": "cleared",
+   "kind": "point",
+   "label": "Level cleared"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0665,
+     "label": "Left",
+     "onset_s": 0.461
+    },
+    {
+     "duration_s": 0.76125,
+     "label": "Left",
+     "onset_s": 1.964
+    },
+    {
+     "duration_s": 0.0665,
+     "label": "Left",
+     "onset_s": 2.925
+    },
+    {
+     "duration_s": 0.075,
+     "label": "Left",
+     "onset_s": 3.28275
+    },
+    {
+     "duration_s": 0.029,
+     "label": "Left",
+     "onset_s": 3.55725
+    },
+    {
+     "duration_s": 0.079,
+     "label": "Left",
+     "onset_s": 4.23525
+    },
+    {
+     "duration_s": 0.0415,
+     "label": "Left",
+     "onset_s": 5.06325
+    },
+    {
+     "duration_s": 0.079,
+     "label": "Left",
+     "onset_s": 5.6745
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Left",
+     "onset_s": 5.78275
+    },
+    {
+     "duration_s": 0.0415,
+     "label": "Left",
+     "onset_s": 5.995
+    },
+    {
+     "duration_s": 0.079,
+     "label": "Left",
+     "onset_s": 6.24025
+    },
+    {
+     "duration_s": 0.025,
+     "label": "Left",
+     "onset_s": 6.56475
+    },
+    {
+     "duration_s": 0.02075,
+     "label": "Left",
+     "onset_s": 7.12625
+    },
+    {
+     "duration_s": 0.01675,
+     "label": "Left",
+     "onset_s": 7.2345
+    },
+    {
+     "duration_s": 0.0625,
+     "label": "Left",
+     "onset_s": 7.74625
+    },
+    {
+     "duration_s": 0.08325,
+     "label": "Left",
+     "onset_s": 8.104
+    },
+    {
+     "duration_s": 0.104,
+     "label": "Left",
+     "onset_s": 8.495
+    },
+    {
+     "duration_s": 0.154,
+     "label": "Left",
+     "onset_s": 9.32675
+    },
+    {
+     "duration_s": 0.079,
+     "label": "Left",
+     "onset_s": 10.16725
+    },
+    {
+     "duration_s": 0.104,
+     "label": "Left",
+     "onset_s": 10.9325
+    },
+    {
+     "duration_s": 0.0665,
+     "label": "Left",
+     "onset_s": 11.26525
+    },
+    {
+     "duration_s": 0.01675,
+     "label": "Left",
+     "onset_s": 11.34025
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Left",
+     "onset_s": 11.74775
+    },
+    {
+     "duration_s": 0.09575,
+     "label": "Left",
+     "onset_s": 12.014
+    },
+    {
+     "duration_s": 0.0415,
+     "label": "Left",
+     "onset_s": 12.4675
+    },
+    {
+     "duration_s": 0.47,
+     "label": "Left",
+     "onset_s": 13.499
+    },
+    {
+     "duration_s": 0.12075,
+     "label": "Left",
+     "onset_s": 14.33925
+    }
+   ],
+   "id": "left",
+   "kind": "interval",
+   "label": "Left"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.24125,
+     "label": "Right",
+     "onset_s": 0.1575
+    },
+    {
+     "duration_s": 0.133,
+     "label": "Right",
+     "onset_s": 2.75875
+    },
+    {
+     "duration_s": 0.22475,
+     "label": "Right",
+     "onset_s": 3.0165
+    },
+    {
+     "duration_s": 0.025,
+     "label": "Right",
+     "onset_s": 3.4865
+    },
+    {
+     "duration_s": 0.17475,
+     "label": "Right",
+     "onset_s": 4.0315
+    },
+    {
+     "duration_s": 0.0375,
+     "label": "Right",
+     "onset_s": 4.41
+    },
+    {
+     "duration_s": 0.18725,
+     "label": "Right",
+     "onset_s": 4.593
+    },
+    {
+     "duration_s": 0.09975,
+     "label": "Right",
+     "onset_s": 4.89675
+    },
+    {
+     "duration_s": 0.14975,
+     "label": "Right",
+     "onset_s": 5.49575
+    },
+    {
+     "duration_s": 0.11225,
+     "label": "Right",
+     "onset_s": 6.099
+    },
+    {
+     "duration_s": 0.3745,
+     "label": "Right",
+     "onset_s": 6.702
+    },
+    {
+     "duration_s": 0.075,
+     "label": "Right",
+     "onset_s": 7.33425
+    },
+    {
+     "duration_s": 0.03325,
+     "label": "Right",
+     "onset_s": 7.688
+    },
+    {
+     "duration_s": 0.12475,
+     "label": "Right",
+     "onset_s": 7.95
+    },
+    {
+     "duration_s": 0.21625,
+     "label": "Right",
+     "onset_s": 8.2495
+    },
+    {
+     "duration_s": 0.2705,
+     "label": "Right",
+     "onset_s": 9.044
+    },
+    {
+     "duration_s": 0.03325,
+     "label": "Right",
+     "onset_s": 9.5265
+    },
+    {
+     "duration_s": 0.02075,
+     "label": "Right",
+     "onset_s": 9.62625
+    },
+    {
+     "duration_s": 0.24125,
+     "label": "Right",
+     "onset_s": 10.31275
+    },
+    {
+     "duration_s": 0.09575,
+     "label": "Right",
+     "onset_s": 10.75375
+    },
+    {
+     "duration_s": 0.10825,
+     "label": "Right",
+     "onset_s": 11.103
+    },
+    {
+     "duration_s": 0.09575,
+     "label": "Right",
+     "onset_s": 11.598
+    },
+    {
+     "duration_s": 0.0665,
+     "label": "Right",
+     "onset_s": 12.3635
+    },
+    {
+     "duration_s": 0.4575,
+     "label": "Right",
+     "onset_s": 12.796
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Right",
+     "onset_s": 14.015
+    },
+    {
+     "duration_s": 0.1955,
+     "label": "Right",
+     "onset_s": 14.1355
+    }
+   ],
+   "id": "right",
+   "kind": "interval",
+   "label": "Right"
+  },
+  {
+   "events": [],
+   "id": "up",
+   "kind": "interval",
+   "label": "Up"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.2745,
+     "label": "Down",
+     "onset_s": 13.208
+    }
+   ],
+   "id": "down",
+   "kind": "interval",
+   "label": "Down"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.34525,
+     "label": "Jump",
+     "onset_s": 0.1865
+    },
+    {
+     "duration_s": 0.10825,
+     "label": "Jump",
+     "onset_s": 3.13725
+    },
+    {
+     "duration_s": 0.1415,
+     "label": "Jump",
+     "onset_s": 4.06075
+    },
+    {
+     "duration_s": 0.183,
+     "label": "Jump",
+     "onset_s": 4.6055
+    },
+    {
+     "duration_s": 0.09975,
+     "label": "Jump",
+     "onset_s": 4.88425
+    },
+    {
+     "duration_s": 0.11225,
+     "label": "Jump",
+     "onset_s": 5.113
+    },
+    {
+     "duration_s": 0.12075,
+     "label": "Jump",
+     "onset_s": 5.34175
+    },
+    {
+     "duration_s": 0.054,
+     "label": "Jump",
+     "onset_s": 6.361
+    },
+    {
+     "duration_s": 0.029,
+     "label": "Jump",
+     "onset_s": 6.5565
+    },
+    {
+     "duration_s": 0.17475,
+     "label": "Jump",
+     "onset_s": 7.089
+    },
+    {
+     "duration_s": 0.10825,
+     "label": "Jump",
+     "onset_s": 7.301
+    },
+    {
+     "duration_s": 0.12475,
+     "label": "Jump",
+     "onset_s": 7.95
+    },
+    {
+     "duration_s": 0.154,
+     "label": "Jump",
+     "onset_s": 8.32025
+    },
+    {
+     "duration_s": 0.054,
+     "label": "Jump",
+     "onset_s": 9.06475
+    },
+    {
+     "duration_s": 0.04575,
+     "label": "Jump",
+     "onset_s": 9.1355
+    },
+    {
+     "duration_s": 0.10825,
+     "label": "Jump",
+     "onset_s": 9.1895
+    },
+    {
+     "duration_s": 0.1415,
+     "label": "Jump",
+     "onset_s": 9.32275
+    },
+    {
+     "duration_s": 0.129,
+     "label": "Jump",
+     "onset_s": 10.425
+    },
+    {
+     "duration_s": 0.13725,
+     "label": "Jump",
+     "onset_s": 10.633
+    },
+    {
+     "duration_s": 0.0625,
+     "label": "Jump",
+     "onset_s": 10.812
+    },
+    {
+     "duration_s": 0.09575,
+     "label": "Jump",
+     "onset_s": 11.10725
+    },
+    {
+     "duration_s": 0.08725,
+     "label": "Jump",
+     "onset_s": 11.6105
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Jump",
+     "onset_s": 12.351
+    },
+    {
+     "duration_s": 0.08325,
+     "label": "Jump",
+     "onset_s": 12.8045
+    },
+    {
+     "duration_s": 0.129,
+     "label": "Jump",
+     "onset_s": 13.574
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Jump",
+     "onset_s": 13.7155
+    },
+    {
+     "duration_s": 0.054,
+     "label": "Jump",
+     "onset_s": 13.84025
+    },
+    {
+     "duration_s": 0.0665,
+     "label": "Jump",
+     "onset_s": 13.911
+    },
+    {
+     "duration_s": 0.079,
+     "label": "Jump",
+     "onset_s": 14.04825
+    },
+    {
+     "duration_s": 0.09575,
+     "label": "Jump",
+     "onset_s": 14.3435
+    }
+   ],
+   "id": "jump",
+   "kind": "interval",
+   "label": "Jump"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.54,
+     "label": "Run",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 12.60825,
+     "label": "Run",
+     "onset_s": 1.881
+    },
+    {
+     "duration_s": 0.07,
+     "label": "Run",
+     "onset_s": 14.93
+    }
+   ],
+   "id": "run",
+   "kind": "interval",
+   "label": "Run"
+  }
+ ]
+}

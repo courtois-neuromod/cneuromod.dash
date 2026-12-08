@@ -53,5 +53,16 @@
     "size_bytes": 2266253,
     "brainsprite_version": "d736912",
     "commit": "9dda03a4af30d57d46449753c9c350cb4be7d5fe"
+  },
+  {
+    "id": "mario3",
+    "dataset": "mario3",
+    "label": "Mario 3 player",
+    "caption": "Gameplay, button presses and brain activity of participant sub-01, on one clock, with the game events as captions. Four 60 s clips of Super Mario Bros. 3 (World 1-2 and 1-3, World 4-1 and 4-2, the World 7 airship, World 5-8 and 7-3), silent.",
+    "src": "mario3/index.html",
+    "runs": 4,
+    "size_bytes": 2097943,
+    "brainsprite_version": "d736912",
+    "commit": "af52034d981d57ebfc17b6daab35c1ae33d6fbcd"
   }
 ]

@@ -77,6 +77,12 @@ upstream:
     source: ../mariostars.dash
     output_dir: source_data/mariostars_dash
     ref: 9dda03a   # demo player: four changes of level, no physio lane (cndash b5dfcbf)
+  mario3_dash:
+    # Built demo player (output_data/demo_player) and demo bundle (output_data/demo).
+    url: https://github.com/courtois-neuromod/mario3.dash
+    source: ../mario3.dash
+    output_dir: source_data/mario3_dash
+    ref: af52034   # demo player: four busy clips, named levels, no physio lane (cndash b5dfcbf)
 
 # Players linked from dataset cards ("Open the demo"). `run-players` copies player_dir to site/<id>/ and
 # bundle_dir to site/<id>/bundle/ (both relative to the upstream checkout). `caption` is the line
@@ -126,6 +132,15 @@ players:
     player_dir: output_data/demo_player
     bundle_dir: output_data/demo
     max_total_bytes: 9000000       # same budget as mariostars.dash demo.max_total_bytes
+    max_file_bytes: 4500000
+  - id: mario3                     # served under site/mario3/
+    dataset: mario3
+    label: Mario 3 player
+    caption: "Gameplay, button presses and brain activity of participant sub-01, on one clock, with the game events as captions. Four 60 s clips of Super Mario Bros. 3 (World 1-2 and 1-3, World 4-1 and 4-2, the World 7 airship, World 5-8 and 7-3), silent."
+    upstream: mario3_dash
+    player_dir: output_data/demo_player
+    bundle_dir: output_data/demo
+    max_total_bytes: 9000000       # same budget as mario3.dash demo.max_total_bytes
     max_file_bytes: 4500000
 
 # The whole site stays under this (bytes); `verify` fails above it.

@@ -1,0 +1,814 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 1.27525,
+     "label": "World 5-8",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 8.23225,
+     "label": "World 5-8",
+     "onset_s": 1.79
+    },
+    {
+     "duration_s": 4.46025,
+     "label": "World 7-3",
+     "onset_s": 10.53975
+    }
+   ],
+   "id": "levels",
+   "kind": "interval",
+   "label": "Level"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.47225,
+     "label": "An enemy is visible on screen: a red Koopa Troopa, a turtle with a red shell.",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player falls into a pit and dies.",
+     "onset_s": 0.47225
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player restarts the level after dying.",
+     "onset_s": 1.79
+    },
+    {
+     "duration_s": 0.29125,
+     "label": "An item is visible on screen: a Super Mushroom that makes Mario grow.",
+     "onset_s": 2.44725
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player picks up a power-up such as a mushroom, flower or leaf.",
+     "onset_s": 2.7385
+    },
+    {
+     "duration_s": 0.5,
+     "label": "An enemy is visible on screen: a Lakitu, a turtle riding a cloud.",
+     "onset_s": 3.64925
+    },
+    {
+     "duration_s": 0.5,
+     "label": "An enemy is visible on screen: a red Spiny Egg, a spiked egg that becomes a turtle.",
+     "onset_s": 4.14925
+    },
+    {
+     "duration_s": 0.4035,
+     "label": "An enemy is visible on screen: a red Koopa Troopa, a turtle with a red shell.",
+     "onset_s": 4.7185
+    },
+    {
+     "duration_s": 0.3825,
+     "label": "The player defeats an enemy by jumping on it: a red Koopa Troopa, a turtle with a red shell.",
+     "onset_s": 5.122
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player is hit and gets hurt but survives.",
+     "onset_s": 5.5045
+    },
+    {
+     "duration_s": 0.5,
+     "label": "An enemy is visible on screen: a red Koopa Paratroopa, a flying turtle.",
+     "onset_s": 6.09125
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy with a projectile or another attack: a Lakitu, a turtle riding a cloud.",
+     "onset_s": 6.7025
+    },
+    {
+     "duration_s": 0.5,
+     "label": "An enemy is visible on screen: a Lakitu, a turtle riding a cloud.",
+     "onset_s": 7.809
+    },
+    {
+     "duration_s": 0.17475,
+     "label": "The player is flying through the air.",
+     "onset_s": 8.36225
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player collects a goal card: a card showing a mushroom.",
+     "onset_s": 8.537
+    },
+    {
+     "duration_s": 0.5,
+     "label": "A new attempt begins at the start of the level.",
+     "onset_s": 10.53975
+    },
+    {
+     "duration_s": 0.26225,
+     "label": "An item is visible on screen: a star that grants temporary invincibility.",
+     "onset_s": 11.18025
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player picks up a power-up such as a mushroom, flower or leaf.",
+     "onset_s": 11.4425
+    },
+    {
+     "duration_s": 0.14475,
+     "label": "An enemy is visible on screen: a green Koopa Troopa, a turtle with a green shell.",
+     "onset_s": 11.9425
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy with a projectile or another attack: a green Koopa Troopa, a turtle with a green shell.",
+     "onset_s": 12.08725
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player is flying through the air.",
+     "onset_s": 12.58725
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player picks up a power-up such as a mushroom, flower or leaf.",
+     "onset_s": 13.306
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy with a projectile or another attack: a green Koopa Troopa, a turtle with a green shell.",
+     "onset_s": 13.909
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player falls into a pit and dies.",
+     "onset_s": 14.4125
+    }
+   ],
+   "id": "captions",
+   "kind": "interval",
+   "label": "Captions"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 5.122
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 6.7025
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 8.537
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 8.537
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 12.08725
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 12.187
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 12.24525
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 12.32425
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 13.909
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 14.009
+    }
+   ],
+   "id": "kills",
+   "kind": "point",
+   "label": "Kills"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Damage",
+     "onset_s": 5.5045
+    }
+   ],
+   "id": "damage",
+   "kind": "point",
+   "label": "Damage"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Deaths",
+     "onset_s": 0.47225
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Deaths",
+     "onset_s": 14.4125
+    }
+   ],
+   "id": "deaths",
+   "kind": "point",
+   "label": "Deaths"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Coins",
+     "onset_s": 8.68275
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Coins",
+     "onset_s": 13.044
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Coins",
+     "onset_s": 14.321
+    }
+   ],
+   "id": "coins",
+   "kind": "point",
+   "label": "Coins"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Power-ups",
+     "onset_s": 2.7385
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Power-ups",
+     "onset_s": 11.4425
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Power-ups",
+     "onset_s": 13.306
+    }
+   ],
+   "id": "powerups",
+   "kind": "point",
+   "label": "Power-ups"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Goal cards",
+     "onset_s": 8.537
+    }
+   ],
+   "id": "cards",
+   "kind": "point",
+   "label": "Goal cards"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Level cleared",
+     "onset_s": 8.537
+    }
+   ],
+   "id": "cleared",
+   "kind": "point",
+   "label": "Level cleared"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.05,
+     "label": "Left",
+     "onset_s": 0.11875
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Left",
+     "onset_s": 2.4015
+    },
+    {
+     "duration_s": 0.19125,
+     "label": "Left",
+     "onset_s": 2.5845
+    },
+    {
+     "duration_s": 0.09575,
+     "label": "Left",
+     "onset_s": 2.859
+    },
+    {
+     "duration_s": 0.0375,
+     "label": "Left",
+     "onset_s": 4.0155
+    },
+    {
+     "duration_s": 0.02075,
+     "label": "Left",
+     "onset_s": 4.84325
+    },
+    {
+     "duration_s": 0.18725,
+     "label": "Left",
+     "onset_s": 5.02625
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Left",
+     "onset_s": 5.47975
+    },
+    {
+     "duration_s": 0.025,
+     "label": "Left",
+     "onset_s": 6.17425
+    },
+    {
+     "duration_s": 0.08325,
+     "label": "Left",
+     "onset_s": 6.35325
+    },
+    {
+     "duration_s": 0.0375,
+     "label": "Left",
+     "onset_s": 6.69425
+    },
+    {
+     "duration_s": 0.0125,
+     "label": "Left",
+     "onset_s": 6.77325
+    },
+    {
+     "duration_s": 0.104,
+     "label": "Left",
+     "onset_s": 6.8275
+    },
+    {
+     "duration_s": 0.03325,
+     "label": "Left",
+     "onset_s": 7.17675
+    },
+    {
+     "duration_s": 0.04575,
+     "label": "Left",
+     "onset_s": 8.537
+    },
+    {
+     "duration_s": 0.029,
+     "label": "Left",
+     "onset_s": 10.85175
+    },
+    {
+     "duration_s": 0.17475,
+     "label": "Left",
+     "onset_s": 10.914
+    },
+    {
+     "duration_s": 0.17875,
+     "label": "Left",
+     "onset_s": 11.301
+    },
+    {
+     "duration_s": 0.27875,
+     "label": "Left",
+     "onset_s": 12.528
+    },
+    {
+     "duration_s": 0.07075,
+     "label": "Left",
+     "onset_s": 13.01475
+    },
+    {
+     "duration_s": 0.1455,
+     "label": "Left",
+     "onset_s": 13.2685
+    },
+    {
+     "duration_s": 0.33275,
+     "label": "Left",
+     "onset_s": 14.2835
+    }
+   ],
+   "id": "left",
+   "kind": "interval",
+   "label": "Left"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.10625,
+     "label": "Right",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 0.42025,
+     "label": "Right",
+     "onset_s": 0.1935
+    },
+    {
+     "duration_s": 0.4035,
+     "label": "Right",
+     "onset_s": 0.7925
+    },
+    {
+     "duration_s": 0.445,
+     "label": "Right",
+     "onset_s": 1.85225
+    },
+    {
+     "duration_s": 0.079,
+     "label": "Right",
+     "onset_s": 2.4805
+    },
+    {
+     "duration_s": 0.22475,
+     "label": "Right",
+     "onset_s": 3.0005
+    },
+    {
+     "duration_s": 0.1955,
+     "label": "Right",
+     "onset_s": 3.37475
+    },
+    {
+     "duration_s": 0.3495,
+     "label": "Right",
+     "onset_s": 3.64525
+    },
+    {
+     "duration_s": 0.17875,
+     "label": "Right",
+     "onset_s": 4.07775
+    },
+    {
+     "duration_s": 0.55325,
+     "label": "Right",
+     "onset_s": 4.265
+    },
+    {
+     "duration_s": 0.154,
+     "label": "Right",
+     "onset_s": 5.30075
+    },
+    {
+     "duration_s": 0.0415,
+     "label": "Right",
+     "onset_s": 5.5545
+    },
+    {
+     "duration_s": 0.51175,
+     "label": "Right",
+     "onset_s": 5.646
+    },
+    {
+     "duration_s": 0.10825,
+     "label": "Right",
+     "onset_s": 6.2285
+    },
+    {
+     "duration_s": 0.21625,
+     "label": "Right",
+     "onset_s": 6.46125
+    },
+    {
+     "duration_s": 0.21225,
+     "label": "Right",
+     "onset_s": 6.95225
+    },
+    {
+     "duration_s": 0.4325,
+     "label": "Right",
+     "onset_s": 7.25175
+    },
+    {
+     "duration_s": 0.6655,
+     "label": "Right",
+     "onset_s": 7.859
+    },
+    {
+     "duration_s": 0.18725,
+     "label": "Right",
+     "onset_s": 10.64375
+    },
+    {
+     "duration_s": 0.158,
+     "label": "Right",
+     "onset_s": 11.12625
+    },
+    {
+     "duration_s": 1.01075,
+     "label": "Right",
+     "onset_s": 11.50475
+    },
+    {
+     "duration_s": 0.14975,
+     "label": "Right",
+     "onset_s": 12.8275
+    },
+    {
+     "duration_s": 0.075,
+     "label": "Right",
+     "onset_s": 13.1105
+    },
+    {
+     "duration_s": 0.17475,
+     "label": "Right",
+     "onset_s": 13.439
+    },
+    {
+     "duration_s": 0.6365,
+     "label": "Right",
+     "onset_s": 13.63875
+    }
+   ],
+   "id": "right",
+   "kind": "interval",
+   "label": "Right"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 1.0815,
+     "label": "Up",
+     "onset_s": 0.1935
+    },
+    {
+     "duration_s": 0.00425,
+     "label": "Up",
+     "onset_s": 6.95225
+    },
+    {
+     "duration_s": 0.029,
+     "label": "Up",
+     "onset_s": 7.22675
+    },
+    {
+     "duration_s": 0.00425,
+     "label": "Up",
+     "onset_s": 11.50475
+    },
+    {
+     "duration_s": 0.00425,
+     "label": "Up",
+     "onset_s": 12.524
+    }
+   ],
+   "id": "up",
+   "kind": "interval",
+   "label": "Up"
+  },
+  {
+   "events": [],
+   "id": "down",
+   "kind": "interval",
+   "label": "Down"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.02725,
+     "label": "Jump",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 0.19975,
+     "label": "Jump",
+     "onset_s": 0.1935
+    },
+    {
+     "duration_s": 0.02075,
+     "label": "Jump",
+     "onset_s": 0.41
+    },
+    {
+     "duration_s": 0.0915,
+     "label": "Jump",
+     "onset_s": 0.49725
+    },
+    {
+     "duration_s": 0.158,
+     "label": "Jump",
+     "onset_s": 2.1185
+    },
+    {
+     "duration_s": 0.054,
+     "label": "Jump",
+     "onset_s": 2.39725
+    },
+    {
+     "duration_s": 0.133,
+     "label": "Jump",
+     "onset_s": 2.57625
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Jump",
+     "onset_s": 3.121
+    },
+    {
+     "duration_s": 0.0665,
+     "label": "Jump",
+     "onset_s": 3.47875
+    },
+    {
+     "duration_s": 0.0625,
+     "label": "Jump",
+     "onset_s": 3.7035
+    },
+    {
+     "duration_s": 0.07075,
+     "label": "Jump",
+     "onset_s": 3.9115
+    },
+    {
+     "duration_s": 0.054,
+     "label": "Jump",
+     "onset_s": 4.16525
+    },
+    {
+     "duration_s": 0.079,
+     "label": "Jump",
+     "onset_s": 4.398
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Jump",
+     "onset_s": 4.68925
+    },
+    {
+     "duration_s": 0.11225,
+     "label": "Jump",
+     "onset_s": 4.893
+    },
+    {
+     "duration_s": 0.02075,
+     "label": "Jump",
+     "onset_s": 5.37575
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Jump",
+     "onset_s": 5.409
+    },
+    {
+     "duration_s": 0.16225,
+     "label": "Jump",
+     "onset_s": 5.77925
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Jump",
+     "onset_s": 6.0995
+    },
+    {
+     "duration_s": 0.104,
+     "label": "Jump",
+     "onset_s": 6.32825
+    },
+    {
+     "duration_s": 0.1415,
+     "label": "Jump",
+     "onset_s": 6.54875
+    },
+    {
+     "duration_s": 0.075,
+     "label": "Jump",
+     "onset_s": 6.86075
+    },
+    {
+     "duration_s": 0.04575,
+     "label": "Jump",
+     "onset_s": 7.08125
+    },
+    {
+     "duration_s": 0.1455,
+     "label": "Jump",
+     "onset_s": 8.36225
+    },
+    {
+     "duration_s": 0.054,
+     "label": "Jump",
+     "onset_s": 10.7975
+    },
+    {
+     "duration_s": 0.07075,
+     "label": "Jump",
+     "onset_s": 11.13875
+    },
+    {
+     "duration_s": 0.079,
+     "label": "Jump",
+     "onset_s": 11.2885
+    },
+    {
+     "duration_s": 0.0915,
+     "label": "Jump",
+     "onset_s": 11.67125
+    },
+    {
+     "duration_s": 0.258,
+     "label": "Jump",
+     "onset_s": 12.5155
+    },
+    {
+     "duration_s": 0.054,
+     "label": "Jump",
+     "onset_s": 12.8525
+    },
+    {
+     "duration_s": 0.0665,
+     "label": "Jump",
+     "onset_s": 12.994
+    },
+    {
+     "duration_s": 0.17475,
+     "label": "Jump",
+     "onset_s": 13.206
+    },
+    {
+     "duration_s": 0.12475,
+     "label": "Jump",
+     "onset_s": 13.4515
+    },
+    {
+     "duration_s": 0.04575,
+     "label": "Jump",
+     "onset_s": 13.65125
+    },
+    {
+     "duration_s": 0.158,
+     "label": "Jump",
+     "onset_s": 14.271
+    },
+    {
+     "duration_s": 0.19125,
+     "label": "Jump",
+     "onset_s": 14.45825
+    }
+   ],
+   "id": "jump",
+   "kind": "interval",
+   "label": "Jump"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.62625,
+     "label": "Run",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 4.8335,
+     "label": "Run",
+     "onset_s": 1.86475
+    },
+    {
+     "duration_s": 0.8445,
+     "label": "Run",
+     "onset_s": 6.84825
+    },
+    {
+     "duration_s": 1.26875,
+     "label": "Run",
+     "onset_s": 7.87575
+    },
+    {
+     "duration_s": 4.0475,
+     "label": "Run",
+     "onset_s": 10.64775
+    }
+   ],
+   "id": "run",
+   "kind": "interval",
+   "label": "Run"
+  }
+ ]
+}
