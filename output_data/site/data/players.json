@@ -42,5 +42,16 @@
     "size_bytes": 1967091,
     "brainsprite_version": "d736912",
     "commit": "660d68deb8d5cd0e7471a0c9f4c4fe0a7e59b42f"
+  },
+  {
+    "id": "mariostars",
+    "dataset": "mariostars",
+    "label": "mariostars player",
+    "caption": "Gameplay, button presses and brain activity of participant sub-01, on one clock, with the game events as captions. Four 60 s clips, each across a change of level (after a clear, a game over or a warp zone), silent.",
+    "src": "mariostars/index.html",
+    "runs": 4,
+    "size_bytes": 2266253,
+    "brainsprite_version": "d736912",
+    "commit": "9dda03a4af30d57d46449753c9c350cb4be7d5fe"
   }
 ]

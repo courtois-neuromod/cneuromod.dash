@@ -1,0 +1,29 @@
+{
+ "brain": {
+  "dt_s": 0.3725,
+  "dtype": "int8",
+  "file": "brain.bin",
+  "missing": -128,
+  "n_frames": 42,
+  "n_parcels": 1134,
+  "scale": 0.031496063,
+  "start_s": -0.37
+ },
+ "run": "sub01-ses004-run01",
+ "segment": "sub01-ses004-run01",
+ "session": "ses-004",
+ "source": {
+  "brain": {
+   "commits": {
+    "bids": "78d30171688b01f1c0bfb4851340bd01d5b17c1a",
+    "timeseries": "a5cd2f00c633a6c218e5c21da250d6b7a157bffc"
+   }
+  },
+  "demo": {
+   "duration_s": 60,
+   "source_start_s": 28.3,
+   "time_scale": 4
+  }
+ },
+ "subject": "sub-01"
+}

@@ -1,0 +1,140 @@
+{
+ "format_version": "0.8.0",
+ "group_label": "Session",
+ "groups": [
+  {
+   "id": "ses-001",
+   "label": "Session 1",
+   "segments": [
+    "sub01-ses001-run02"
+   ]
+  },
+  {
+   "id": "ses-003",
+   "label": "Session 3",
+   "segments": [
+    "sub01-ses003-run03"
+   ]
+  },
+  {
+   "id": "ses-004",
+   "label": "Session 4",
+   "segments": [
+    "sub01-ses004-run01",
+    "sub01-ses004-run03"
+   ]
+  }
+ ],
+ "kind": "demo",
+ "runs": [
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": false
+   },
+   "path": "sub-01/sub01-ses001-run02",
+   "run": "sub01-ses001-run02",
+   "segment": "sub01-ses001-run02",
+   "session": "ses-001",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": false
+   },
+   "path": "sub-01/sub01-ses003-run03",
+   "run": "sub01-ses003-run03",
+   "segment": "sub01-ses003-run03",
+   "session": "ses-003",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": false
+   },
+   "path": "sub-01/sub01-ses004-run01",
+   "run": "sub01-ses004-run01",
+   "segment": "sub01-ses004-run01",
+   "session": "ses-004",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": false
+   },
+   "path": "sub-01/sub01-ses004-run03",
+   "run": "sub01-ses004-run03",
+   "segment": "sub01-ses004-run03",
+   "session": "ses-004",
+   "subject": "sub-01"
+  }
+ ],
+ "segments": [
+  {
+   "duration_s": 15.0,
+   "events": "stim/sub01-ses001-run02/events.json",
+   "fps": 60.0,
+   "group": "ses-001",
+   "has_audio": false,
+   "height": 224,
+   "id": "sub01-ses001-run02",
+   "label": "World 3-2 to 4-2, after a clear",
+   "source_start_s": 556.4,
+   "video": "stim/sub01-ses001-run02/video.mp4",
+   "width": 256
+  },
+  {
+   "duration_s": 15.0,
+   "events": "stim/sub01-ses003-run03/events.json",
+   "fps": 60.0,
+   "group": "ses-003",
+   "has_audio": false,
+   "height": 224,
+   "id": "sub01-ses003-run03",
+   "label": "World 5-1 to 4-1, after a clear",
+   "source_start_s": 38.2,
+   "video": "stim/sub01-ses003-run03/video.mp4",
+   "width": 256
+  },
+  {
+   "duration_s": 15.0,
+   "events": "stim/sub01-ses004-run01/events.json",
+   "fps": 60.0,
+   "group": "ses-004",
+   "has_audio": false,
+   "height": 224,
+   "id": "sub01-ses004-run01",
+   "label": "World 1-2 to 6-2, through a warp zone",
+   "source_start_s": 28.3,
+   "video": "stim/sub01-ses004-run01/video.mp4",
+   "width": 256
+  },
+  {
+   "duration_s": 15.0,
+   "events": "stim/sub01-ses004-run03/events.json",
+   "fps": 60.0,
+   "group": "ses-004",
+   "has_audio": false,
+   "height": 224,
+   "id": "sub01-ses004-run03",
+   "label": "World 6-3 to 3-2, after a game over",
+   "source_start_s": 183.7,
+   "video": "stim/sub01-ses004-run03/video.mp4",
+   "width": 256
+  }
+ ],
+ "subjects": [
+  {
+   "atlas": "atlas/sub-01",
+   "id": "sub-01"
+  }
+ ],
+ "time_scale": 4
+}

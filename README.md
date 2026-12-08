@@ -14,7 +14,7 @@ uv run invoke serve          # http://localhost:8000, with HTTP Range (the playe
 
 Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
 `cneuromod.all` (release 2026.12), `cneuromod.all.statistics` (numbers), `cneuromod.all.qa_figures`
-(tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash`, `movie10.dash`, `shinobi.dash` and `mario.dash` (the embedded
+(tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash`, `movie10.dash`, `shinobi.dash`, `mario.dash` and `mariostars.dash` (the embedded
 demo players and demo bundles), plus the figure sources for the validation cards.
 No number is typed into a template. Bump a pin deliberately, re-run, commit `output_data/site`.
 
@@ -42,8 +42,11 @@ The Mario player comes from mario.dash (sub-01, one 60 s clip per level: World 1
 are narrated as captions, the subtitle being the description of each event in the dataset's
 events sidecar (`task-mario_events.json`), one at a time; kills, hits, deaths, coins, power-ups
 and clears flash as badges.
-All four players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`), and the selected parcel
-is outlined in white on the brain, on the surface and in the volume. All four dashboards build on the same shared code,
+The mariostars player comes from mariostars.dash (sub-01, the *Super Mario All-Stars* remake,
+256x224), built like the Mario one, with four 60 s clips that each cross a change of level
+(after a clear, a game over and a warp zone); mariostars has no physiology, so it has no physio lane.
+All five players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`), and the selected parcel
+is outlined in white on the brain, on the surface and in the volume. All five dashboards build on the same shared code,
 cndash (`courtois-neuromod/cneuromod.dash.code`). The atlas backgrounds (the MNI template,
 `bg.webp` at WebP q85, and the surface montage `surf_bg.png`) are the same in every player:
 `run-players` moves them to `site/shared/templates/<sha8>/`, one copy per content hash, and

@@ -1,0 +1,530 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 6.25975,
+     "label": "World 3-2",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 7.46925,
+     "label": "World 4-2",
+     "onset_s": 7.53075
+    }
+   ],
+   "id": "levels",
+   "kind": "interval",
+   "label": "Level"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.5,
+     "label": "The player picks up a mushroom, flower or star power-up.",
+     "onset_s": 0.0575
+    },
+    {
+     "duration_s": 0.2455,
+     "label": "An enemy is visible on screen: a green Koopa Troopa, a turtle with a green shell.",
+     "onset_s": 0.61075
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy with a projectile or another attack: a green Koopa Troopa, a turtle with a green shell.",
+     "onset_s": 0.85625
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy with a projectile or another attack: a Goomba, a small walking mushroom.",
+     "onset_s": 1.35625
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy with a projectile or another attack: a green Koopa Troopa, a turtle with a green shell.",
+     "onset_s": 1.85625
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy with a projectile or another attack: a green Koopa Troopa, a turtle with a green shell.",
+     "onset_s": 2.35625
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy with a projectile or another attack: a green Koopa Troopa, a turtle with a green shell.",
+     "onset_s": 2.85625
+    },
+    {
+     "duration_s": 0.233,
+     "label": "The castle at the end of the level comes into view.",
+     "onset_s": 3.456
+    },
+    {
+     "duration_s": 0.25375,
+     "label": "The level-clear sequence plays after the player finishes the stage.",
+     "onset_s": 3.689
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player reaches the goal and completes the level.",
+     "onset_s": 3.94275
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The world and level number appear before gameplay begins.",
+     "onset_s": 7.53075
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player is small Mario, with no power-up abilities.",
+     "onset_s": 8.371
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player falls into a pit and dies.",
+     "onset_s": 9.11975
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The world and level number appear before gameplay begins.",
+     "onset_s": 10.168
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player falls into a pit and dies.",
+     "onset_s": 11.86925
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The world and level number appear before gameplay begins.",
+     "onset_s": 12.98425
+    },
+    {
+     "duration_s": 0.01075,
+     "label": "The player earns an extra life.",
+     "onset_s": 14.98925
+    }
+   ],
+   "id": "captions",
+   "kind": "interval",
+   "label": "Captions"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 0.85625
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 1.089
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 1.1225
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 1.15575
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 1.52175
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 1.68825
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 1.7215
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 1.75475
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 1.95425
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 1.98775
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 2.27875
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 2.312
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 2.3455
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 2.62825
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 2.728
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 2.76125
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 2.79475
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 2.96925
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 3.00275
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 3.0275
+    }
+   ],
+   "id": "kills",
+   "kind": "point",
+   "label": "Kills"
+  },
+  {
+   "events": [],
+   "id": "damage",
+   "kind": "point",
+   "label": "Damage"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Deaths",
+     "onset_s": 9.11975
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Deaths",
+     "onset_s": 11.86925
+    }
+   ],
+   "id": "deaths",
+   "kind": "point",
+   "label": "Deaths"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Coins",
+     "onset_s": 2.49925
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Coins",
+     "onset_s": 2.516
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Coins",
+     "onset_s": 2.545
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Coins",
+     "onset_s": 14.98925
+    }
+   ],
+   "id": "coins",
+   "kind": "point",
+   "label": "Coins"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Power-ups",
+     "onset_s": 0.0575
+    }
+   ],
+   "id": "powerups",
+   "kind": "point",
+   "label": "Power-ups"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Level cleared",
+     "onset_s": 3.94275
+    }
+   ],
+   "id": "cleared",
+   "kind": "point",
+   "label": "Level cleared"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.05,
+     "label": "Left",
+     "onset_s": 1.27225
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Left",
+     "onset_s": 1.4385
+    },
+    {
+     "duration_s": 0.04575,
+     "label": "Left",
+     "onset_s": 8.73275
+    },
+    {
+     "duration_s": 0.029,
+     "label": "Left",
+     "onset_s": 8.8035
+    },
+    {
+     "duration_s": 0.054,
+     "label": "Left",
+     "onset_s": 11.56975
+    },
+    {
+     "duration_s": 0.20375,
+     "label": "Left",
+     "onset_s": 11.74875
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Left",
+     "onset_s": 14.5025
+    },
+    {
+     "duration_s": 0.04575,
+     "label": "Left",
+     "onset_s": 14.68975
+    }
+   ],
+   "id": "left",
+   "kind": "interval",
+   "label": "Left"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 1.2555,
+     "label": "Right",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 0.07075,
+     "label": "Right",
+     "onset_s": 1.35525
+    },
+    {
+     "duration_s": 2.32525,
+     "label": "Right",
+     "onset_s": 1.50925
+    },
+    {
+     "duration_s": 0.341,
+     "label": "Right",
+     "onset_s": 8.371
+    },
+    {
+     "duration_s": 0.31625,
+     "label": "Right",
+     "onset_s": 8.8575
+    },
+    {
+     "duration_s": 0.075,
+     "label": "Right",
+     "onset_s": 10.42175
+    },
+    {
+     "duration_s": 0.42425,
+     "label": "Right",
+     "onset_s": 11.12875
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Right",
+     "onset_s": 11.68225
+    },
+    {
+     "duration_s": 0.03325,
+     "label": "Right",
+     "onset_s": 13.9825
+    },
+    {
+     "duration_s": 0.4535,
+     "label": "Right",
+     "onset_s": 14.0325
+    },
+    {
+     "duration_s": 0.08325,
+     "label": "Right",
+     "onset_s": 14.594
+    },
+    {
+     "duration_s": 0.2395,
+     "label": "Right",
+     "onset_s": 14.7605
+    }
+   ],
+   "id": "right",
+   "kind": "interval",
+   "label": "Right"
+  },
+  {
+   "events": [],
+   "id": "up",
+   "kind": "interval",
+   "label": "Up"
+  },
+  {
+   "events": [],
+   "id": "down",
+   "kind": "interval",
+   "label": "Down"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.199,
+     "label": "Jump",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 0.0665,
+     "label": "Jump",
+     "onset_s": 1.19725
+    },
+    {
+     "duration_s": 0.054,
+     "label": "Jump",
+     "onset_s": 1.347
+    },
+    {
+     "duration_s": 0.10825,
+     "label": "Jump",
+     "onset_s": 2.4245
+    },
+    {
+     "duration_s": 0.133,
+     "label": "Jump",
+     "onset_s": 3.0775
+    },
+    {
+     "duration_s": 0.1415,
+     "label": "Jump",
+     "onset_s": 3.2355
+    },
+    {
+     "duration_s": 0.34525,
+     "label": "Jump",
+     "onset_s": 3.47675
+    },
+    {
+     "duration_s": 0.0415,
+     "label": "Jump",
+     "onset_s": 8.6745
+    },
+    {
+     "duration_s": 0.29525,
+     "label": "Jump",
+     "onset_s": 8.8285
+    },
+    {
+     "duration_s": 0.05825,
+     "label": "Jump",
+     "onset_s": 11.499
+    },
+    {
+     "duration_s": 0.054,
+     "label": "Jump",
+     "onset_s": 11.678
+    },
+    {
+     "duration_s": 0.10825,
+     "label": "Jump",
+     "onset_s": 11.836
+    },
+    {
+     "duration_s": 0.10825,
+     "label": "Jump",
+     "onset_s": 14.386
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Jump",
+     "onset_s": 14.61075
+    }
+   ],
+   "id": "jump",
+   "kind": "interval",
+   "label": "Jump"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 3.86375,
+     "label": "Run",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 0.82775,
+     "label": "Run",
+     "onset_s": 8.371
+    },
+    {
+     "duration_s": 0.07075,
+     "label": "Run",
+     "onset_s": 10.401
+    },
+    {
+     "duration_s": 1.64725,
+     "label": "Run",
+     "onset_s": 11.1165
+    },
+    {
+     "duration_s": 0.976,
+     "label": "Run",
+     "onset_s": 14.024
+    }
+   ],
+   "id": "run",
+   "kind": "interval",
+   "label": "Run"
+  }
+ ]
+}
