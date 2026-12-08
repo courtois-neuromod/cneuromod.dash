@@ -26,7 +26,7 @@
       <p class="muted">{% if d.fmri_h %}{{ d.fmri_h }} h of fMRI per participant · {% endif %}<a class="textlink" href="{{ d.docs_url }}">Documentation</a></p>
       {% if player %}
       <a class="btn big" href="{{ player.src }}">▶ Open the demo</a>
-      <p class="muted small-text">Video, brain activity and physiology of participant sub-03, on one clock. Six 60 s clips, video blurred and silent. The full data are available with <a class="textlink" href="{{ links.access }}">registered access</a>.</p>
+      <p class="muted small-text">{% if player.caption %}{{ player.caption }} {% endif %}The full data are available with <a class="textlink" href="{{ links.access }}">registered access</a>.</p>
       {% endif %}
     </div>
   </div>

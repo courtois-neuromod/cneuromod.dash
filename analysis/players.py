@@ -101,6 +101,7 @@ def build_players(site_dir, players, upstream_dirs, known_datasets):
             "id": p["id"],
             "dataset": p["dataset"],
             "label": p["label"],
+            "caption": p.get("caption", ""),
             "src": f"{p['id']}/index.html",
             "runs": len(index["runs"]),
             "size_bytes": _size(dest),

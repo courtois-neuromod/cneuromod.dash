@@ -1,0 +1,94 @@
+{
+  "bundle": "bundle/",
+  "embedded": false,
+  "title": "CNeuroMod mario player (demo)",
+  "notice_html": "The videos are replays of <cite>Super Mario Bros.</cite> (&copy; Nintendo), played by the participants, shown only to illustrate a scientific study. Captions are the descriptions of the annotated game events.",
+  "demo_notice": "Demo: silent gameplay, stored {time_scale}x faster than real time.",
+  "selectors": [
+    "segment"
+  ],
+  "speeds": [
+    0.25,
+    0.5,
+    1,
+    2
+  ],
+  "default_speed": 0.25,
+  "autoplay": true,
+  "default_parcel": 174,
+  "window_s": 10,
+  "hemodynamic_shift_s": 5,
+  "shift_by_default": true,
+  "brain": {
+    "interpolate": true,
+    "threshold_z": 0.5,
+    "opacity": 0.8,
+    "default_view": "surface",
+    "outline": {
+      "color": "#ffffff",
+      "width": 2
+    }
+  },
+  "lanes": {
+    "buttons": true
+  },
+  "button_tracks": [
+    "left",
+    "right",
+    "up",
+    "down",
+    "jump",
+    "run"
+  ],
+  "extra_lanes": [],
+  "tracks": [
+    "levels",
+    "captions",
+    "kills",
+    "damage",
+    "deaths",
+    "coins",
+    "powerups",
+    "cleared",
+    "left",
+    "right",
+    "up",
+    "down",
+    "jump",
+    "run"
+  ],
+  "text_tracks": [
+    "captions"
+  ],
+  "video_events": {
+    "subtitle": "captions",
+    "label": "levels",
+    "flash": [
+      {
+        "track": "kills",
+        "text": "KILL"
+      },
+      {
+        "track": "damage",
+        "text": "HIT"
+      },
+      {
+        "track": "deaths",
+        "text": "DEATH"
+      },
+      {
+        "track": "coins",
+        "text": "COIN"
+      },
+      {
+        "track": "powerups",
+        "text": "POWER-UP"
+      },
+      {
+        "track": "cleared",
+        "text": "CLEAR"
+      }
+    ]
+  },
+  "brainsprite_version": "d736912"
+}

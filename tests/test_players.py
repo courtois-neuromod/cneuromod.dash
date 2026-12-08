@@ -66,3 +66,12 @@ def test_bundle_before_0_8_keeps_its_backgrounds_and_fails_verify(tmp_path):
     problems = []
     _backgrounds(site, "a", atlas, problems)
     assert len(problems) == 2 and all("not in shared/" in p for p in problems)
+
+
+def test_players_json_carries_the_caption(tmp_path):
+    site = tmp_path / "site"
+    players = _players("a", "b")
+    players[0]["caption"] = "Six 60 s clips."
+    build_players(site, players, {p: _upstream(tmp_path / p) for p in ("a", "b")}, ["a", "b"])
+    listed = json.loads((site / "data" / "players.json").read_text())
+    assert [p["caption"] for p in listed] == ["Six 60 s clips.", ""]

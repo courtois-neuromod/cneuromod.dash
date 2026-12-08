@@ -44,5 +44,10 @@
     "commit": "6fd9825c64a585f2e3e469ebb8596231ac4f1cad",
     "origin": "https://github.com/courtois-neuromod/shinobi.dash"
   },
+  "mario_dash": {
+    "ref": "5d45cbb",
+    "commit": "5d45cbbf8cbc232476c70edf847b70c9c90d62fe",
+    "origin": "https://github.com/courtois-neuromod/mario.dash"
+  },
   "release_tag": "2026.12"
 }

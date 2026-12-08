@@ -1,0 +1,586 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 7.8605,
+     "label": "World 1-1",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 5.63125,
+     "label": "World 1-1",
+     "onset_s": 9.36875
+    }
+   ],
+   "id": "levels",
+   "kind": "interval",
+   "label": "Level"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.38125,
+     "label": "The player defeats an enemy by jumping on it: a Goomba, a small walking mushroom.",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 0.2,
+     "label": "An enemy is visible on screen: a Goomba, a small walking mushroom.",
+     "onset_s": 1.33125
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy by jumping on it: a Goomba, a small walking mushroom.",
+     "onset_s": 1.53125
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy by jumping on it: a green Koopa Troopa, a turtle with a green shell.",
+     "onset_s": 2.03125
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy by jumping on it: a Goomba, a small walking mushroom.",
+     "onset_s": 2.53125
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The flagpole at the end of the level comes into view.",
+     "onset_s": 4.10625
+    },
+    {
+     "duration_s": 0.204,
+     "label": "The castle at the end of the level comes into view.",
+     "onset_s": 4.69375
+    },
+    {
+     "duration_s": 0.2585,
+     "label": "The level-clear sequence plays after the player finishes the stage.",
+     "onset_s": 4.89775
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player reaches the goal and completes the level.",
+     "onset_s": 5.15625
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The world and level number appear before gameplay begins.",
+     "onset_s": 9.36875
+    },
+    {
+     "duration_s": 0.5,
+     "label": "An enemy is visible on screen: a Goomba, a small walking mushroom.",
+     "onset_s": 10.29375
+    },
+    {
+     "duration_s": 0.5,
+     "label": "An item is visible on screen: a mushroom, flower or star power-up.",
+     "onset_s": 11.377
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player picks up a mushroom, flower or star power-up.",
+     "onset_s": 12.06875
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player defeats an enemy by jumping on it: a Goomba, a small walking mushroom.",
+     "onset_s": 12.977
+    },
+    {
+     "duration_s": 0.1875,
+     "label": "An enemy is visible on screen: a Goomba, a small walking mushroom.",
+     "onset_s": 13.71875
+    },
+    {
+     "duration_s": 0.24575,
+     "label": "The player defeats an enemy with a projectile or another attack: a Goomba, a small walking mushroom.",
+     "onset_s": 13.90625
+    },
+    {
+     "duration_s": 0.5,
+     "label": "The player is hit and gets hurt but survives.",
+     "onset_s": 14.152
+    },
+    {
+     "duration_s": 0.348,
+     "label": "The player picks up a mushroom, flower or star power-up.",
+     "onset_s": 14.652
+    }
+   ],
+   "id": "captions",
+   "kind": "interval",
+   "label": "Captions"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 1.53125
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 1.8395
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 2.1395
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 2.52275
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 12.977
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Kills",
+     "onset_s": 13.90625
+    }
+   ],
+   "id": "kills",
+   "kind": "point",
+   "label": "Kills"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Damage",
+     "onset_s": 14.152
+    }
+   ],
+   "id": "damage",
+   "kind": "point",
+   "label": "Damage"
+  },
+  {
+   "events": [],
+   "id": "deaths",
+   "kind": "point",
+   "label": "Deaths"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Coins",
+     "onset_s": 1.48525
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Coins",
+     "onset_s": 2.09775
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Coins",
+     "onset_s": 10.37275
+    }
+   ],
+   "id": "coins",
+   "kind": "point",
+   "label": "Coins"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Power-ups",
+     "onset_s": 12.06875
+    },
+    {
+     "duration_s": 0.0,
+     "label": "Power-ups",
+     "onset_s": 14.452
+    }
+   ],
+   "id": "powerups",
+   "kind": "point",
+   "label": "Power-ups"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.0,
+     "label": "Level cleared",
+     "onset_s": 5.15625
+    }
+   ],
+   "id": "cleared",
+   "kind": "point",
+   "label": "Level cleared"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.05825,
+     "label": "Left",
+     "onset_s": 10.43125
+    },
+    {
+     "duration_s": 0.32075,
+     "label": "Left",
+     "onset_s": 10.71025
+    },
+    {
+     "duration_s": 0.06675,
+     "label": "Left",
+     "onset_s": 11.39375
+    },
+    {
+     "duration_s": 0.04175,
+     "label": "Left",
+     "onset_s": 11.86025
+    },
+    {
+     "duration_s": 0.05825,
+     "label": "Left",
+     "onset_s": 13.93125
+    },
+    {
+     "duration_s": 0.08325,
+     "label": "Left",
+     "onset_s": 14.03125
+    },
+    {
+     "duration_s": 0.09575,
+     "label": "Left",
+     "onset_s": 14.2395
+    },
+    {
+     "duration_s": 0.05425,
+     "label": "Left",
+     "onset_s": 14.40625
+    }
+   ],
+   "id": "left",
+   "kind": "interval",
+   "label": "Left"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 4.33125,
+     "label": "Right",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 0.02925,
+     "label": "Right",
+     "onset_s": 4.44775
+    },
+    {
+     "duration_s": 0.49575,
+     "label": "Right",
+     "onset_s": 4.5395
+    },
+    {
+     "duration_s": 0.1125,
+     "label": "Right",
+     "onset_s": 7.11875
+    },
+    {
+     "duration_s": 0.49175,
+     "label": "Right",
+     "onset_s": 7.36875
+    },
+    {
+     "duration_s": 0.45,
+     "label": "Right",
+     "onset_s": 9.93525
+    },
+    {
+     "duration_s": 0.01675,
+     "label": "Right",
+     "onset_s": 10.54775
+    },
+    {
+     "duration_s": 0.1125,
+     "label": "Right",
+     "onset_s": 10.56875
+    },
+    {
+     "duration_s": 0.29575,
+     "label": "Right",
+     "onset_s": 11.07275
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Right",
+     "onset_s": 11.59775
+    },
+    {
+     "duration_s": 1.95,
+     "label": "Right",
+     "onset_s": 11.94775
+    },
+    {
+     "duration_s": 0.0625,
+     "label": "Right",
+     "onset_s": 14.1395
+    },
+    {
+     "duration_s": 0.175,
+     "label": "Right",
+     "onset_s": 14.4895
+    },
+    {
+     "duration_s": 0.225,
+     "label": "Right",
+     "onset_s": 14.702
+    }
+   ],
+   "id": "right",
+   "kind": "interval",
+   "label": "Right"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.00425,
+     "label": "Up",
+     "onset_s": 10.4145
+    }
+   ],
+   "id": "up",
+   "kind": "interval",
+   "label": "Up"
+  },
+  {
+   "events": [],
+   "id": "down",
+   "kind": "interval",
+   "label": "Down"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 0.14175,
+     "label": "Jump",
+     "onset_s": 0.002
+    },
+    {
+     "duration_s": 0.20825,
+     "label": "Jump",
+     "onset_s": 0.2395
+    },
+    {
+     "duration_s": 0.04175,
+     "label": "Jump",
+     "onset_s": 0.75625
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Jump",
+     "onset_s": 1.2145
+    },
+    {
+     "duration_s": 0.06675,
+     "label": "Jump",
+     "onset_s": 1.45625
+    },
+    {
+     "duration_s": 0.04175,
+     "label": "Jump",
+     "onset_s": 1.71875
+    },
+    {
+     "duration_s": 0.04175,
+     "label": "Jump",
+     "onset_s": 2.06875
+    },
+    {
+     "duration_s": 0.12075,
+     "label": "Jump",
+     "onset_s": 2.30625
+    },
+    {
+     "duration_s": 0.0875,
+     "label": "Jump",
+     "onset_s": 2.6145
+    },
+    {
+     "duration_s": 0.05825,
+     "label": "Jump",
+     "onset_s": 2.7645
+    },
+    {
+     "duration_s": 0.06675,
+     "label": "Jump",
+     "onset_s": 3.0145
+    },
+    {
+     "duration_s": 0.075,
+     "label": "Jump",
+     "onset_s": 3.15625
+    },
+    {
+     "duration_s": 0.07075,
+     "label": "Jump",
+     "onset_s": 3.41025
+    },
+    {
+     "duration_s": 0.04575,
+     "label": "Jump",
+     "onset_s": 3.7645
+    },
+    {
+     "duration_s": 0.16675,
+     "label": "Jump",
+     "onset_s": 3.927
+    },
+    {
+     "duration_s": 0.1375,
+     "label": "Jump",
+     "onset_s": 4.13525
+    },
+    {
+     "duration_s": 0.05425,
+     "label": "Jump",
+     "onset_s": 4.377
+    },
+    {
+     "duration_s": 0.2875,
+     "label": "Jump",
+     "onset_s": 4.67275
+    },
+    {
+     "duration_s": 0.075,
+     "label": "Jump",
+     "onset_s": 7.16025
+    },
+    {
+     "duration_s": 0.0625,
+     "label": "Jump",
+     "onset_s": 10.34375
+    },
+    {
+     "duration_s": 0.0875,
+     "label": "Jump",
+     "onset_s": 10.4645
+    },
+    {
+     "duration_s": 0.18325,
+     "label": "Jump",
+     "onset_s": 10.75625
+    },
+    {
+     "duration_s": 0.05,
+     "label": "Jump",
+     "onset_s": 10.95625
+    },
+    {
+     "duration_s": 0.04575,
+     "label": "Jump",
+     "onset_s": 11.34775
+    },
+    {
+     "duration_s": 0.17075,
+     "label": "Jump",
+     "onset_s": 11.69775
+    },
+    {
+     "duration_s": 0.12925,
+     "label": "Jump",
+     "onset_s": 12.077
+    },
+    {
+     "duration_s": 0.09575,
+     "label": "Jump",
+     "onset_s": 12.26025
+    },
+    {
+     "duration_s": 0.04575,
+     "label": "Jump",
+     "onset_s": 12.377
+    },
+    {
+     "duration_s": 0.07075,
+     "label": "Jump",
+     "onset_s": 12.52275
+    },
+    {
+     "duration_s": 0.10825,
+     "label": "Jump",
+     "onset_s": 12.68525
+    },
+    {
+     "duration_s": 0.10425,
+     "label": "Jump",
+     "onset_s": 12.90625
+    },
+    {
+     "duration_s": 0.1,
+     "label": "Jump",
+     "onset_s": 13.08125
+    },
+    {
+     "duration_s": 0.0625,
+     "label": "Jump",
+     "onset_s": 13.252
+    },
+    {
+     "duration_s": 0.05425,
+     "label": "Jump",
+     "onset_s": 13.61025
+    },
+    {
+     "duration_s": 0.05825,
+     "label": "Jump",
+     "onset_s": 13.8895
+    },
+    {
+     "duration_s": 0.10825,
+     "label": "Jump",
+     "onset_s": 14.02275
+    },
+    {
+     "duration_s": 0.075,
+     "label": "Jump",
+     "onset_s": 14.17275
+    },
+    {
+     "duration_s": 0.01675,
+     "label": "Jump",
+     "onset_s": 14.30625
+    },
+    {
+     "duration_s": 0.19175,
+     "label": "Jump",
+     "onset_s": 14.73525
+    }
+   ],
+   "id": "jump",
+   "kind": "interval",
+   "label": "Jump"
+  },
+  {
+   "events": [
+    {
+     "duration_s": 7.86025,
+     "label": "Run",
+     "onset_s": 0.0
+    },
+    {
+     "duration_s": 5.08975,
+     "label": "Run",
+     "onset_s": 9.91025
+    }
+   ],
+   "id": "run",
+   "kind": "interval",
+   "label": "Run"
+  }
+ ]
+}

@@ -65,13 +65,21 @@ upstream:
     source: ../shinobi.dash
     output_dir: source_data/shinobi_dash
     ref: 6fd9825   # demo player: outline of the selected parcel (cndash fb6dc2e)
+  mario_dash:
+    # Built demo player (output_data/demo_player) and demo bundle (output_data/demo).
+    url: https://github.com/courtois-neuromod/mario.dash
+    source: ../mario.dash
+    output_dir: source_data/mario_dash
+    ref: 5d45cbb   # demo player: four levels, event captions (cndash 861f5fa)
 
 # Players linked from dataset cards ("Open the demo"). `run-players` copies player_dir to site/<id>/ and
-# bundle_dir to site/<id>/bundle/ (both relative to the upstream checkout).
+# bundle_dir to site/<id>/bundle/ (both relative to the upstream checkout). `caption` is the line
+# under the card's "Open the demo" button (what the demo shows).
 players:
   - id: friends                    # served under site/friends/
     dataset: friends               # the dataset whose card links to it
     label: Friends player
+    caption: "Video, brain activity and physiology of participant sub-03, on one clock, with the dialogue as subtitles. Six 60 s clips, video blurred and silent."
     upstream: friends_dash
     player_dir: output_data/demo_player
     bundle_dir: output_data/demo
@@ -80,6 +88,7 @@ players:
   - id: movie10                    # served under site/movie10/
     dataset: movie10
     label: movie10 player
+    caption: "Video, brain activity and physiology of participant sub-01, on one clock, with the dialogue as subtitles. One 60 s clip per film (four films), video blurred and silent."
     upstream: movie10_dash
     player_dir: output_data/demo_player
     bundle_dir: output_data/demo
@@ -88,10 +97,20 @@ players:
   - id: shinobi                    # served under site/shinobi/
     dataset: shinobi
     label: Shinobi player
+    caption: "Gameplay, button presses, brain activity and physiology of participant sub-01, on one clock. Three 60 s clips, each across a change of level, silent."
     upstream: shinobi_dash
     player_dir: output_data/demo_player
     bundle_dir: output_data/demo
     max_total_bytes: 9000000       # same budget as shinobi.dash demo.max_total_bytes
+    max_file_bytes: 4500000
+  - id: mario                      # served under site/mario/
+    dataset: mario
+    label: Mario player
+    caption: "Gameplay, button presses, brain activity and physiology of participant sub-01, on one clock, with the game events as captions. Four 60 s clips, one per level (World 1-1, 1-2, 4-1, 5-1), silent."
+    upstream: mario_dash
+    player_dir: output_data/demo_player
+    bundle_dir: output_data/demo
+    max_total_bytes: 9000000       # same budget as mario.dash demo.max_total_bytes
     max_file_bytes: 4500000
 
 # The whole site stays under this (bytes); `verify` fails above it.

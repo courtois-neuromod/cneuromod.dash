@@ -1,0 +1,134 @@
+{
+ "format_version": "0.8.0",
+ "group_label": "Session",
+ "groups": [
+  {
+   "id": "ses-001",
+   "label": "Session 1",
+   "segments": [
+    "sub01-ses001-run01",
+    "sub01-ses001-run02"
+   ]
+  },
+  {
+   "id": "ses-003",
+   "label": "Session 3",
+   "segments": [
+    "sub01-ses003-run02",
+    "sub01-ses003-run05"
+   ]
+  }
+ ],
+ "kind": "demo",
+ "runs": [
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": true
+   },
+   "path": "sub-01/sub01-ses001-run01",
+   "run": "sub01-ses001-run01",
+   "segment": "sub01-ses001-run01",
+   "session": "ses-001",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": true
+   },
+   "path": "sub-01/sub01-ses001-run02",
+   "run": "sub01-ses001-run02",
+   "segment": "sub01-ses001-run02",
+   "session": "ses-001",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": true
+   },
+   "path": "sub-01/sub01-ses003-run02",
+   "run": "sub01-ses003-run02",
+   "segment": "sub01-ses003-run02",
+   "session": "ses-003",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": true
+   },
+   "path": "sub-01/sub01-ses003-run05",
+   "run": "sub01-ses003-run05",
+   "segment": "sub01-ses003-run05",
+   "session": "ses-003",
+   "subject": "sub-01"
+  }
+ ],
+ "segments": [
+  {
+   "duration_s": 15.0,
+   "events": "stim/sub01-ses001-run01/events.json",
+   "fps": 60.0,
+   "group": "ses-001",
+   "has_audio": false,
+   "height": 224,
+   "id": "sub01-ses001-run01",
+   "label": "World 1-1",
+   "source_start_s": 210.0,
+   "video": "stim/sub01-ses001-run01/video.mp4",
+   "width": 240
+  },
+  {
+   "duration_s": 15.0,
+   "events": "stim/sub01-ses001-run02/events.json",
+   "fps": 60.0,
+   "group": "ses-001",
+   "has_audio": false,
+   "height": 224,
+   "id": "sub01-ses001-run02",
+   "label": "World 1-2",
+   "source_start_s": 30.0,
+   "video": "stim/sub01-ses001-run02/video.mp4",
+   "width": 240
+  },
+  {
+   "duration_s": 15.0,
+   "events": "stim/sub01-ses003-run02/events.json",
+   "fps": 60.0,
+   "group": "ses-003",
+   "has_audio": false,
+   "height": 224,
+   "id": "sub01-ses003-run02",
+   "label": "World 4-1",
+   "source_start_s": 490.0,
+   "video": "stim/sub01-ses003-run02/video.mp4",
+   "width": 240
+  },
+  {
+   "duration_s": 15.0,
+   "events": "stim/sub01-ses003-run05/events.json",
+   "fps": 60.0,
+   "group": "ses-003",
+   "has_audio": false,
+   "height": 224,
+   "id": "sub01-ses003-run05",
+   "label": "World 5-1",
+   "source_start_s": 525.0,
+   "video": "stim/sub01-ses003-run05/video.mp4",
+   "width": 240
+  }
+ ],
+ "subjects": [
+  {
+   "atlas": "atlas/sub-01",
+   "id": "sub-01"
+  }
+ ],
+ "time_scale": 4
+}

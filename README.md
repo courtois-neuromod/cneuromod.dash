@@ -14,7 +14,7 @@ uv run invoke serve          # http://localhost:8000, with HTTP Range (the playe
 
 Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
 `cneuromod.all` (release 2026.12), `cneuromod.all.statistics` (numbers), `cneuromod.all.qa_figures`
-(tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash`, `movie10.dash` and `shinobi.dash` (the embedded
+(tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash`, `movie10.dash`, `shinobi.dash` and `mario.dash` (the embedded
 demo players and demo bundles), plus the figure sources for the validation cards.
 No number is typed into a template. Bump a pin deliberately, re-run, commit `output_data/site`.
 
@@ -25,7 +25,7 @@ Each category page is a dataset selector: one tab per dataset, labelled with its
 Players are config entries (`players:` in `invoke.yaml`): `run-players` copies a prebuilt player
 to `site/<id>/` and its demo bundle to `site/<id>/bundle/`, and lists them in
 `site/data/players.json`; the matching dataset card links to it with an "Open the demo"
-button. The Friends player comes from friends.dash's tracked `output_data/demo_player/` and
+button, and the entry's `caption` is the line under that button. The Friends player comes from friends.dash's tracked `output_data/demo_player/` and
 `output_data/demo/` (sub-03, six blurred, silent 60 s clips played at 4x), with its own pinned brainsprite build.
 Its brain lane opens on the cortical surface (an fsaverage montage, rendered at dpi 200) and switches to the volume
 (three slices over the 1 mm MNI152NLin2009cAsym T1, every parcel including subcortex and cerebellum) with its `surface | volume` control.
@@ -37,8 +37,13 @@ The Shinobi player comes from shinobi.dash (sub-01, three 60 s clips that each c
 level, the gameplay sharp and silent): each run's video is its replays put back on the run clock,
 the current level shows as a chip, hits, kills, deaths, level starts and clears flash as badges,
 and the button presses scroll as a piano roll under the same cursor as the physiology.
-All three players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`), and the selected parcel
-is outlined in white on the brain, on the surface and in the volume. All three dashboards build on the same shared code,
+The Mario player comes from mario.dash (sub-01, one 60 s clip per level: World 1-1, 1-2, 4-1 and
+5-1, sharp and silent), built the same way as the Shinobi one, with one addition: the game events
+are narrated as captions, the subtitle being the description of each event in the dataset's
+events sidecar (`task-mario_events.json`), one at a time; kills, hits, deaths, coins, power-ups
+and clears flash as badges.
+All four players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`), and the selected parcel
+is outlined in white on the brain, on the surface and in the volume. All four dashboards build on the same shared code,
 cndash (`courtois-neuromod/cneuromod.dash.code`). The atlas backgrounds (the MNI template,
 `bg.webp` at WebP q85, and the surface montage `surf_bg.png`) are the same in every player:
 `run-players` moves them to `site/shared/templates/<sha8>/`, one copy per content hash, and
