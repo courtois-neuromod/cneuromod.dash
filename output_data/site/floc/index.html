@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CNeuroMod fLoc ROIs</title>
+  <meta name="description" content="The face, place and body areas (fLoc ROIs) of three CNeuroMod participants, in volume, surface and flat-map views.">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <noscript><p class="error">This viewer needs JavaScript.</p></noscript>
+  <div id="app">
+    <header id="header">
+      <h1 id="title">CNeuroMod fLoc ROIs</h1>
+      <div class="view-switch" role="tablist" aria-label="Page">
+        <button type="button" class="btn" role="tab" id="tab-rois" aria-controls="panel-rois" aria-selected="true">ROIs</button>
+        <button type="button" class="btn" role="tab" id="tab-paradigm" aria-controls="panel-paradigm" aria-selected="false" tabindex="-1">Paradigm</button>
+      </div>
+      <div id="selectors">
+        <label class="selector">Participant <select id="entry"></select></label>
+        <label class="selector">ROIs <select id="layer"></select></label>
+        <label class="selector">t-map <select id="tmap"></select></label>
+      </div>
+    </header>
+    <div id="viewer-status" class="status" role="status"></div>
+
+    <main id="panel-rois" role="tabpanel" aria-labelledby="tab-rois">
+      <div id="layout">
+        <div id="col-brain">
+          <section class="lane">
+            <div class="lane-header">
+              <h2>Brain</h2>
+              <div id="view-tabs" class="view-switch" role="group" aria-label="View"></div>
+              <span class="hint">Drag to move · click to select the ROI under the cursor</span>
+            </div>
+            <div id="brain-box" class="brain-box"></div>
+            <div id="readout" class="brain-readout" aria-live="polite"></div>
+          </section>
+        </div>
+        <div id="col-controls">
+          <section class="lane">
+            <div class="lane-header">
+              <h2>ROIs</h2>
+              <label class="opt"><input type="checkbox" id="fill" checked> fill</label>
+              <label class="opt" id="hand-row" hidden><input type="checkbox" id="hand"> hand-drawn outlines</label>
+            </div>
+            <p id="layer-about" class="hint"></p>
+            <ul id="roi-list" class="roi-list"></ul>
+          </section>
+          <section class="lane">
+            <div class="lane-header"><h2>t-map</h2></div>
+            <p id="tmap-hint" class="hint">Pick a contrast in the t-map menu to overlay its t-map.</p>
+            <p id="tmap-note" class="hint" hidden>No t-maps in MNI space: the GLM was run in each participant's own space.</p>
+            <div id="tmap-controls" hidden>
+              <label class="field">|t| ≥ <output id="threshold-value"></output>
+                <input type="range" id="threshold" step="0.1">
+              </label>
+              <div class="colorbar"><span id="colorbar-lo"></span><span id="colorbar" class="bar"></span><span id="colorbar-hi"></span></div>
+              <label class="opt"><input type="checkbox" id="negative"> show negative t</label>
+            </div>
+          </section>
+        </div>
+      </div>
+      <section class="lane sources">
+        <div class="lane-header"><h2>Where it comes from</h2></div>
+        <p>The ROIs (FFA, OFA, pSTS, PPA, OPA, MPA, EBA) were defined in each participant's own space from
+        12 fLoc runs: the voxels with the highest t on the faces, places or bodies contrast (each category
+        against the other four), within the matching group parcel of the Kanwisher lab.
+        Released ROIs and warped Kanwisher parcels: <code>anat/atlases</code> (<code>fLocVisionTask</code>,
+        <code>fLocVisionKanwisher</code>). Unsmoothed ROIs and t-maps: <code>floc/rois</code>.
+        V1-V3: retinotopy dataset (<code>retinoVisionNpythy</code>). T1w and meshes:
+        <code>anat/smriprep</code>; flat patches and hand-drawn outlines: <code>anat/pycortex</code>.
+        Group view: MNI152NLin2009cAsym and fsaverage.</p>
+        <p class="hint">St-Laurent M, Pinsard B, Contier O, et al. CNeuroMod-THINGS, a densely-sampled fMRI
+        dataset for visual neuroscience. <cite>Scientific Data</cite> 13, 141 (2026),
+        <a href="https://doi.org/10.1038/s41597-026-06591-y">doi:10.1038/s41597-026-06591-y</a>.
+        Registered access: <a href="https://docs.cneuromod.ca/">docs.cneuromod.ca</a>.</p>
+      </section>
+    </main>
+
+    <main id="panel-paradigm" role="tabpanel" aria-labelledby="tab-paradigm" hidden>
+      <section class="lane">
+        <div class="lane-header"><h2>Paradigm</h2></div>
+        <p>A block-design functional localizer (<a href="https://doi.org/10.1523/JNEUROSCI.4822-14.2015">Stigliani
+        et al., 2015</a>, run with <a href="https://github.com/NBCLab/pyfLoc">pyfLoc</a>). Each block shows
+        12 images of one category for 0.4 s each. Participants fixate a dot and press a button when an image
+        repeats (one-back).</p>
+        <dl class="facts">
+          <dt>Block</dt><dd>5.96 s · 12 images</dd>
+          <dt>Run</dt><dd id="fact-run">231 s (155 volumes, TR 1.49 s)</dd>
+          <dt>Per run</dt><dd>36 blocks: 6 × 5 categories + 6 baseline</dd>
+          <dt>Per participant</dt><dd>6 sessions × 2 runs</dd>
+        </dl>
+        <figure class="schematic">
+          <figcaption class="hint">Block order of the two runs of sub-01, session 1. A dot marks a block with a repeated image.</figcaption>
+          <div id="schematic-runs"></div>
+          <div id="schematic-legend" class="legend"></div>
+        </figure>
+        <table class="subcats">
+          <thead><tr><th>Category</th><th>Run 1</th><th>Run 2</th></tr></thead>
+          <tbody>
+            <tr><td><span class="dot" style="background:#ef4444"></span>faces</td><td>adult faces</td><td>adult faces</td></tr>
+            <tr><td><span class="dot" style="background:#22c55e"></span>places</td><td>houses</td><td>corridors</td></tr>
+            <tr><td><span class="dot" style="background:#60a5fa"></span>bodies</td><td>bodies</td><td>limbs</td></tr>
+            <tr><td><span class="dot" style="background:#a78bfa"></span>characters</td><td>words</td><td>words</td></tr>
+            <tr><td><span class="dot" style="background:#f59e0b"></span>objects</td><td>cars</td><td>instruments</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+  <script src="brainsprite.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

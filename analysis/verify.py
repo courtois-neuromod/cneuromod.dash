@@ -10,6 +10,7 @@ import pandas as pd
 ALLOWED_HOSTS = (
     "docs.cneuromod.ca", "paper.cneuromod.ca", "stats.cneuromod.ca", "github.com",
     "portal.conp.ca", "doi.org", "orcid.org",
+    "www.w3.org",  # XML namespace URIs in scripts (SVG), not requests
 )
 
 
@@ -65,6 +66,21 @@ def _backgrounds(site_dir, pid, atlas_dir, problems):
     return out
 
 
+def _check_sizes(site_dir, player, root, problems):
+    """Per-file and total size budgets of one player; returns the total."""
+    files = [f for f in root.rglob("*") if f.is_file()]
+    for f in files:
+        if "max_file_bytes" in player and f.stat().st_size > player["max_file_bytes"]:
+            problems.append(f"player {player['id']}: {f.relative_to(site_dir)} is "
+                            f"{f.stat().st_size} B, over max_file_bytes {player['max_file_bytes']}")
+    total = sum(f.stat().st_size for f in files)
+    if "max_total_bytes" in player and total > player["max_total_bytes"]:
+        problems.append(f"player {player['id']}: {total} B total, over max_total_bytes "
+                        f"{player['max_total_bytes']}")
+    print(f"   player {player['id']}: {total / 1e6:.1f} MB")
+    return total
+
+
 def _check_player(site_dir, player):
     """Problems with one player under site/<id>/."""
     pid = player["id"]
@@ -73,6 +89,9 @@ def _check_player(site_dir, player):
     problems = []
     if not (root / "index.html").exists():
         return [f"player {pid}: {pid}/index.html missing"]
+    if player.get("kind") == "static":  # a self-contained site (floc.dash): no bundle
+        _check_sizes(site_dir, player, root, problems)
+        return problems
     try:
         index = json.loads((bundle / "index.json").read_text())
     except (OSError, ValueError) as err:
@@ -107,19 +126,10 @@ def _check_player(site_dir, player):
         if not path.exists():
             problems.append(f"player {pid}: missing {os.path.relpath(path, site_dir)}")
 
-    files = [f for f in root.rglob("*") if f.is_file()]
-    for f in files:
-        if "max_file_bytes" in player and f.stat().st_size > player["max_file_bytes"]:
-            problems.append(f"player {pid}: {f.relative_to(site_dir)} is {f.stat().st_size} B, "
-                            f"over max_file_bytes {player['max_file_bytes']}")
-    total = sum(f.stat().st_size for f in files)
-    if "max_total_bytes" in player and total > player["max_total_bytes"]:
-        problems.append(f"player {pid}: {total} B total, over max_total_bytes "
-                        f"{player['max_total_bytes']}")
+    _check_sizes(site_dir, player, root, problems)
     for mp4 in bundle.rglob("video.mp4"):
         if _has_audio_track(mp4):
             problems.append(f"player {pid}: {mp4.relative_to(site_dir)} has an audio track")
-    print(f"   player {pid}: {total / 1e6:.1f} MB")
     return problems
 
 

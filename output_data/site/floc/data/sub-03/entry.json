@@ -1,0 +1,866 @@
+{
+ "id": "sub-03",
+ "label": "sub-03",
+ "space": "T1w",
+ "views": {
+  "volume": {
+   "bg_file": "bg.webp",
+   "bg_sprite": {
+    "nb_slice": {
+     "X": 142,
+     "Y": 182,
+     "Z": 142
+    },
+    "n_cols": 12,
+    "n_rows": 12,
+    "affine": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      -68.6966552734375
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      -79.116455078125
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      -68.32272338867188
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "layout": "brainsprite"
+   },
+   "sprite": {
+    "nb_slice": {
+     "X": 71,
+     "Y": 91,
+     "Z": 71
+    },
+    "n_cols": 8,
+    "n_rows": 9,
+    "affine": [
+     [
+      2.0,
+      0.0,
+      0.0,
+      -68.1966552734375
+     ],
+     [
+      0.0,
+      2.0,
+      0.0,
+      -78.616455078125
+     ],
+     [
+      0.0,
+      0.0,
+      2.0,
+      -67.82272338867188
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "layout": "brainsprite"
+   }
+  },
+  "surface": {
+   "bg_file": "surf_bg.webp",
+   "sprite": {
+    "nb_slice": {
+     "X": 1,
+     "Y": 790,
+     "Z": 861
+    },
+    "n_cols": 1,
+    "n_rows": 1,
+    "affine": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "layout": "brainsprite"
+   },
+   "mesh": "fsnative",
+   "views": [
+    "lateral_left",
+    "lateral_right",
+    "medial_left",
+    "medial_right",
+    "ventral_left",
+    "ventral_right"
+   ]
+  },
+  "flat": {
+   "bg_file": "flat_bg.webp",
+   "sprite": {
+    "nb_slice": {
+     "X": 1,
+     "Y": 1642,
+     "Z": 720
+    },
+    "n_cols": 1,
+    "n_rows": 1,
+    "affine": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "layout": "brainsprite"
+   },
+   "mesh": "fsnative",
+   "outlines_file": "flat_outlines.json",
+   "outlines": [
+    "EBA",
+    "FFA",
+    "MPA",
+    "OFA",
+    "OPA",
+    "PPA",
+    "V1",
+    "V2",
+    "V3",
+    "pSTS"
+   ]
+  }
+ },
+ "layers": [
+  {
+   "key": "task",
+   "label": "Task ROIs",
+   "about": "The released fLoc ROIs (anat/atlases fLocVisionTask): top voxels by t-score of the smoothed GLM within each enlarged Kanwisher group parcel.",
+   "files": {
+    "volume": "labels_task.png",
+    "surface": "surf_labels_task.png",
+    "flat": "flat_labels_task.png"
+   },
+   "rois": [
+    {
+     "key": "FFA",
+     "nvox": 746,
+     "nvox_shown": 746,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      41.8,
+      -20.6,
+      -23.8
+     ],
+     "name": "FFA",
+     "category": "face",
+     "full_name": "Fusiform face area",
+     "color": "#ef4444",
+     "surface_center": [
+      667,
+      119
+     ],
+     "flat_center": [
+      1044,
+      133
+     ],
+     "n_vertices": 2651
+    },
+    {
+     "key": "OFA",
+     "nvox": 805,
+     "nvox_shown": 651,
+     "overlap_lost": 154,
+     "centroid_mm": [
+      39.8,
+      -46.6,
+      -17.8
+     ],
+     "name": "OFA",
+     "category": "face",
+     "full_name": "Occipital face area",
+     "color": "#f59e0b",
+     "surface_center": [
+      725,
+      126
+     ],
+     "flat_center": [
+      984,
+      208
+     ],
+     "n_vertices": 2956
+    },
+    {
+     "key": "pSTS",
+     "nvox": 109,
+     "nvox_shown": 109,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      53.8,
+      -26.6,
+      6.2
+     ],
+     "name": "pSTS",
+     "category": "face",
+     "full_name": "Posterior superior temporal sulcus",
+     "color": "#facc15",
+     "surface_center": [
+      517,
+      720
+     ],
+     "flat_center": [
+      1160,
+      326
+     ],
+     "n_vertices": 492
+    },
+    {
+     "key": "PPA",
+     "nvox": 1179,
+     "nvox_shown": 1179,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -18.2,
+      -14.6,
+      -9.8
+     ],
+     "name": "PPA",
+     "category": "scene",
+     "full_name": "Parahippocampal place area",
+     "color": "#22c55e",
+     "surface_center": [
+      133,
+      358
+     ],
+     "flat_center": [
+      677,
+      86
+     ],
+     "n_vertices": 5103
+    },
+    {
+     "key": "OPA",
+     "nvox": 391,
+     "nvox_shown": 391,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -28.2,
+      -54.6,
+      18.2
+     ],
+     "name": "OPA",
+     "category": "scene",
+     "full_name": "Occipital place area",
+     "color": "#14b8a6",
+     "surface_center": [
+      449,
+      730
+     ],
+     "flat_center": [
+      1011,
+      339
+     ],
+     "n_vertices": 1221
+    },
+    {
+     "key": "MPA",
+     "nvox": 1403,
+     "nvox_shown": 1209,
+     "overlap_lost": 194,
+     "centroid_mm": [
+      5.8,
+      -28.6,
+      6.2
+     ],
+     "name": "MPA",
+     "category": "scene",
+     "full_name": "Medial place area",
+     "color": "#84cc16",
+     "surface_center": [
+      694,
+      417
+     ],
+     "flat_center": [
+      895,
+      469
+     ],
+     "n_vertices": 5949
+    },
+    {
+     "key": "EBA",
+     "nvox": 3018,
+     "nvox_shown": 2917,
+     "overlap_lost": 101,
+     "centroid_mm": [
+      41.8,
+      -40.6,
+      2.2
+     ],
+     "name": "EBA",
+     "category": "body",
+     "full_name": "Extrastriate body area",
+     "color": "#60a5fa",
+     "surface_center": [
+      319,
+      694
+     ],
+     "flat_center": [
+      604,
+      281
+     ],
+     "n_vertices": 13410
+    }
+   ]
+  },
+  {
+   "key": "unsmooth",
+   "label": "Unsmoothed ROIs",
+   "about": "The same procedure on the unsmoothed GLM, keeping a smaller fraction (ratio 0.3) of each parcel (floc/rois task-derived).",
+   "files": {
+    "volume": "labels_unsmooth.png",
+    "surface": "surf_labels_unsmooth.png",
+    "flat": "flat_labels_unsmooth.png"
+   },
+   "rois": [
+    {
+     "key": "FFA",
+     "nvox": 261,
+     "nvox_shown": 261,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      39.8,
+      -20.6,
+      -23.8
+     ],
+     "name": "FFA",
+     "category": "face",
+     "full_name": "Fusiform face area",
+     "color": "#ef4444",
+     "surface_center": [
+      663,
+      124
+     ],
+     "flat_center": [
+      1039,
+      128
+     ],
+     "n_vertices": 1188
+    },
+    {
+     "key": "OFA",
+     "nvox": 283,
+     "nvox_shown": 240,
+     "overlap_lost": 43,
+     "centroid_mm": [
+      41.8,
+      -48.6,
+      -15.8
+     ],
+     "name": "OFA",
+     "category": "face",
+     "full_name": "Occipital face area",
+     "color": "#f59e0b",
+     "surface_center": [
+      446,
+      645
+     ],
+     "flat_center": [
+      981,
+      228
+     ],
+     "n_vertices": 1500
+    },
+    {
+     "key": "pSTS",
+     "nvox": 9,
+     "nvox_shown": 9,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      51.8,
+      -30.6,
+      6.2
+     ],
+     "name": "pSTS",
+     "category": "face",
+     "full_name": "Posterior superior temporal sulcus",
+     "color": "#facc15",
+     "surface_center": [
+      511,
+      720
+     ],
+     "flat_center": [
+      1091,
+      291
+     ],
+     "n_vertices": 20
+    },
+    {
+     "key": "PPA",
+     "nvox": 196,
+     "nvox_shown": 196,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      25.8,
+      -14.6,
+      -11.8
+     ],
+     "name": "PPA",
+     "category": "scene",
+     "full_name": "Parahippocampal place area",
+     "color": "#22c55e",
+     "surface_center": [
+      258,
+      128
+     ],
+     "flat_center": [
+      1017,
+      69
+     ],
+     "n_vertices": 1207
+    },
+    {
+     "key": "OPA",
+     "nvox": 96,
+     "nvox_shown": 96,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -30.2,
+      -56.6,
+      20.2
+     ],
+     "name": "OPA",
+     "category": "scene",
+     "full_name": "Occipital place area",
+     "color": "#14b8a6",
+     "surface_center": [
+      443,
+      721
+     ],
+     "flat_center": [
+      1000,
+      330
+     ],
+     "n_vertices": 255
+    },
+    {
+     "key": "MPA",
+     "nvox": 269,
+     "nvox_shown": 245,
+     "overlap_lost": 24,
+     "centroid_mm": [
+      13.8,
+      -30.6,
+      6.2
+     ],
+     "name": "MPA",
+     "category": "scene",
+     "full_name": "Medial place area",
+     "color": "#84cc16",
+     "surface_center": [
+      86,
+      429
+     ],
+     "flat_center": [
+      892,
+      462
+     ],
+     "n_vertices": 1390
+    },
+    {
+     "key": "EBA",
+     "nvox": 766,
+     "nvox_shown": 760,
+     "overlap_lost": 6,
+     "centroid_mm": [
+      45.8,
+      -44.6,
+      2.2
+     ],
+     "name": "EBA",
+     "category": "body",
+     "full_name": "Extrastriate body area",
+     "color": "#60a5fa",
+     "surface_center": [
+      331,
+      700
+     ],
+     "flat_center": [
+      628,
+      291
+     ],
+     "n_vertices": 4615
+    }
+   ]
+  },
+  {
+   "key": "kanwisher",
+   "label": "Kanwisher parcels",
+   "about": "The Kanwisher-lab group parcels, warped to this space: the spatial priors of the ROIs.",
+   "files": {
+    "volume": "labels_kanwisher.png",
+    "surface": "surf_labels_kanwisher.png",
+    "flat": "flat_labels_kanwisher.png"
+   },
+   "rois": [
+    {
+     "key": "FFA",
+     "nvox": 53,
+     "nvox_shown": 53,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -38.2,
+      -20.6,
+      -19.8
+     ],
+     "name": "FFA",
+     "category": "face",
+     "full_name": "Fusiform face area",
+     "color": "#ef4444",
+     "surface_center": [
+      282,
+      166
+     ],
+     "flat_center": [
+      627,
+      152
+     ],
+     "n_vertices": 265
+    },
+    {
+     "key": "OFA",
+     "nvox": 429,
+     "nvox_shown": 429,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      39.8,
+      -42.6,
+      -13.8
+     ],
+     "name": "OFA",
+     "category": "face",
+     "full_name": "Occipital face area",
+     "color": "#f59e0b",
+     "surface_center": [
+      466,
+      640
+     ],
+     "flat_center": [
+      1008,
+      214
+     ],
+     "n_vertices": 1913
+    },
+    {
+     "key": "pSTS",
+     "nvox": 844,
+     "nvox_shown": 844,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      45.8,
+      -10.6,
+      0.2
+     ],
+     "name": "pSTS",
+     "category": "face",
+     "full_name": "Posterior superior temporal sulcus",
+     "color": "#facc15",
+     "surface_center": [
+      540,
+      678
+     ],
+     "flat_center": [
+      1156,
+      266
+     ],
+     "n_vertices": 3737
+    },
+    {
+     "key": "PPA",
+     "nvox": 347,
+     "nvox_shown": 347,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -20.2,
+      -14.6,
+      -7.8
+     ],
+     "name": "PPA",
+     "category": "scene",
+     "full_name": "Parahippocampal place area",
+     "color": "#22c55e",
+     "surface_center": [
+      120,
+      379
+     ],
+     "flat_center": [
+      685,
+      83
+     ],
+     "n_vertices": 1327
+    },
+    {
+     "key": "OPA",
+     "nvox": 74,
+     "nvox_shown": 74,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      37.8,
+      -46.6,
+      18.2
+     ],
+     "name": "OPA",
+     "category": "scene",
+     "full_name": "Occipital place area",
+     "color": "#14b8a6",
+     "surface_center": [
+      458,
+      733
+     ],
+     "flat_center": [
+      1033,
+      335
+     ],
+     "n_vertices": 247
+    },
+    {
+     "key": "MPA",
+     "nvox": 894,
+     "nvox_shown": 894,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      15.8,
+      -26.6,
+      2.2
+     ],
+     "name": "MPA",
+     "category": "scene",
+     "full_name": "Medial place area",
+     "color": "#84cc16",
+     "surface_center": [
+      685,
+      404
+     ],
+     "flat_center": [
+      712,
+      505
+     ],
+     "n_vertices": 4643
+    },
+    {
+     "key": "EBA",
+     "nvox": 2225,
+     "nvox_shown": 2020,
+     "overlap_lost": 205,
+     "centroid_mm": [
+      43.8,
+      -36.6,
+      2.2
+     ],
+     "name": "EBA",
+     "category": "body",
+     "full_name": "Extrastriate body area",
+     "color": "#60a5fa",
+     "surface_center": [
+      480,
+      692
+     ],
+     "flat_center": [
+      1064,
+      285
+     ],
+     "n_vertices": 9129
+    }
+   ]
+  },
+  {
+   "key": "retino",
+   "label": "V1-V3 (retinotopy)",
+   "about": "Early visual areas from the CNeuroMod retinotopy dataset (neuropythy), shown for reference: not derived from fLoc.",
+   "files": {
+    "volume": "labels_retino.png",
+    "surface": "surf_labels_retino.png",
+    "flat": "flat_labels_retino.png"
+   },
+   "rois": [
+    {
+     "key": "V1",
+     "nvox": 1730,
+     "nvox_shown": 1730,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -0.2,
+      -50.6,
+      -3.8
+     ],
+     "name": "V1",
+     "category": "retinotopy",
+     "full_name": "Primary visual cortex",
+     "color": "#e879f9",
+     "surface_center": [
+      50,
+      382
+     ],
+     "flat_center": [
+      773,
+      279
+     ],
+     "n_vertices": 14811
+    },
+    {
+     "key": "V2",
+     "nvox": 1388,
+     "nvox_shown": 1388,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      1.8,
+      -46.6,
+      -15.8
+     ],
+     "name": "V2",
+     "category": "retinotopy",
+     "full_name": "Secondary visual cortex",
+     "color": "#c084fc",
+     "surface_center": [
+      724,
+      352
+     ],
+     "flat_center": [
+      744,
+      286
+     ],
+     "n_vertices": 10817
+    },
+    {
+     "key": "V3",
+     "nvox": 1156,
+     "nvox_shown": 1156,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -14.2,
+      -48.6,
+      -17.8
+     ],
+     "name": "V3",
+     "category": "retinotopy",
+     "full_name": "Third visual area",
+     "color": "#a78bfa",
+     "surface_center": [
+      343,
+      117
+     ],
+     "flat_center": [
+      730,
+      205
+     ],
+     "n_vertices": 8089
+    }
+   ]
+  }
+ ],
+ "tmaps": [
+  {
+   "key": "faces",
+   "label": "Faces > others",
+   "clip": 17.0,
+   "floor": 2.0,
+   "files": {
+    "volume": "tmap_faces.png",
+    "surface": "surf_tmap_faces.png",
+    "flat": "flat_tmap_faces.png"
+   }
+  },
+  {
+   "key": "places",
+   "label": "Places > others",
+   "clip": 18.0,
+   "floor": 2.0,
+   "files": {
+    "volume": "tmap_places.png",
+    "surface": "surf_tmap_places.png",
+    "flat": "flat_tmap_places.png"
+   }
+  },
+  {
+   "key": "bodies",
+   "label": "Bodies > others",
+   "clip": 18.0,
+   "floor": 2.0,
+   "files": {
+    "volume": "tmap_bodies.png",
+    "surface": "surf_tmap_bodies.png",
+    "flat": "flat_tmap_bodies.png"
+   }
+  },
+  {
+   "key": "characters",
+   "label": "Characters > others",
+   "clip": 18.0,
+   "floor": 2.0,
+   "files": {
+    "volume": "tmap_characters.png",
+    "surface": "surf_tmap_characters.png",
+    "flat": "flat_tmap_characters.png"
+   }
+  },
+  {
+   "key": "objects",
+   "label": "Objects > others",
+   "clip": 12.0,
+   "floor": 2.0,
+   "files": {
+    "volume": "tmap_objects.png",
+    "surface": "surf_tmap_objects.png",
+    "flat": "flat_tmap_objects.png"
+   }
+  }
+ ]
+}

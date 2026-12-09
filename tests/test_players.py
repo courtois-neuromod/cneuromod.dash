@@ -75,3 +75,21 @@ def test_players_json_carries_the_caption(tmp_path):
     build_players(site, players, {p: _upstream(tmp_path / p) for p in ("a", "b")}, ["a", "b"])
     listed = json.loads((site / "data" / "players.json").read_text())
     assert [p["caption"] for p in listed] == ["Six 60 s clips.", ""]
+
+
+def test_static_player_copies_the_site_only(tmp_path):
+    from analysis.verify import _check_player
+
+    up = tmp_path / "floc"
+    (up / "site" / "data").mkdir(parents=True)
+    (up / "site" / "index.html").write_text("<!doctype html>")
+    (up / "site" / "data" / "index.json").write_text("{}")
+    site = tmp_path / "out"
+    player = {"id": "floc", "dataset": "floc", "kind": "static", "label": "fLoc",
+              "upstream": "floc", "player_dir": "site", "max_total_bytes": 10}
+    [listed] = build_players(site, [player], {"floc": up}, ["floc"])
+    assert listed["kind"] == "static" and listed["src"] == "floc/index.html"
+    assert (site / "floc" / "data" / "index.json").is_file()
+    assert not (site / "floc" / "bundle").exists()
+    problems = _check_player(site, player)
+    assert len(problems) == 1 and "max_total_bytes" in problems[0]

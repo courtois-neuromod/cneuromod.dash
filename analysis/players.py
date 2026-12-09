@@ -72,6 +72,8 @@ def build_players(site_dir, players, upstream_dirs, known_datasets):
     site/data/players.json and return its list.
 
     A bundle that is not `kind: "demo"`, or a `dataset` not in `known_datasets`, is an error.
+    A player with `kind: static` (floc.dash) is a self-contained site: only player_dir is copied,
+    it has no bundle and no config.json.
     """
     site_dir = Path(site_dir)
     known = set(known_datasets)
@@ -83,6 +85,19 @@ def build_players(site_dir, players, upstream_dirs, known_datasets):
         if p["dataset"] not in known:
             raise ValueError(f"player {p['id']}: unknown dataset {p['dataset']!r}")
         upstream = Path(upstream_dirs[p["upstream"]])
+        if p.get("kind") == "static":
+            player_dir = upstream / p["player_dir"]
+            if not (player_dir / "index.html").is_file():
+                raise FileNotFoundError(f"player {p['id']}: {player_dir}/index.html missing "
+                                        "(run `invoke fetch`)")
+            dest = site_dir / p["id"]
+            _copy_atomic(player_dir, dest)
+            out.append({
+                "id": p["id"], "dataset": p["dataset"], "label": p["label"],
+                "caption": p.get("caption", ""), "src": f"{p['id']}/index.html",
+                "kind": "static", "size_bytes": _size(dest), "commit": _commit(upstream),
+            })
+            continue
         player_dir, bundle_dir = upstream / p["player_dir"], upstream / p["bundle_dir"]
         for d in (player_dir, bundle_dir):
             if not d.is_dir():

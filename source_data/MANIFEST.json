@@ -59,5 +59,10 @@
     "commit": "af52034d981d57ebfc17b6daab35c1ae33d6fbcd",
     "origin": "https://github.com/courtois-neuromod/mario3.dash"
   },
+  "floc_dash": {
+    "ref": "c381c45",
+    "commit": "c381c455f4d89b0755cec629335f46125690467b",
+    "origin": "https://github.com/courtois-neuromod/floc.dash"
+  },
   "release_tag": "2026.12"
 }

@@ -83,9 +83,16 @@ upstream:
     source: ../mario3.dash
     output_dir: source_data/mario3_dash
     ref: af52034   # demo player: four busy clips, named levels, no physio lane (cndash b5dfcbf)
+  floc_dash:
+    # Built static site (output_data/site): fLoc ROI viewer, served as a `kind: static` player.
+    url: https://github.com/courtois-neuromod/floc.dash
+    source: ../floc.dash
+    output_dir: source_data/floc_dash
+    ref: c381c45   # player layout, paradigm tab
 
 # Players linked from dataset cards ("Open the demo"). `run-players` copies player_dir to site/<id>/ and
-# bundle_dir to site/<id>/bundle/ (both relative to the upstream checkout). `caption` is the line
+# bundle_dir to site/<id>/bundle/ (both relative to the upstream checkout). A `kind: static` player
+# is a self-contained site: only player_dir is copied (no bundle, no config.json). `caption` is the line
 # under the card's "Open the demo" button (what the demo shows).
 players:
   - id: friends                    # served under site/friends/
@@ -143,8 +150,18 @@ players:
     max_total_bytes: 9000000       # same budget as mario3.dash demo.max_total_bytes
     max_file_bytes: 4500000
 
+  - id: floc                       # served under site/floc/
+    dataset: floc
+    kind: static
+    label: fLoc ROI viewer
+    caption: "The face, place and body areas (FFA, OFA, pSTS, PPA, OPA, MPA, EBA) of sub-01, sub-02 and sub-03, with the t-maps, in volume, surface and flat-map views."
+    upstream: floc_dash
+    player_dir: output_data/site
+    max_total_bytes: 12000000      # floc.dash site.max_bytes is 40 MB; the built site is 9.4 MB
+    max_file_bytes: 4500000
+
 # The whole site stays under this (bytes); `verify` fails above it.
-site_budget_bytes: 70000000
+site_budget_bytes: 80000000   # 70 MB before the floc static player (9.5 MB)
 
 # Shared colour scales (fixed across subjects/datasets so maps are comparable).
 tsnr:

@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "id": "sub-01",
+   "label": "sub-01"
+  },
+  {
+   "id": "sub-02",
+   "label": "sub-02"
+  },
+  {
+   "id": "sub-03",
+   "label": "sub-03"
+  },
+  {
+   "id": "group",
+   "label": "Group (MNI)"
+  }
+ ],
+ "contrasts": [
+  "faces",
+  "places",
+  "bodies",
+  "characters",
+  "objects"
+ ]
+}

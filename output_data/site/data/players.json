@@ -64,5 +64,15 @@
     "size_bytes": 2097943,
     "brainsprite_version": "d736912",
     "commit": "af52034d981d57ebfc17b6daab35c1ae33d6fbcd"
+  },
+  {
+    "id": "floc",
+    "dataset": "floc",
+    "label": "fLoc ROI viewer",
+    "caption": "The face, place and body areas (FFA, OFA, pSTS, PPA, OPA, MPA, EBA) of sub-01, sub-02 and sub-03, with the t-maps, in volume, surface and flat-map views.",
+    "src": "floc/index.html",
+    "kind": "static",
+    "size_bytes": 9497869,
+    "commit": "c381c455f4d89b0755cec629335f46125690467b"
   }
 ]

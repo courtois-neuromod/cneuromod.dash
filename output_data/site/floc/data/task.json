@@ -1,0 +1,593 @@
+{
+ "source": "sub-01, ses-001",
+ "tr_s": 1.49,
+ "n_volumes": 155,
+ "run_s": 230.9,
+ "echo_time_s": 0.037,
+ "flip_angle": 52,
+ "multiband": 4,
+ "scanner": "Siemens Prisma_fit",
+ "field_t": 3,
+ "runs": {
+  "run-01": [
+   {
+    "onset": 6.48,
+    "category": "objects",
+    "subcategory": "car",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 12.43,
+    "category": "characters",
+    "subcategory": "word",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.87
+   },
+   {
+    "onset": 18.32,
+    "category": "baseline",
+    "subcategory": null,
+    "n_images": 0,
+    "targets": 0,
+    "duration": 6.03
+   },
+   {
+    "onset": 24.35,
+    "category": "places",
+    "subcategory": "house",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.86
+   },
+   {
+    "onset": 30.31,
+    "category": "bodies",
+    "subcategory": "body",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.87
+   },
+   {
+    "onset": 36.28,
+    "category": "faces",
+    "subcategory": "adult",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.85
+   },
+   {
+    "onset": 42.15,
+    "category": "baseline",
+    "subcategory": null,
+    "n_images": 0,
+    "targets": 0,
+    "duration": 6.05
+   },
+   {
+    "onset": 48.2,
+    "category": "characters",
+    "subcategory": "word",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 54.15,
+    "category": "places",
+    "subcategory": "house",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.86
+   },
+   {
+    "onset": 60.12,
+    "category": "faces",
+    "subcategory": "adult",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.86
+   },
+   {
+    "onset": 66.08,
+    "category": "bodies",
+    "subcategory": "body",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 72.03,
+    "category": "objects",
+    "subcategory": "car",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.87
+   },
+   {
+    "onset": 78.0,
+    "category": "faces",
+    "subcategory": "adult",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.85
+   },
+   {
+    "onset": 83.95,
+    "category": "objects",
+    "subcategory": "car",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.86
+   },
+   {
+    "onset": 89.91,
+    "category": "characters",
+    "subcategory": "word",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.87
+   },
+   {
+    "onset": 95.88,
+    "category": "bodies",
+    "subcategory": "body",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.85
+   },
+   {
+    "onset": 101.75,
+    "category": "baseline",
+    "subcategory": null,
+    "n_images": 0,
+    "targets": 0,
+    "duration": 6.05
+   },
+   {
+    "onset": 107.8,
+    "category": "places",
+    "subcategory": "house",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.84
+   },
+   {
+    "onset": 113.66,
+    "category": "baseline",
+    "subcategory": null,
+    "n_images": 0,
+    "targets": 0,
+    "duration": 6.05
+   },
+   {
+    "onset": 119.71,
+    "category": "characters",
+    "subcategory": "word",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.87
+   },
+   {
+    "onset": 125.68,
+    "category": "places",
+    "subcategory": "house",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.85
+   },
+   {
+    "onset": 131.63,
+    "category": "objects",
+    "subcategory": "car",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.86
+   },
+   {
+    "onset": 137.59,
+    "category": "bodies",
+    "subcategory": "body",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.87
+   },
+   {
+    "onset": 143.56,
+    "category": "faces",
+    "subcategory": "adult",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 149.51,
+    "category": "characters",
+    "subcategory": "word",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.87
+   },
+   {
+    "onset": 155.4,
+    "category": "baseline",
+    "subcategory": null,
+    "n_images": 0,
+    "targets": 0,
+    "duration": 6.03
+   },
+   {
+    "onset": 161.43,
+    "category": "places",
+    "subcategory": "house",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.86
+   },
+   {
+    "onset": 167.4,
+    "category": "faces",
+    "subcategory": "adult",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.86
+   },
+   {
+    "onset": 173.36,
+    "category": "objects",
+    "subcategory": "car",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 179.31,
+    "category": "bodies",
+    "subcategory": "body",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.87
+   },
+   {
+    "onset": 185.28,
+    "category": "faces",
+    "subcategory": "adult",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 191.23,
+    "category": "bodies",
+    "subcategory": "body",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.87
+   },
+   {
+    "onset": 197.19,
+    "category": "characters",
+    "subcategory": "word",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.87
+   },
+   {
+    "onset": 203.16,
+    "category": "objects",
+    "subcategory": "car",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 209.03,
+    "category": "baseline",
+    "subcategory": null,
+    "n_images": 0,
+    "targets": 0,
+    "duration": 6.05
+   },
+   {
+    "onset": 215.08,
+    "category": "places",
+    "subcategory": "house",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.85
+   }
+  ],
+  "run-02": [
+   {
+    "onset": 6.47,
+    "category": "faces",
+    "subcategory": "adult",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.87
+   },
+   {
+    "onset": 12.43,
+    "category": "places",
+    "subcategory": "corridor",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.86
+   },
+   {
+    "onset": 18.39,
+    "category": "objects",
+    "subcategory": "instrument",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.86
+   },
+   {
+    "onset": 24.36,
+    "category": "bodies",
+    "subcategory": "limb",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.86
+   },
+   {
+    "onset": 30.32,
+    "category": "characters",
+    "subcategory": "word",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.85
+   },
+   {
+    "onset": 36.19,
+    "category": "baseline",
+    "subcategory": null,
+    "n_images": 0,
+    "targets": 0,
+    "duration": 6.05
+   },
+   {
+    "onset": 42.24,
+    "category": "objects",
+    "subcategory": "instrument",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.85
+   },
+   {
+    "onset": 48.1,
+    "category": "baseline",
+    "subcategory": null,
+    "n_images": 0,
+    "targets": 0,
+    "duration": 6.06
+   },
+   {
+    "onset": 54.16,
+    "category": "places",
+    "subcategory": "corridor",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.86
+   },
+   {
+    "onset": 60.12,
+    "category": "bodies",
+    "subcategory": "limb",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 66.07,
+    "category": "faces",
+    "subcategory": "adult",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.87
+   },
+   {
+    "onset": 72.04,
+    "category": "characters",
+    "subcategory": "word",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.85
+   },
+   {
+    "onset": 78.0,
+    "category": "bodies",
+    "subcategory": "limb",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.85
+   },
+   {
+    "onset": 83.95,
+    "category": "characters",
+    "subcategory": "word",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.87
+   },
+   {
+    "onset": 89.92,
+    "category": "places",
+    "subcategory": "corridor",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 95.87,
+    "category": "objects",
+    "subcategory": "instrument",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.87
+   },
+   {
+    "onset": 101.75,
+    "category": "baseline",
+    "subcategory": null,
+    "n_images": 0,
+    "targets": 0,
+    "duration": 6.05
+   },
+   {
+    "onset": 107.8,
+    "category": "faces",
+    "subcategory": "adult",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.85
+   },
+   {
+    "onset": 113.67,
+    "category": "baseline",
+    "subcategory": null,
+    "n_images": 0,
+    "targets": 0,
+    "duration": 6.05
+   },
+   {
+    "onset": 119.72,
+    "category": "objects",
+    "subcategory": "instrument",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.85
+   },
+   {
+    "onset": 125.67,
+    "category": "bodies",
+    "subcategory": "limb",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.87
+   },
+   {
+    "onset": 131.64,
+    "category": "places",
+    "subcategory": "corridor",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.86
+   },
+   {
+    "onset": 137.6,
+    "category": "faces",
+    "subcategory": "adult",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 143.55,
+    "category": "characters",
+    "subcategory": "word",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.87
+   },
+   {
+    "onset": 149.52,
+    "category": "places",
+    "subcategory": "corridor",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 155.47,
+    "category": "objects",
+    "subcategory": "instrument",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.87
+   },
+   {
+    "onset": 161.44,
+    "category": "characters",
+    "subcategory": "word",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.86
+   },
+   {
+    "onset": 167.32,
+    "category": "baseline",
+    "subcategory": null,
+    "n_images": 0,
+    "targets": 0,
+    "duration": 6.03
+   },
+   {
+    "onset": 173.35,
+    "category": "bodies",
+    "subcategory": "limb",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.87
+   },
+   {
+    "onset": 179.32,
+    "category": "faces",
+    "subcategory": "adult",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 185.19,
+    "category": "baseline",
+    "subcategory": null,
+    "n_images": 0,
+    "targets": 0,
+    "duration": 6.05
+   },
+   {
+    "onset": 191.24,
+    "category": "faces",
+    "subcategory": "adult",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.86
+   },
+   {
+    "onset": 197.2,
+    "category": "characters",
+    "subcategory": "word",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 203.15,
+    "category": "objects",
+    "subcategory": "instrument",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.87
+   },
+   {
+    "onset": 209.12,
+    "category": "places",
+    "subcategory": "corridor",
+    "n_images": 12,
+    "targets": 1,
+    "duration": 5.85
+   },
+   {
+    "onset": 215.07,
+    "category": "bodies",
+    "subcategory": "limb",
+    "n_images": 12,
+    "targets": 0,
+    "duration": 5.86
+   }
+  ]
+ }
+}
