@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CNeuroMod retinotopy</title>
+  <meta name="description" content="Population receptive field maps and visual areas (V1 to TO2) of four CNeuroMod participants, in volume, surface and flat-map views.">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <noscript><p class="error">This viewer needs JavaScript.</p></noscript>
+  <div id="app">
+    <header id="header">
+      <h1 id="title">CNeuroMod retinotopy</h1>
+      <div class="view-switch" role="tablist" aria-label="Page">
+        <button type="button" class="btn" role="tab" id="tab-maps" aria-controls="panel-maps" aria-selected="true">Maps</button>
+        <button type="button" class="btn" role="tab" id="tab-paradigm" aria-controls="panel-paradigm" aria-selected="false" tabindex="-1">Paradigm</button>
+      </div>
+      <div id="selectors">
+        <label class="selector">Participant <select id="entry"></select></label>
+        <label class="selector" id="layer-selector">Areas <select id="layer"></select></label>
+        <label class="selector">Map <select id="map"></select></label>
+      </div>
+    </header>
+    <div id="viewer-status" class="status" role="status"></div>
+
+    <main id="panel-maps" role="tabpanel" aria-labelledby="tab-maps">
+      <div id="layout">
+        <div id="col-brain">
+          <section class="lane">
+            <div class="lane-header">
+              <h2>Brain</h2>
+              <div id="view-tabs" class="view-switch" role="group" aria-label="View"></div>
+              <span class="hint">Drag to move · click to select the area under the cursor</span>
+            </div>
+            <div id="brain-box" class="brain-box"></div>
+            <div id="readout" class="brain-readout" aria-live="polite"></div>
+          </section>
+        </div>
+        <div id="col-controls">
+          <section class="lane">
+            <div class="lane-header"><h2>Map</h2></div>
+            <p id="map-hint" class="hint">Pick a map in the Map menu: polar angle, eccentricity or pRF size, measured or inferred.</p>
+            <p id="map-note" class="hint" hidden>No pRF maps in MNI space: the fits were made in each participant's own space.</p>
+            <div id="map-controls" hidden>
+              <p id="map-about" class="hint"></p>
+              <div id="legend-wheel" class="legend-wheel" hidden>
+                <canvas id="wheel" width="112" height="112" role="img" aria-label="Polar angle colour wheel: each colour is a direction in the visual field"></canvas>
+                <p class="hint">Colour = direction of the pRF centre in the visual field, seen by the participant (up = upper field). Each hemisphere maps the opposite half.</p>
+              </div>
+              <div id="legend-bar" class="colorbar" hidden><span id="colorbar-lo"></span><span id="colorbar" class="bar"></span><span id="colorbar-hi"></span></div>
+              <label class="field" id="r2-field" hidden>Show where R² ≥ <output id="r2-value"></output>
+                <input type="range" id="r2" min="0" max="0.6" step="0.01">
+              </label>
+            </div>
+          </section>
+          <section class="lane">
+            <div class="lane-header">
+              <h2>Visual areas</h2>
+              <label class="opt"><input type="checkbox" id="fill"> fill</label>
+              <label class="opt" id="hand-row" hidden><input type="checkbox" id="hand"> hand-drawn V1-V3</label>
+            </div>
+            <p id="layer-about" class="hint"></p>
+            <ul id="roi-list" class="roi-list"></ul>
+          </section>
+        </div>
+      </div>
+      <section class="lane sources">
+        <div class="lane-header"><h2>Where it comes from</h2></div>
+        <p>Each participant watched a 10° field through a moving ring, wedge or bar aperture (5 to 6 sessions).
+        The BOLD runs (fMRIPrep 20.2.6) were averaged per aperture and fit voxel by voxel with
+        <a href="https://github.com/cvnlab/analyzePRF">analyzePRF</a> (commit a3ac908, release 1.6; MATLAB R2021a):
+        these are the <em>measured</em> maps. <a href="https://github.com/noahbenson/neuropythy">Neuropythy</a> 0.11.9
+        then fit them to a group atlas prior: the <em>inferred</em> maps and the twelve visual areas.
+        pRF maps: <code>retinotopy/prf</code>. Visual areas, native and MNI: <code>anat/atlases</code>
+        (<code>retinoVisionNpythy</code>). T1w and meshes: <code>anat/smriprep</code>; flat patches and
+        hand-drawn V1-V3 outlines: <code>anat/pycortex</code>. Group view: MNI152NLin2009cAsym.</p>
+        <p class="hint">Kay KN, Winawer J, Mezer A, Wandell BA. Compressive spatial summation in human visual cortex.
+        <cite>J Neurophysiol</cite> 110, 481 (2013), <a href="https://doi.org/10.1152/jn.00105.2013">doi:10.1152/jn.00105.2013</a>.
+        St-Laurent M, Pinsard B, Contier O, et al. CNeuroMod-THINGS, a densely-sampled fMRI dataset for visual
+        neuroscience. <cite>Scientific Data</cite> 13, 141 (2026),
+        <a href="https://doi.org/10.1038/s41597-026-06591-y">doi:10.1038/s41597-026-06591-y</a>.
+        Registered access: <a href="https://docs.cneuromod.ca/">docs.cneuromod.ca</a>.</p>
+      </section>
+    </main>
+
+    <main id="panel-paradigm" role="tabpanel" aria-labelledby="tab-paradigm" hidden>
+      <section class="lane">
+        <div class="lane-header"><h2>Paradigm</h2></div>
+        <p>Retinotopic mapping adapted from <a href="https://doi.org/10.1152/jn.00105.2013">Kay et al. (2013)</a>.
+        An aperture moves slowly across a circular field 10° wide and reveals a pattern that changes 15 times
+        a second (the HCP retinotopy textures). Each run uses one aperture: a ring that expands and contracts,
+        a wedge that rotates, or a bar that sweeps in 8 directions. Participants fixate a central dot and press
+        a button when it changes colour.</p>
+        <dl class="facts">
+          <dt>Run</dt><dd id="fact-run">301 s (202 volumes, TR 1.49 s)</dd>
+          <dt>Per run</dt><dd>8 cycles of one aperture</dd>
+          <dt>Per session</dt><dd>3 runs: ring, wedge, bar</dd>
+          <dt>Per participant</dt><dd>6 sessions (sub-03: 5)</dd>
+        </dl>
+        <figure class="schematic">
+          <figcaption class="hint">The aperture of each run, one frame per volume, as given to the pRF fits
+          (white: pattern shown), at 4× real time. Below each, the 8 cycles of sub-01's first session.</figcaption>
+          <div id="apertures" class="apertures"></div>
+          <button type="button" id="play" class="btn">Pause</button>
+        </figure>
+      </section>
+    </main>
+  </div>
+  <script src="brainsprite.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

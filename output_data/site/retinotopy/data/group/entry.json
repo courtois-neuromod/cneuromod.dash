@@ -1,0 +1,845 @@
+{
+ "id": "group",
+ "label": "Group (MNI)",
+ "space": "MNI152NLin2009cAsym",
+ "views": {
+  "volume": {
+   "bg_file": "bg.webp",
+   "bg_sprite": {
+    "nb_slice": {
+     "X": 194,
+     "Y": 230,
+     "Z": 194
+    },
+    "n_cols": 14,
+    "n_rows": 14,
+    "affine": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      -97.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      -133.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      -79.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "layout": "brainsprite"
+   },
+   "sprite": {
+    "nb_slice": {
+     "X": 97,
+     "Y": 115,
+     "Z": 97
+    },
+    "n_cols": 10,
+    "n_rows": 10,
+    "affine": [
+     [
+      2.0,
+      0.0,
+      0.0,
+      -96.5
+     ],
+     [
+      0.0,
+      2.0,
+      0.0,
+      -132.5
+     ],
+     [
+      0.0,
+      0.0,
+      2.0,
+      -78.5
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "layout": "brainsprite"
+   }
+  }
+ },
+ "layers": [
+  {
+   "key": "areas_sub01",
+   "label": "Visual areas, sub-01",
+   "about": "sub-01's twelve visual areas, warped to MNI152NLin2009cAsym (anat/atlases retinoVisionNpythy).",
+   "files": {
+    "volume": "labels_areas_sub01.png"
+   },
+   "rois": [
+    {
+     "key": "V1",
+     "nvox": 2684,
+     "nvox_shown": 2684,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      1.5,
+      -84.5,
+      5.5
+     ],
+     "name": "V1",
+     "family": "early",
+     "full_name": "Primary visual cortex",
+     "color": "#55acff"
+    },
+    {
+     "key": "V2",
+     "nvox": 2024,
+     "nvox_shown": 2024,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -8.5,
+      -92.5,
+      13.5
+     ],
+     "name": "V2",
+     "family": "early",
+     "full_name": "Second visual area",
+     "color": "#378ff0"
+    },
+    {
+     "key": "V3",
+     "nvox": 1368,
+     "nvox_shown": 1368,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -18.5,
+      -92.5,
+      5.5
+     ],
+     "name": "V3",
+     "family": "early",
+     "full_name": "Third visual area",
+     "color": "#1073d2"
+    },
+    {
+     "key": "hV4",
+     "nvox": 924,
+     "nvox_shown": 924,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -32.5,
+      -84.5,
+      -12.5
+     ],
+     "name": "hV4",
+     "family": "ventral",
+     "full_name": "Human V4",
+     "color": "#ff8649"
+    },
+    {
+     "key": "VO1",
+     "nvox": 386,
+     "nvox_shown": 386,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -30.5,
+      -70.5,
+      -14.5
+     ],
+     "name": "VO1",
+     "family": "ventral",
+     "full_name": "Ventral occipital area 1",
+     "color": "#eb6928"
+    },
+    {
+     "key": "VO2",
+     "nvox": 254,
+     "nvox_shown": 254,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -28.5,
+      -60.5,
+      -12.5
+     ],
+     "name": "VO2",
+     "family": "ventral",
+     "full_name": "Ventral occipital area 2",
+     "color": "#cb4c00"
+    },
+    {
+     "key": "LO1",
+     "nvox": 446,
+     "nvox_shown": 446,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      33.5,
+      -84.5,
+      7.5
+     ],
+     "name": "LO1",
+     "family": "lateral",
+     "full_name": "Lateral occipital area 1",
+     "color": "#39c2a0"
+    },
+    {
+     "key": "LO2",
+     "nvox": 422,
+     "nvox_shown": 422,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -44.5,
+      -86.5,
+      5.5
+     ],
+     "name": "LO2",
+     "family": "lateral",
+     "full_name": "Lateral occipital area 2",
+     "color": "#009576"
+    },
+    {
+     "key": "TO1",
+     "nvox": 392,
+     "nvox_shown": 392,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      47.5,
+      -72.5,
+      -0.5
+     ],
+     "name": "TO1",
+     "family": "temporal",
+     "full_name": "Temporal occipital area 1 (MT)",
+     "color": "#ff68a3"
+    },
+    {
+     "key": "TO2",
+     "nvox": 393,
+     "nvox_shown": 393,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      53.5,
+      -60.5,
+      -0.5
+     ],
+     "name": "TO2",
+     "family": "temporal",
+     "full_name": "Temporal occipital area 2 (MST)",
+     "color": "#cd3879"
+    },
+    {
+     "key": "V3a",
+     "nvox": 877,
+     "nvox_shown": 877,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -24.5,
+      -92.5,
+      21.5
+     ],
+     "name": "V3a",
+     "family": "dorsal",
+     "full_name": "V3a",
+     "color": "#eda736"
+    },
+    {
+     "key": "V3b",
+     "nvox": 307,
+     "nvox_shown": 307,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      45.5,
+      -74.5,
+      23.5
+     ],
+     "name": "V3b",
+     "family": "dorsal",
+     "full_name": "V3b",
+     "color": "#be7b00"
+    }
+   ]
+  },
+  {
+   "key": "areas_sub02",
+   "label": "Visual areas, sub-02",
+   "about": "sub-02's twelve visual areas, warped to MNI152NLin2009cAsym (anat/atlases retinoVisionNpythy).",
+   "files": {
+    "volume": "labels_areas_sub02.png"
+   },
+   "rois": [
+    {
+     "key": "V1",
+     "nvox": 2352,
+     "nvox_shown": 2352,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      1.5,
+      -82.5,
+      3.5
+     ],
+     "name": "V1",
+     "family": "early",
+     "full_name": "Primary visual cortex",
+     "color": "#55acff"
+    },
+    {
+     "key": "V2",
+     "nvox": 1679,
+     "nvox_shown": 1679,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -2.5,
+      -88.5,
+      11.5
+     ],
+     "name": "V2",
+     "family": "early",
+     "full_name": "Second visual area",
+     "color": "#378ff0"
+    },
+    {
+     "key": "V3",
+     "nvox": 1641,
+     "nvox_shown": 1641,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -24.5,
+      -88.5,
+      -4.5
+     ],
+     "name": "V3",
+     "family": "early",
+     "full_name": "Third visual area",
+     "color": "#1073d2"
+    },
+    {
+     "key": "hV4",
+     "nvox": 940,
+     "nvox_shown": 940,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      37.5,
+      -84.5,
+      -6.5
+     ],
+     "name": "hV4",
+     "family": "ventral",
+     "full_name": "Human V4",
+     "color": "#ff8649"
+    },
+    {
+     "key": "VO1",
+     "nvox": 344,
+     "nvox_shown": 344,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -28.5,
+      -70.5,
+      -12.5
+     ],
+     "name": "VO1",
+     "family": "ventral",
+     "full_name": "Ventral occipital area 1",
+     "color": "#eb6928"
+    },
+    {
+     "key": "VO2",
+     "nvox": 258,
+     "nvox_shown": 258,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -24.5,
+      -58.5,
+      -12.5
+     ],
+     "name": "VO2",
+     "family": "ventral",
+     "full_name": "Ventral occipital area 2",
+     "color": "#cb4c00"
+    },
+    {
+     "key": "LO1",
+     "nvox": 583,
+     "nvox_shown": 583,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      35.5,
+      -84.5,
+      9.5
+     ],
+     "name": "LO1",
+     "family": "lateral",
+     "full_name": "Lateral occipital area 1",
+     "color": "#39c2a0"
+    },
+    {
+     "key": "LO2",
+     "nvox": 367,
+     "nvox_shown": 367,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      49.5,
+      -72.5,
+      13.5
+     ],
+     "name": "LO2",
+     "family": "lateral",
+     "full_name": "Lateral occipital area 2",
+     "color": "#009576"
+    },
+    {
+     "key": "TO1",
+     "nvox": 533,
+     "nvox_shown": 533,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      53.5,
+      -64.5,
+      1.5
+     ],
+     "name": "TO1",
+     "family": "temporal",
+     "full_name": "Temporal occipital area 1 (MT)",
+     "color": "#ff68a3"
+    },
+    {
+     "key": "TO2",
+     "nvox": 182,
+     "nvox_shown": 182,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -48.5,
+      -66.5,
+      5.5
+     ],
+     "name": "TO2",
+     "family": "temporal",
+     "full_name": "Temporal occipital area 2 (MST)",
+     "color": "#cd3879"
+    },
+    {
+     "key": "V3a",
+     "nvox": 829,
+     "nvox_shown": 829,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -26.5,
+      -90.5,
+      23.5
+     ],
+     "name": "V3a",
+     "family": "dorsal",
+     "full_name": "V3a",
+     "color": "#eda736"
+    },
+    {
+     "key": "V3b",
+     "nvox": 302,
+     "nvox_shown": 302,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -40.5,
+      -74.5,
+      19.5
+     ],
+     "name": "V3b",
+     "family": "dorsal",
+     "full_name": "V3b",
+     "color": "#be7b00"
+    }
+   ]
+  },
+  {
+   "key": "areas_sub03",
+   "label": "Visual areas, sub-03",
+   "about": "sub-03's twelve visual areas, warped to MNI152NLin2009cAsym (anat/atlases retinoVisionNpythy).",
+   "files": {
+    "volume": "labels_areas_sub03.png"
+   },
+   "rois": [
+    {
+     "key": "V1",
+     "nvox": 2252,
+     "nvox_shown": 2252,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -0.5,
+      -84.5,
+      5.5
+     ],
+     "name": "V1",
+     "family": "early",
+     "full_name": "Primary visual cortex",
+     "color": "#55acff"
+    },
+    {
+     "key": "V2",
+     "nvox": 1970,
+     "nvox_shown": 1970,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      1.5,
+      -78.5,
+      1.5
+     ],
+     "name": "V2",
+     "family": "early",
+     "full_name": "Second visual area",
+     "color": "#378ff0"
+    },
+    {
+     "key": "V3",
+     "nvox": 1449,
+     "nvox_shown": 1449,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -18.5,
+      -84.5,
+      -10.5
+     ],
+     "name": "V3",
+     "family": "early",
+     "full_name": "Third visual area",
+     "color": "#1073d2"
+    },
+    {
+     "key": "hV4",
+     "nvox": 795,
+     "nvox_shown": 795,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      29.5,
+      -80.5,
+      -14.5
+     ],
+     "name": "hV4",
+     "family": "ventral",
+     "full_name": "Human V4",
+     "color": "#ff8649"
+    },
+    {
+     "key": "VO1",
+     "nvox": 346,
+     "nvox_shown": 346,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      31.5,
+      -66.5,
+      -14.5
+     ],
+     "name": "VO1",
+     "family": "ventral",
+     "full_name": "Ventral occipital area 1",
+     "color": "#eb6928"
+    },
+    {
+     "key": "VO2",
+     "nvox": 261,
+     "nvox_shown": 261,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      29.5,
+      -58.5,
+      -14.5
+     ],
+     "name": "VO2",
+     "family": "ventral",
+     "full_name": "Ventral occipital area 2",
+     "color": "#cb4c00"
+    },
+    {
+     "key": "LO1",
+     "nvox": 390,
+     "nvox_shown": 390,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      35.5,
+      -84.5,
+      1.5
+     ],
+     "name": "LO1",
+     "family": "lateral",
+     "full_name": "Lateral occipital area 1",
+     "color": "#39c2a0"
+    },
+    {
+     "key": "LO2",
+     "nvox": 520,
+     "nvox_shown": 520,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -44.5,
+      -86.5,
+      1.5
+     ],
+     "name": "LO2",
+     "family": "lateral",
+     "full_name": "Lateral occipital area 2",
+     "color": "#009576"
+    },
+    {
+     "key": "TO1",
+     "nvox": 323,
+     "nvox_shown": 323,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -46.5,
+      -76.5,
+      3.5
+     ],
+     "name": "TO1",
+     "family": "temporal",
+     "full_name": "Temporal occipital area 1 (MT)",
+     "color": "#ff68a3"
+    },
+    {
+     "key": "TO2",
+     "nvox": 302,
+     "nvox_shown": 302,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -50.5,
+      -70.5,
+      3.5
+     ],
+     "name": "TO2",
+     "family": "temporal",
+     "full_name": "Temporal occipital area 2 (MST)",
+     "color": "#cd3879"
+    },
+    {
+     "key": "V3a",
+     "nvox": 909,
+     "nvox_shown": 909,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -26.5,
+      -90.5,
+      23.5
+     ],
+     "name": "V3a",
+     "family": "dorsal",
+     "full_name": "V3a",
+     "color": "#eda736"
+    },
+    {
+     "key": "V3b",
+     "nvox": 447,
+     "nvox_shown": 447,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      37.5,
+      -88.5,
+      15.5
+     ],
+     "name": "V3b",
+     "family": "dorsal",
+     "full_name": "V3b",
+     "color": "#be7b00"
+    }
+   ]
+  },
+  {
+   "key": "areas_sub05",
+   "label": "Visual areas, sub-05",
+   "about": "sub-05's twelve visual areas, warped to MNI152NLin2009cAsym (anat/atlases retinoVisionNpythy).",
+   "files": {
+    "volume": "labels_areas_sub05.png"
+   },
+   "rois": [
+    {
+     "key": "V1",
+     "nvox": 2179,
+     "nvox_shown": 2179,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      3.5,
+      -84.5,
+      7.5
+     ],
+     "name": "V1",
+     "family": "early",
+     "full_name": "Primary visual cortex",
+     "color": "#55acff"
+    },
+    {
+     "key": "V2",
+     "nvox": 1933,
+     "nvox_shown": 1933,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -0.5,
+      -82.5,
+      1.5
+     ],
+     "name": "V2",
+     "family": "early",
+     "full_name": "Second visual area",
+     "color": "#378ff0"
+    },
+    {
+     "key": "V3",
+     "nvox": 1571,
+     "nvox_shown": 1571,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -16.5,
+      -88.5,
+      -4.5
+     ],
+     "name": "V3",
+     "family": "early",
+     "full_name": "Third visual area",
+     "color": "#1073d2"
+    },
+    {
+     "key": "hV4",
+     "nvox": 884,
+     "nvox_shown": 884,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      29.5,
+      -82.5,
+      -10.5
+     ],
+     "name": "hV4",
+     "family": "ventral",
+     "full_name": "Human V4",
+     "color": "#ff8649"
+    },
+    {
+     "key": "VO1",
+     "nvox": 282,
+     "nvox_shown": 282,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -28.5,
+      -76.5,
+      -10.5
+     ],
+     "name": "VO1",
+     "family": "ventral",
+     "full_name": "Ventral occipital area 1",
+     "color": "#eb6928"
+    },
+    {
+     "key": "VO2",
+     "nvox": 232,
+     "nvox_shown": 232,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      27.5,
+      -60.5,
+      -10.5
+     ],
+     "name": "VO2",
+     "family": "ventral",
+     "full_name": "Ventral occipital area 2",
+     "color": "#cb4c00"
+    },
+    {
+     "key": "LO1",
+     "nvox": 451,
+     "nvox_shown": 451,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      37.5,
+      -84.5,
+      7.5
+     ],
+     "name": "LO1",
+     "family": "lateral",
+     "full_name": "Lateral occipital area 1",
+     "color": "#39c2a0"
+    },
+    {
+     "key": "LO2",
+     "nvox": 421,
+     "nvox_shown": 421,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -46.5,
+      -84.5,
+      5.5
+     ],
+     "name": "LO2",
+     "family": "lateral",
+     "full_name": "Lateral occipital area 2",
+     "color": "#009576"
+    },
+    {
+     "key": "TO1",
+     "nvox": 401,
+     "nvox_shown": 401,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      47.5,
+      -76.5,
+      -4.5
+     ],
+     "name": "TO1",
+     "family": "temporal",
+     "full_name": "Temporal occipital area 1 (MT)",
+     "color": "#ff68a3"
+    },
+    {
+     "key": "TO2",
+     "nvox": 311,
+     "nvox_shown": 311,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      49.5,
+      -64.5,
+      5.5
+     ],
+     "name": "TO2",
+     "family": "temporal",
+     "full_name": "Temporal occipital area 2 (MST)",
+     "color": "#cd3879"
+    },
+    {
+     "key": "V3a",
+     "nvox": 1005,
+     "nvox_shown": 1005,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -22.5,
+      -90.5,
+      21.5
+     ],
+     "name": "V3a",
+     "family": "dorsal",
+     "full_name": "V3a",
+     "color": "#eda736"
+    },
+    {
+     "key": "V3b",
+     "nvox": 453,
+     "nvox_shown": 453,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -40.5,
+      -86.5,
+      17.5
+     ],
+     "name": "V3b",
+     "family": "dorsal",
+     "full_name": "V3b",
+     "color": "#be7b00"
+    }
+   ]
+  }
+ ],
+ "maps": []
+}

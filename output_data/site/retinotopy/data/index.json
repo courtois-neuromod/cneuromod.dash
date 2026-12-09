@@ -1,0 +1,33 @@
+{
+ "entries": [
+  {
+   "id": "sub-01",
+   "label": "sub-01"
+  },
+  {
+   "id": "sub-02",
+   "label": "sub-02"
+  },
+  {
+   "id": "sub-03",
+   "label": "sub-03"
+  },
+  {
+   "id": "sub-05",
+   "label": "sub-05"
+  },
+  {
+   "id": "group",
+   "label": "Group (MNI)"
+  }
+ ],
+ "maps": [
+  "ang",
+  "ecc",
+  "size",
+  "r2",
+  "inf_ang",
+  "inf_ecc",
+  "inf_size"
+ ]
+}

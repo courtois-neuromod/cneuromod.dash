@@ -64,5 +64,10 @@
     "commit": "c381c455f4d89b0755cec629335f46125690467b",
     "origin": "https://github.com/courtois-neuromod/floc.dash"
   },
+  "retinotopy_dash": {
+    "ref": "9a5730f",
+    "commit": "9a5730f939d17f178c7e7989144affb409fa1707",
+    "origin": "https://github.com/courtois-neuromod/retinotopy.dash"
+  },
   "release_tag": "2026.12"
 }

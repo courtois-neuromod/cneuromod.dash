@@ -1,0 +1,145 @@
+{
+ "source": "sub-01, ses-001",
+ "tr_s": 1.49,
+ "n_volumes": 202,
+ "run_s": 301.0,
+ "echo_time_s": 0.037,
+ "flip_angle": 52,
+ "multiband": 4,
+ "scanner": "Siemens Prisma fit",
+ "field_t": 3,
+ "runs": {
+  "rings": {
+   "cycles": [
+    {
+     "onset": 15.98,
+     "duration": 27.93
+    },
+    {
+     "onset": 43.98,
+     "duration": 31.23
+    },
+    {
+     "onset": 77.56,
+     "duration": 28.93
+    },
+    {
+     "onset": 108.8,
+     "duration": 28.98
+    },
+    {
+     "onset": 138.11,
+     "duration": 42.97
+    },
+    {
+     "onset": 183.3,
+     "duration": 29.07
+    },
+    {
+     "onset": 214.99,
+     "duration": 28.67
+    },
+    {
+     "onset": 246.34,
+     "duration": 28.6
+    }
+   ],
+   "n_volumes": 202,
+   "frames": {
+    "file": "apertures_rings.png",
+    "n": 199,
+    "px": 48,
+    "columns": 20,
+    "first_volume": 3
+   }
+  },
+  "wedges": {
+   "cycles": [
+    {
+     "onset": 15.98,
+     "duration": 31.2
+    },
+    {
+     "onset": 47.27,
+     "duration": 31.2
+    },
+    {
+     "onset": 78.55,
+     "duration": 31.2
+    },
+    {
+     "onset": 109.85,
+     "duration": 31.2
+    },
+    {
+     "onset": 144.53,
+     "duration": 39.8
+    },
+    {
+     "onset": 184.43,
+     "duration": 31.2
+    },
+    {
+     "onset": 215.71,
+     "duration": 31.2
+    },
+    {
+     "onset": 247.01,
+     "duration": 31.2
+    }
+   ],
+   "n_volumes": 202,
+   "frames": {
+    "file": "apertures_wedges.png",
+    "n": 199,
+    "px": 48,
+    "columns": 20,
+    "first_volume": 3
+   }
+  },
+  "bars": {
+   "cycles": [
+    {
+     "onset": 15.98,
+     "duration": 27.93
+    },
+    {
+     "onset": 47.27,
+     "duration": 27.93
+    },
+    {
+     "onset": 78.56,
+     "duration": 27.93
+    },
+    {
+     "onset": 109.85,
+     "duration": 27.93
+    },
+    {
+     "onset": 143.53,
+     "duration": 37.55
+    },
+    {
+     "onset": 182.08,
+     "duration": 30.28
+    },
+    {
+     "onset": 215.73,
+     "duration": 27.92
+    },
+    {
+     "onset": 247.01,
+     "duration": 27.93
+    }
+   ],
+   "n_volumes": 202,
+   "frames": {
+    "file": "apertures_bars.png",
+    "n": 199,
+    "px": 48,
+    "columns": 20,
+    "first_volume": 3
+   }
+  }
+ }
+}

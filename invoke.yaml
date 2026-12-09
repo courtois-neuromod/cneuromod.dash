@@ -89,6 +89,12 @@ upstream:
     source: ../floc.dash
     output_dir: source_data/floc_dash
     ref: c381c45   # player layout, paradigm tab
+  retinotopy_dash:
+    # Built static site (output_data/site): pRF maps and visual areas, served as a `kind: static` player.
+    url: https://github.com/courtois-neuromod/retinotopy.dash
+    source: ../retinotopy.dash
+    output_dir: source_data/retinotopy_dash
+    ref: 9a5730f   # four participants, measured and inferred maps, paradigm tab; opens on the surface
 
 # Players linked from dataset cards ("Open the demo"). `run-players` copies player_dir to site/<id>/ and
 # bundle_dir to site/<id>/bundle/ (both relative to the upstream checkout). A `kind: static` player
@@ -160,8 +166,18 @@ players:
     max_total_bytes: 12000000      # floc.dash site.max_bytes is 40 MB; the built site is 9.4 MB
     max_file_bytes: 4500000
 
+  - id: retinotopy                 # served under site/retinotopy/
+    dataset: retinotopy
+    kind: static
+    label: Retinotopy pRF viewer
+    caption: "Polar angle, eccentricity and pRF size of sub-01, sub-02, sub-03 and sub-05, measured (analyzePRF) and inferred (Neuropythy), with the twelve visual areas from V1 to TO2, in volume, surface and flat-map views."
+    upstream: retinotopy_dash
+    player_dir: output_data/site
+    max_total_bytes: 24000000      # retinotopy.dash site.max_bytes is 40 MB; the built site is 19 MB
+    max_file_bytes: 4500000
+
 # The whole site stays under this (bytes); `verify` fails above it.
-site_budget_bytes: 80000000   # 70 MB before the floc static player (9.5 MB)
+site_budget_bytes: 100000000  # 70 MB before the floc (9.5 MB) and retinotopy (19 MB) static players
 
 # Shared colour scales (fixed across subjects/datasets so maps are comparable).
 tsnr:

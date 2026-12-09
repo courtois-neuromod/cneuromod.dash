@@ -59,6 +59,16 @@ its own copies). A new demo thus adds about 2 MB, its own videos, labels and dat
 demo bundle is complete, its backgrounds are in `shared/`, it is under its size budget and has no
 audio track, and that the whole site stays under `site_budget_bytes`.
 
+A player with `kind: static` is a self-contained site built by its own repo: `run-players` copies
+its `player_dir` to `site/<id>/` as is (no bundle, no `config.json`, no shared templates), and
+`verify` checks its size budget. Two players are static, both linked from the Functional
+localizers page. The fLoc ROI viewer (`site/floc/`, from floc.dash's `output_data/site`) shows the
+face, place and body areas of sub-01, sub-02 and sub-03 with their t-maps. The retinotopy pRF
+viewer (`site/retinotopy/`, from retinotopy.dash's `output_data/site`) shows the polar angle,
+eccentricity and pRF size of sub-01, sub-02, sub-03 and sub-05, measured (analyzePRF) and inferred
+(Neuropythy), with the twelve visual areas. Both use volume, surface and flat-map views, and each
+has a paradigm tab.
+
 Sprites, colour scaling and PNG encoding come from the brainsprite Python library (`viewer_substitute.fit`).
 
 Dark theme and tokens ported from kitsumail.ai; Inter Variable is self-hosted (OFL, see

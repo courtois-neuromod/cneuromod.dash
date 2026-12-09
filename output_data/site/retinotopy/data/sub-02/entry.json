@@ -1,0 +1,585 @@
+{
+ "id": "sub-02",
+ "label": "sub-02",
+ "space": "T1w",
+ "views": {
+  "volume": {
+   "bg_file": "bg.webp",
+   "bg_sprite": {
+    "nb_slice": {
+     "X": 142,
+     "Y": 180,
+     "Z": 160
+    },
+    "n_cols": 12,
+    "n_rows": 12,
+    "affine": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      -69.90147399902344
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      -82.56741333007812
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      -96.40560913085938
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "layout": "brainsprite"
+   },
+   "sprite": {
+    "nb_slice": {
+     "X": 71,
+     "Y": 90,
+     "Z": 80
+    },
+    "n_cols": 8,
+    "n_rows": 9,
+    "affine": [
+     [
+      2.0,
+      0.0,
+      0.0,
+      -69.40147399902344
+     ],
+     [
+      0.0,
+      2.0,
+      0.0,
+      -82.06741333007812
+     ],
+     [
+      0.0,
+      0.0,
+      2.0,
+      -95.90560913085938
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "layout": "brainsprite"
+   }
+  },
+  "surface": {
+   "bg_file": "surf_bg.webp",
+   "sprite": {
+    "nb_slice": {
+     "X": 1,
+     "Y": 790,
+     "Z": 858
+    },
+    "n_cols": 1,
+    "n_rows": 1,
+    "affine": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "layout": "brainsprite"
+   },
+   "mesh": "fsnative",
+   "views": [
+    "lateral_left",
+    "lateral_right",
+    "medial_left",
+    "medial_right",
+    "ventral_left",
+    "ventral_right"
+   ]
+  },
+  "flat": {
+   "bg_file": "flat_bg.webp",
+   "sprite": {
+    "nb_slice": {
+     "X": 1,
+     "Y": 1468,
+     "Z": 720
+    },
+    "n_cols": 1,
+    "n_rows": 1,
+    "affine": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "layout": "brainsprite"
+   },
+   "mesh": "fsnative",
+   "outlines_file": "flat_outlines.json",
+   "outlines": [
+    "V1",
+    "V2",
+    "V3"
+   ]
+  }
+ },
+ "layers": [
+  {
+   "key": "areas",
+   "label": "Visual areas",
+   "about": "The twelve visual areas Neuropythy drew from this participant's pRF maps and a group atlas prior (anat/atlases retinoVisionNpythy). Volume: the released masks on the functional grid; surface and flat map: Neuropythy's own vertex labels.",
+   "files": {
+    "volume": "labels_areas.png",
+    "surface": "surf_labels_areas.png",
+    "flat": "flat_labels_areas.png"
+   },
+   "rois": [
+    {
+     "key": "V1",
+     "nvox": 1764,
+     "nvox_shown": 1764,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      2.6,
+      -54.1,
+      -37.9
+     ],
+     "name": "V1",
+     "family": "early",
+     "full_name": "Primary visual cortex",
+     "color": "#55acff",
+     "surface_center": [
+      736,
+      345
+     ],
+     "flat_center": [
+      700,
+      238
+     ],
+     "n_vertices": 15935
+    },
+    {
+     "key": "V2",
+     "nvox": 1376,
+     "nvox_shown": 1376,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      2.6,
+      -58.1,
+      -21.9
+     ],
+     "name": "V2",
+     "family": "early",
+     "full_name": "Second visual area",
+     "color": "#378ff0",
+     "surface_center": [
+      35,
+      359
+     ],
+     "flat_center": [
+      651,
+      238
+     ],
+     "n_vertices": 12995
+    },
+    {
+     "key": "V3",
+     "nvox": 1403,
+     "nvox_shown": 1403,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -19.4,
+      -56.1,
+      -45.9
+     ],
+     "name": "V3",
+     "family": "early",
+     "full_name": "Third visual area",
+     "color": "#1073d2",
+     "surface_center": [
+      336,
+      119
+     ],
+     "flat_center": [
+      612,
+      210
+     ],
+     "n_vertices": 11201
+    },
+    {
+     "key": "hV4",
+     "nvox": 770,
+     "nvox_shown": 770,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      36.6,
+      -48.1,
+      -41.9
+     ],
+     "name": "hV4",
+     "family": "ventral",
+     "full_name": "Human V4",
+     "color": "#ff8649",
+     "surface_center": [
+      718,
+      139
+     ],
+     "flat_center": [
+      886,
+      171
+     ],
+     "n_vertices": 4884
+    },
+    {
+     "key": "VO1",
+     "nvox": 276,
+     "nvox_shown": 276,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -25.4,
+      -40.1,
+      -47.9
+     ],
+     "name": "VO1",
+     "family": "ventral",
+     "full_name": "Ventral occipital area 1",
+     "color": "#eb6928",
+     "surface_center": [
+      295,
+      134
+     ],
+     "flat_center": [
+      544,
+      122
+     ],
+     "n_vertices": 1587
+    },
+    {
+     "key": "VO2",
+     "nvox": 229,
+     "nvox_shown": 229,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -21.4,
+      -30.1,
+      -43.9
+     ],
+     "name": "VO2",
+     "family": "ventral",
+     "full_name": "Ventral occipital area 2",
+     "color": "#cb4c00",
+     "surface_center": [
+      663,
+      146
+     ],
+     "flat_center": [
+      529,
+      100
+     ],
+     "n_vertices": 1278
+    },
+    {
+     "key": "LO1",
+     "nvox": 387,
+     "nvox_shown": 387,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      34.6,
+      -54.1,
+      -29.9
+     ],
+     "name": "LO1",
+     "family": "lateral",
+     "full_name": "Lateral occipital area 1",
+     "color": "#39c2a0",
+     "surface_center": [
+      435,
+      637
+     ],
+     "flat_center": [
+      870,
+      257
+     ],
+     "n_vertices": 3508
+    },
+    {
+     "key": "LO2",
+     "nvox": 268,
+     "nvox_shown": 268,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      46.6,
+      -42.1,
+      -23.9
+     ],
+     "name": "LO2",
+     "family": "lateral",
+     "full_name": "Lateral occipital area 2",
+     "color": "#009576",
+     "surface_center": [
+      459,
+      635
+     ],
+     "flat_center": [
+      903,
+      238
+     ],
+     "n_vertices": 1993
+    },
+    {
+     "key": "TO1",
+     "nvox": 380,
+     "nvox_shown": 380,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      48.6,
+      -32.1,
+      -31.9
+     ],
+     "name": "TO1",
+     "family": "temporal",
+     "full_name": "Temporal occipital area 1 (MT)",
+     "color": "#ff68a3",
+     "surface_center": [
+      482,
+      627
+     ],
+     "flat_center": [
+      936,
+      216
+     ],
+     "n_vertices": 2667
+    },
+    {
+     "key": "TO2",
+     "nvox": 119,
+     "nvox_shown": 119,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      -43.4,
+      -40.1,
+      -31.9
+     ],
+     "name": "TO2",
+     "family": "temporal",
+     "full_name": "Temporal occipital area 2 (MST)",
+     "color": "#cd3879",
+     "surface_center": [
+      307,
+      627
+     ],
+     "flat_center": [
+      492,
+      220
+     ],
+     "n_vertices": 1295
+    },
+    {
+     "key": "V3a",
+     "nvox": 693,
+     "nvox_shown": 693,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      26.6,
+      -62.1,
+      -19.9
+     ],
+     "name": "V3a",
+     "family": "dorsal",
+     "full_name": "V3a",
+     "color": "#eda736",
+     "surface_center": [
+      427,
+      665
+     ],
+     "flat_center": [
+      852,
+      314
+     ],
+     "n_vertices": 5683
+    },
+    {
+     "key": "V3b",
+     "nvox": 160,
+     "nvox_shown": 160,
+     "overlap_lost": 0,
+     "centroid_mm": [
+      46.6,
+      -42.1,
+      -17.9
+     ],
+     "name": "V3b",
+     "family": "dorsal",
+     "full_name": "V3b",
+     "color": "#be7b00",
+     "surface_center": [
+      452,
+      671
+     ],
+     "flat_center": [
+      548,
+      266
+     ],
+     "n_vertices": 1504
+    }
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "key": "ang",
+   "label": "Polar angle",
+   "family": "measured",
+   "kind": "angle",
+   "lo": 0.0,
+   "hi": 360.0,
+   "unit": "\u00b0",
+   "mask": "r2",
+   "files": {
+    "volume": "map_ang.png",
+    "surface": "surf_map_ang.png",
+    "flat": "flat_map_ang.png"
+   }
+  },
+  {
+   "key": "ecc",
+   "label": "Eccentricity",
+   "family": "measured",
+   "kind": "ecc",
+   "lo": 0.0,
+   "hi": 8.0,
+   "unit": "\u00b0",
+   "mask": "r2",
+   "files": {
+    "volume": "map_ecc.png",
+    "surface": "surf_map_ecc.png",
+    "flat": "flat_map_ecc.png"
+   }
+  },
+  {
+   "key": "size",
+   "label": "pRF size",
+   "family": "measured",
+   "kind": "size",
+   "lo": 0.0,
+   "hi": 4.0,
+   "unit": "\u00b0",
+   "mask": "r2",
+   "files": {
+    "volume": "map_size.png",
+    "surface": "surf_map_size.png",
+    "flat": "flat_map_size.png"
+   }
+  },
+  {
+   "key": "r2",
+   "label": "Variance explained (R\u00b2)",
+   "family": "measured",
+   "kind": "r2",
+   "lo": 0.0,
+   "hi": 1.0,
+   "unit": "",
+   "mask": "r2",
+   "files": {
+    "volume": "map_r2.png",
+    "surface": "surf_map_r2.png",
+    "flat": "flat_map_r2.png"
+   }
+  },
+  {
+   "key": "inf_ang",
+   "label": "Polar angle (inferred)",
+   "family": "inferred",
+   "kind": "angle",
+   "lo": 0.0,
+   "hi": 360.0,
+   "unit": "\u00b0",
+   "mask": null,
+   "files": {
+    "volume": "map_inf_ang.png",
+    "surface": "surf_map_inf_ang.png",
+    "flat": "flat_map_inf_ang.png"
+   }
+  },
+  {
+   "key": "inf_ecc",
+   "label": "Eccentricity (inferred)",
+   "family": "inferred",
+   "kind": "ecc",
+   "lo": 0.0,
+   "hi": 8.0,
+   "unit": "\u00b0",
+   "mask": null,
+   "files": {
+    "volume": "map_inf_ecc.png",
+    "surface": "surf_map_inf_ecc.png",
+    "flat": "flat_map_inf_ecc.png"
+   }
+  },
+  {
+   "key": "inf_size",
+   "label": "pRF size (inferred)",
+   "family": "inferred",
+   "kind": "size",
+   "lo": 0.0,
+   "hi": 4.0,
+   "unit": "\u00b0",
+   "mask": null,
+   "files": {
+    "volume": "map_inf_size.png",
+    "surface": "surf_map_inf_size.png",
+    "flat": "flat_map_inf_size.png"
+   }
+  }
+ ]
+}
