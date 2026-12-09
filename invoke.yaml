@@ -64,7 +64,7 @@ upstream:
     url: https://github.com/courtois-neuromod/ood.dash
     source: ../ood.dash
     output_dir: source_data/ood_dash
-    ref: "8021054"  # demo player: one clip per source, 4:3 pillarboxed, no physio lane (cndash 71081fd)
+    ref: 86a1ccf    # demo player: one clip per source, 4:3 pillarboxed, no physio lane (cndash 2f3535b)
   shinobi_dash:
     # Built demo player (output_data/demo_player) and demo bundle (output_data/demo).
     url: https://github.com/courtois-neuromod/shinobi.dash
