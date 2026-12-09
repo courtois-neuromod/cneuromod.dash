@@ -94,7 +94,7 @@ upstream:
     url: https://github.com/courtois-neuromod/retinotopy.dash
     source: ../retinotopy.dash
     output_dir: source_data/retinotopy_dash
-    ref: 9a5730f   # four participants, measured and inferred maps, paradigm tab; opens on the surface
+    ref: 41b9c83   # four participants, measured and inferred maps, paradigm tab; opens on the surface, areas filled
 
 # Players linked from dataset cards ("Open the demo"). `run-players` copies player_dir to site/<id>/ and
 # bundle_dir to site/<id>/bundle/ (both relative to the upstream checkout). A `kind: static` player

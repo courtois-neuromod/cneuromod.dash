@@ -15,8 +15,8 @@ const MAP_ABOUT = {
 };
 
 const state = {
-  entry: null, base: "", view: DEFAULT_VIEW, wantView: DEFAULT_VIEW, layer: "areas", map: "ang", r2: DEFAULT_R2,
-  fill: false, hand: false, hidden: new Set(), selected: null, page: "maps",
+  entry: null, base: "", view: DEFAULT_VIEW, wantView: DEFAULT_VIEW, layer: "areas", map: "", r2: DEFAULT_R2,
+  fill: true, hand: false, hidden: new Set(), selected: null, page: "maps",
 };
 const entries = new Map(); // id -> Promise<entry.json>
 let index = null;
