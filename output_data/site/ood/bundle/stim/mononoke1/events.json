@@ -1,0 +1,278 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 0.3,
+     "label": "Almighty lord.",
+     "onset_s": 0.04,
+     "words": [
+      {
+       "duration_s": 0.154,
+       "onset_s": 0.04,
+       "text": "Almighty"
+      },
+      {
+       "duration_s": 0.138,
+       "onset_s": 0.202,
+       "text": "lord."
+      }
+     ]
+    },
+    {
+     "duration_s": 1.045,
+     "label": "Whatever you may be, God or demon, please leave us in peace.",
+     "onset_s": 0.37,
+     "words": [
+      {
+       "duration_s": 0.1,
+       "onset_s": 0.37,
+       "text": "Whatever"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 0.48,
+       "text": "you"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 0.524,
+       "text": "may"
+      },
+      {
+       "duration_s": 0.12,
+       "onset_s": 0.572,
+       "text": "be,"
+      },
+      {
+       "duration_s": 0.094,
+       "onset_s": 0.726,
+       "text": "God"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 0.83,
+       "text": "or"
+      },
+      {
+       "duration_s": 0.134,
+       "onset_s": 0.874,
+       "text": "demon,"
+      },
+      {
+       "duration_s": 0.078,
+       "onset_s": 1.034,
+       "text": "please"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 1.126,
+       "text": "leave"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 1.19,
+       "text": "us"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 1.226,
+       "text": "in"
+      },
+      {
+       "duration_s": 0.151,
+       "onset_s": 1.264,
+       "text": "peace."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.2,
+     "label": "The monster.",
+     "onset_s": 5.62,
+     "words": [
+      {
+       "duration_s": 0.084,
+       "onset_s": 5.62,
+       "text": "The"
+      },
+      {
+       "duration_s": 0.108,
+       "onset_s": 5.712,
+       "text": "monster."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.195,
+     "label": "Come on.",
+     "onset_s": 5.83,
+     "words": [
+      {
+       "duration_s": 0.044,
+       "onset_s": 5.83,
+       "text": "Come"
+      },
+      {
+       "duration_s": 0.143,
+       "onset_s": 5.882,
+       "text": "on."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.24,
+     "label": "Go back.",
+     "onset_s": 6.6,
+     "words": [
+      {
+       "duration_s": 0.09,
+       "onset_s": 6.6,
+       "text": "Go"
+      },
+      {
+       "duration_s": 0.14,
+       "onset_s": 6.7,
+       "text": "back."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.481,
+     "label": "Please leave our village alone.",
+     "onset_s": 6.88,
+     "words": [
+      {
+       "duration_s": 0.143,
+       "onset_s": 6.88,
+       "text": "Please"
+      },
+      {
+       "duration_s": 0.059,
+       "onset_s": 7.054,
+       "text": "leave"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 7.119,
+       "text": "our"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 7.151,
+       "text": "village"
+      },
+      {
+       "duration_s": 0.128,
+       "onset_s": 7.233,
+       "text": "alone."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.09,
+     "label": "Stop.",
+     "onset_s": 7.393,
+     "words": [
+      {
+       "duration_s": 0.09,
+       "onset_s": 7.393,
+       "text": "Stop."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.401,
+     "label": "Please stop.",
+     "onset_s": 7.499,
+     "words": [
+      {
+       "duration_s": 0.17,
+       "onset_s": 7.499,
+       "text": "Please"
+      },
+      {
+       "duration_s": 0.183,
+       "onset_s": 7.717,
+       "text": "stop."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.245,
+     "label": "Get up.",
+     "onset_s": 9.005,
+     "words": [
+      {
+       "duration_s": 0.09,
+       "onset_s": 9.005,
+       "text": "Get"
+      },
+      {
+       "duration_s": 0.145,
+       "onset_s": 9.105,
+       "text": "up."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.205,
+     "label": "Kaya.",
+     "onset_s": 9.705,
+     "words": [
+      {
+       "duration_s": 0.205,
+       "onset_s": 9.705,
+       "text": "Kaya."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.168,
+     "label": "Run.",
+     "onset_s": 10.865,
+     "words": [
+      {
+       "duration_s": 0.168,
+       "onset_s": 10.865,
+       "text": "Run."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.184,
+     "label": "Come on.",
+     "onset_s": 11.069,
+     "words": [
+      {
+       "duration_s": 0.076,
+       "onset_s": 11.069,
+       "text": "Come"
+      },
+      {
+       "duration_s": 0.098,
+       "onset_s": 11.155,
+       "text": "on."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.201,
+     "label": "Hurry.",
+     "onset_s": 11.279,
+     "words": [
+      {
+       "duration_s": 0.201,
+       "onset_s": 11.279,
+       "text": "Hurry."
+      }
+     ]
+    }
+   ],
+   "id": "speech",
+   "kind": "interval",
+   "label": "Speech"
+  }
+ ]
+}

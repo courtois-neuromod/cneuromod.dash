@@ -14,7 +14,7 @@ uv run invoke serve          # http://localhost:8000, with HTTP Range (the playe
 
 Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
 `cneuromod.all` (release 2026.12), `cneuromod.all.statistics` (numbers), `cneuromod.all.qa_figures`
-(tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash`, `movie10.dash`, `shinobi.dash`, `mario.dash` and `mariostars.dash` (the embedded
+(tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash`, `movie10.dash`, `ood.dash`, `shinobi.dash`, `mario.dash`, `mariostars.dash` and `mario3.dash` (the embedded
 demo players and demo bundles), plus the figure sources for the validation cards.
 No number is typed into a template. Bump a pin deliberately, re-run, commit `output_data/site`.
 
@@ -33,6 +33,10 @@ The video carries the annotations of the events lane: the sentence being said as
 current scene, and a flash at each shot cut, in the colour of their rows (an `annotations` checkbox hides them).
 The movie10 player comes the same way from movie10.dash (sub-01, one 60 s clip per film, the
 speech track only: subtitles from the movie10.annotations transcripts, no scenes or shot cuts).
+The ood player comes the same way from ood.dash (sub-01, one 60 s clip per source, the first
+part of each of the six films and programs): subtitles from the ood.annotations transcripts, in
+French for Passe-Partout and none for the silent Chaplin film; the 4:3 sources (Chaplin,
+Passe-Partout) sit between black bars in the 16:9 frame; ood has no physiology, so no physio lane.
 The Shinobi player comes from shinobi.dash (sub-01, three 60 s clips that each cross a change of
 level, the gameplay sharp and silent): each run's video is its replays put back on the run clock,
 the current level shows as a chip, hits, kills, deaths, level starts and clears flash as badges,
@@ -49,8 +53,8 @@ The Mario 3 player comes from mario3.dash (sub-01, *Super Mario Bros. 3*, 240x22
 the mariostars one, with four 60 s clips of busy play (World 1-2 and 1-3, World 4-1 and 4-2, the
 World 7 airship, World 5-8 and 7-3); levels can be named ("World 7 Airship"), goal cards flash as
 a badge, and mario3 has no physiology either.
-All six players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`), and the selected parcel
-is outlined in white on the brain, on the surface and in the volume. All six dashboards build on the same shared code,
+All seven players open on parcel 174 (`7Networks_LH_DorsAttn_Post_3`), and the selected parcel
+is outlined in white on the brain, on the surface and in the volume. All seven dashboards build on the same shared code,
 cndash (`courtois-neuromod/cneuromod.dash.code`). The atlas backgrounds (the MNI template,
 `bg.webp` at WebP q85, and the surface montage `surf_bg.png`) are the same in every player:
 `run-players` moves them to `site/shared/templates/<sha8>/`, one copy per content hash, and

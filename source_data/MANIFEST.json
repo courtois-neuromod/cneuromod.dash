@@ -39,6 +39,11 @@
     "commit": "e4a2cc9fb4e753b4bb91c7587630d112d1231a20",
     "origin": "https://github.com/courtois-neuromod/movie10.dash"
   },
+  "ood_dash": {
+    "ref": "8021054",
+    "commit": "80210549962394a473c64818b50778f88784d579",
+    "origin": "https://github.com/courtois-neuromod/ood.dash"
+  },
   "shinobi_dash": {
     "ref": "6fd9825",
     "commit": "6fd9825c64a585f2e3e469ebb8596231ac4f1cad",

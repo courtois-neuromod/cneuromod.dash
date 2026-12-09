@@ -59,6 +59,12 @@ upstream:
     source: ../movie10.dash
     output_dir: source_data/movie10_dash
     ref: e4a2cc9   # demo player: outline of the selected parcel (cndash fb6dc2e)
+  ood_dash:
+    # Built demo player (output_data/demo_player) and demo bundle (output_data/demo).
+    url: https://github.com/courtois-neuromod/ood.dash
+    source: ../ood.dash
+    output_dir: source_data/ood_dash
+    ref: "8021054"  # demo player: one clip per source, 4:3 pillarboxed, no physio lane (cndash 71081fd)
   shinobi_dash:
     # Built demo player (output_data/demo_player) and demo bundle (output_data/demo).
     url: https://github.com/courtois-neuromod/shinobi.dash
@@ -118,6 +124,15 @@ players:
     player_dir: output_data/demo_player
     bundle_dir: output_data/demo
     max_total_bytes: 9000000       # same budget as movie10.dash demo.max_total_bytes
+    max_file_bytes: 4500000
+  - id: ood                        # served under site/ood/
+    dataset: ood
+    label: ood player
+    caption: "Video and brain activity of participant sub-01, on one clock, with the dialogue as subtitles (none for the silent Chaplin film). One 60 s clip per source (six films and programs), video blurred and silent."
+    upstream: ood_dash
+    player_dir: output_data/demo_player
+    bundle_dir: output_data/demo
+    max_total_bytes: 9000000       # same budget as ood.dash demo.max_total_bytes
     max_file_bytes: 4500000
   - id: shinobi                    # served under site/shinobi/
     dataset: shinobi

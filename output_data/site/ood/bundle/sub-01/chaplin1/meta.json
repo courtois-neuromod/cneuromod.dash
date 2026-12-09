@@ -1,0 +1,29 @@
+{
+ "brain": {
+  "dt_s": 0.3725,
+  "dtype": "int8",
+  "file": "brain.bin",
+  "missing": -128,
+  "n_frames": 41,
+  "n_parcels": 1134,
+  "scale": 0.031496063,
+  "start_s": -0.2
+ },
+ "run": "chaplin1",
+ "segment": "chaplin1",
+ "session": "ses-001",
+ "source": {
+  "brain": {
+   "commits": {
+    "bids": "e6b05a0c73401110bcdbdfd4e15155281b11e66c",
+    "timeseries": "e2ee320c2b55097432f978d7c363d14eddd4e089"
+   }
+  },
+  "demo": {
+   "duration_s": 60,
+   "source_start_s": 120.0,
+   "time_scale": 4
+  }
+ },
+ "subject": "sub-01"
+}

@@ -1,0 +1,320 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 0.438,
+     "label": "That's how you're gonna beat em, Butch.",
+     "onset_s": 5.21,
+     "words": [
+      {
+       "duration_s": 0.094,
+       "onset_s": 5.21,
+       "text": "That's"
+      },
+      {
+       "duration_s": 0.024,
+       "onset_s": 5.312,
+       "text": "how"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 5.338,
+       "text": "you're"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 5.376,
+       "text": "gonna"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 5.434,
+       "text": "beat"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 5.484,
+       "text": "em,"
+      },
+      {
+       "duration_s": 0.124,
+       "onset_s": 5.524,
+       "text": "Butch."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.47,
+     "label": "They keep underestimating you.",
+     "onset_s": 5.89,
+     "words": [
+      {
+       "duration_s": 0.113,
+       "onset_s": 5.89,
+       "text": "They"
+      },
+      {
+       "duration_s": 0.059,
+       "onset_s": 6.034,
+       "text": "keep"
+      },
+      {
+       "duration_s": 0.261,
+       "onset_s": 6.099,
+       "text": "underestimating you."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.5,
+     "label": "flowers on the wall.",
+     "onset_s": 7.895,
+     "words": [
+      {
+       "duration_s": 0.228,
+       "onset_s": 7.895,
+       "text": "flowers"
+      },
+      {
+       "duration_s": 0.056,
+       "onset_s": 8.139,
+       "text": "on"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 8.205,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.146,
+       "onset_s": 8.249,
+       "text": "wall."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.595,
+     "label": "That don't bother me at all.",
+     "onset_s": 8.425,
+     "words": [
+      {
+       "duration_s": 0.082,
+       "onset_s": 8.425,
+       "text": "That"
+      },
+      {
+       "duration_s": 0.078,
+       "onset_s": 8.521,
+       "text": "don't"
+      },
+      {
+       "duration_s": 0.114,
+       "onset_s": 8.607,
+       "text": "bother"
+      },
+      {
+       "duration_s": 0.076,
+       "onset_s": 8.733,
+       "text": "me"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 8.827,
+       "text": "at"
+      },
+      {
+       "duration_s": 0.141,
+       "onset_s": 8.879,
+       "text": "all."
+      }
+     ]
+    },
+    {
+     "duration_s": 1.915,
+     "label": "With the deck of 51, smoking cigarettes and watching Captain Claire.",
+     "onset_s": 9.945,
+     "words": [
+      {
+       "duration_s": 0.096,
+       "onset_s": 9.945,
+       "text": "With"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 10.053,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.082,
+       "onset_s": 10.107,
+       "text": "deck"
+      },
+      {
+       "duration_s": 0.072,
+       "onset_s": 10.197,
+       "text": "of"
+      },
+      {
+       "duration_s": 0.303,
+       "onset_s": 10.287,
+       "text": "51,"
+      },
+      {
+       "duration_s": 0.19,
+       "onset_s": 10.855,
+       "text": "smoking"
+      },
+      {
+       "duration_s": 0.206,
+       "onset_s": 11.065,
+       "text": "cigarettes"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 11.283,
+       "text": "and"
+      },
+      {
+       "duration_s": 0.132,
+       "onset_s": 11.369,
+       "text": "watching"
+      },
+      {
+       "duration_s": 0.122,
+       "onset_s": 11.513,
+       "text": "Captain"
+      },
+      {
+       "duration_s": 0.205,
+       "onset_s": 11.655,
+       "text": "Claire."
+      }
+     ]
+    },
+    {
+     "duration_s": 1.055,
+     "label": "Now don't tell me I've nothing to do.",
+     "onset_s": 12.015,
+     "words": [
+      {
+       "duration_s": 0.09,
+       "onset_s": 12.015,
+       "text": "Now"
+      },
+      {
+       "duration_s": 0.064,
+       "onset_s": 12.115,
+       "text": "don't"
+      },
+      {
+       "duration_s": 0.078,
+       "onset_s": 12.187,
+       "text": "tell"
+      },
+      {
+       "duration_s": 0.155,
+       "onset_s": 12.285,
+       "text": "me"
+      },
+      {
+       "duration_s": 0.124,
+       "onset_s": 12.645,
+       "text": "I've"
+      },
+      {
+       "duration_s": 0.09,
+       "onset_s": 12.777,
+       "text": "nothing"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 12.881,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.141,
+       "onset_s": 12.929,
+       "text": "do."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.404,
+     "label": "It's good to see you.",
+     "onset_s": 13.265,
+     "words": [
+      {
+       "duration_s": 0.11,
+       "onset_s": 13.265,
+       "text": "It's"
+      },
+      {
+       "duration_s": 0.056,
+       "onset_s": 13.385,
+       "text": "good"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 13.453,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 13.499,
+       "text": "see"
+      },
+      {
+       "duration_s": 0.082,
+       "onset_s": 13.587,
+       "text": "you."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.186,
+     "label": "I must go.",
+     "onset_s": 13.687,
+     "words": [
+      {
+       "duration_s": 0.04,
+       "onset_s": 13.687,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.056,
+       "onset_s": 13.731,
+       "text": "must"
+      },
+      {
+       "duration_s": 0.072,
+       "onset_s": 13.801,
+       "text": "go."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.221,
+     "label": "I know",
+     "onset_s": 13.889,
+     "words": [
+      {
+       "duration_s": 0.062,
+       "onset_s": 13.889,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.147,
+       "onset_s": 13.963,
+       "text": "know"
+      }
+     ]
+    }
+   ],
+   "id": "speech",
+   "kind": "interval",
+   "label": "Speech"
+  }
+ ]
+}

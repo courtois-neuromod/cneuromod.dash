@@ -1,0 +1,1085 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 0.09,
+     "label": "Bon!",
+     "onset_s": 0.25,
+     "words": [
+      {
+       "duration_s": 0.09,
+       "onset_s": 0.25,
+       "text": "Bon!"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.47025,
+     "label": "\u00c0 ici, on peut faire ce qu'on veut.",
+     "onset_s": 0.523,
+     "words": [
+      {
+       "duration_s": 0.03525,
+       "onset_s": 0.523,
+       "text": "\u00c0"
+      },
+      {
+       "duration_s": 0.08,
+       "onset_s": 0.57325,
+       "text": "ici,"
+      },
+      {
+       "duration_s": 0.015,
+       "onset_s": 0.66825,
+       "text": "on"
+      },
+      {
+       "duration_s": 0.035,
+       "onset_s": 0.69325,
+       "text": "peut"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 0.73825,
+       "text": "faire"
+      },
+      {
+       "duration_s": 0.01,
+       "onset_s": 0.78825,
+       "text": "ce"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 0.80325,
+       "text": "qu'on"
+      },
+      {
+       "duration_s": 0.105,
+       "onset_s": 0.88825,
+       "text": "veut."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.39025,
+     "label": "Elle viendra pas nous achaler.",
+     "onset_s": 1.00825,
+     "words": [
+      {
+       "duration_s": 0.03,
+       "onset_s": 1.00825,
+       "text": "Elle"
+      },
+      {
+       "duration_s": 0.10025,
+       "onset_s": 1.04325,
+       "text": "viendra"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 1.1585,
+       "text": "pas"
+      },
+      {
+       "duration_s": 0.025,
+       "onset_s": 1.2135,
+       "text": "nous"
+      },
+      {
+       "duration_s": 0.14,
+       "onset_s": 1.2585,
+       "text": "achaler."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.69525,
+     "label": "Elle est trop petite pour venir jusqu'ici.",
+     "onset_s": 1.4085,
+     "words": [
+      {
+       "duration_s": 0.04,
+       "onset_s": 1.4085,
+       "text": "Elle"
+      },
+      {
+       "duration_s": 0.025,
+       "onset_s": 1.4635,
+       "text": "est"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 1.4935,
+       "text": "trop"
+      },
+      {
+       "duration_s": 0.11,
+       "onset_s": 1.5385,
+       "text": "petite"
+      },
+      {
+       "duration_s": 0.03,
+       "onset_s": 1.6585,
+       "text": "pour"
+      },
+      {
+       "duration_s": 0.10025,
+       "onset_s": 1.6935,
+       "text": "venir"
+      },
+      {
+       "duration_s": 0.3,
+       "onset_s": 1.80375,
+       "text": "jusqu'ici."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.8955,
+     "label": "L\u00e0, elle doit pleurer parce que je suis partie avec mes amis.",
+     "onset_s": 2.10875,
+     "words": [
+      {
+       "duration_s": 0.01,
+       "onset_s": 2.10875,
+       "text": "L\u00e0,"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 2.12375,
+       "text": "elle"
+      },
+      {
+       "duration_s": 0.065,
+       "onset_s": 2.19375,
+       "text": "doit"
+      },
+      {
+       "duration_s": 0.14525,
+       "onset_s": 2.26875,
+       "text": "pleurer"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 2.424,
+       "text": "parce"
+      },
+      {
+       "duration_s": 0.02,
+       "onset_s": 2.479,
+       "text": "que"
+      },
+      {
+       "duration_s": 0.01,
+       "onset_s": 2.509,
+       "text": "je"
+      },
+      {
+       "duration_s": 0.035,
+       "onset_s": 2.524,
+       "text": "suis"
+      },
+      {
+       "duration_s": 0.12,
+       "onset_s": 2.569,
+       "text": "partie"
+      },
+      {
+       "duration_s": 0.035,
+       "onset_s": 2.694,
+       "text": "avec"
+      },
+      {
+       "duration_s": 0.065,
+       "onset_s": 2.739,
+       "text": "mes"
+      },
+      {
+       "duration_s": 0.18025,
+       "onset_s": 2.824,
+       "text": "amis."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.41,
+     "label": "C'est nous, ses amis.",
+     "onset_s": 3.01425,
+     "words": [
+      {
+       "duration_s": 0.065,
+       "onset_s": 3.01425,
+       "text": "C'est"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 3.08925,
+       "text": "nous,"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 3.15425,
+       "text": "ses"
+      },
+      {
+       "duration_s": 0.18,
+       "onset_s": 3.24425,
+       "text": "amis."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.37025,
+     "label": "Ben oui, c'est vous deux.",
+     "onset_s": 3.43425,
+     "words": [
+      {
+       "duration_s": 0.05525,
+       "onset_s": 3.43425,
+       "text": "Ben"
+      },
+      {
+       "duration_s": 0.065,
+       "onset_s": 3.5095,
+       "text": "oui,"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 3.5795,
+       "text": "c'est"
+      },
+      {
+       "duration_s": 0.025,
+       "onset_s": 3.6295,
+       "text": "vous"
+      },
+      {
+       "duration_s": 0.14,
+       "onset_s": 3.6645,
+       "text": "deux."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.69025,
+     "label": "Ben moi, j'aime pas \u00e7a quand elle pleure.",
+     "onset_s": 3.8145,
+     "words": [
+      {
+       "duration_s": 0.085,
+       "onset_s": 3.8145,
+       "text": "Ben"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 3.9045,
+       "text": "moi,"
+      },
+      {
+       "duration_s": 0.08525,
+       "onset_s": 3.9745,
+       "text": "j'aime"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 4.06975,
+       "text": "pas"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 4.12975,
+       "text": "\u00e7a"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 4.17975,
+       "text": "quand"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 4.22975,
+       "text": "elle"
+      },
+      {
+       "duration_s": 0.215,
+       "onset_s": 4.28975,
+       "text": "pleure."
+      }
+     ]
+    },
+    {
+     "duration_s": 1.0755,
+     "label": "Des fois, elle pleure longtemps, mais des fois, elle arr\u00eate d'un coup.",
+     "onset_s": 4.51475,
+     "words": [
+      {
+       "duration_s": 0.055,
+       "onset_s": 4.51475,
+       "text": "Des"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 4.57975,
+       "text": "fois,"
+      },
+      {
+       "duration_s": 0.03525,
+       "onset_s": 4.62975,
+       "text": "elle"
+      },
+      {
+       "duration_s": 0.1,
+       "onset_s": 4.675,
+       "text": "pleure"
+      },
+      {
+       "duration_s": 0.13,
+       "onset_s": 4.785,
+       "text": "longtemps,"
+      },
+      {
+       "duration_s": 0.1,
+       "onset_s": 4.925,
+       "text": "mais"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 5.03,
+       "text": "des"
+      },
+      {
+       "duration_s": 0.065,
+       "onset_s": 5.085,
+       "text": "fois,"
+      },
+      {
+       "duration_s": 0.02,
+       "onset_s": 5.16,
+       "text": "elle"
+      },
+      {
+       "duration_s": 0.10025,
+       "onset_s": 5.19,
+       "text": "arr\u00eate"
+      },
+      {
+       "duration_s": 0.075,
+       "onset_s": 5.30025,
+       "text": "d'un"
+      },
+      {
+       "duration_s": 0.2,
+       "onset_s": 5.39025,
+       "text": "coup."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.77525,
+     "label": "Oh, t'aimerais pas \u00e7a, toi, quand elle pleure la nuit.",
+     "onset_s": 5.60525,
+     "words": [
+      {
+       "duration_s": 0.04,
+       "onset_s": 5.60525,
+       "text": "Oh,"
+      },
+      {
+       "duration_s": 0.125,
+       "onset_s": 5.65025,
+       "text": "t'aimerais"
+      },
+      {
+       "duration_s": 0.05025,
+       "onset_s": 5.78025,
+       "text": "pas"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 5.8355,
+       "text": "\u00e7a,"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 5.8855,
+       "text": "toi,"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 5.9355,
+       "text": "quand"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 6.0155,
+       "text": "elle"
+      },
+      {
+       "duration_s": 0.115,
+       "onset_s": 6.0705,
+       "text": "pleure"
+      },
+      {
+       "duration_s": 0.065,
+       "onset_s": 6.1955,
+       "text": "la"
+      },
+      {
+       "duration_s": 0.11,
+       "onset_s": 6.2705,
+       "text": "nuit."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.14525,
+     "label": "Elle crie!",
+     "onset_s": 6.3955,
+     "words": [
+      {
+       "duration_s": 0.09025,
+       "onset_s": 6.3955,
+       "text": "Elle"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 6.49575,
+       "text": "crie!"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.4555,
+     "label": "Moi, \u00e7a me fait rien, je suis habitu\u00e9e.",
+     "onset_s": 6.79575,
+     "words": [
+      {
+       "duration_s": 0.03525,
+       "onset_s": 6.79575,
+       "text": "Moi,"
+      },
+      {
+       "duration_s": 0.015,
+       "onset_s": 6.841,
+       "text": "\u00e7a"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 6.861,
+       "text": "me"
+      },
+      {
+       "duration_s": 0.03,
+       "onset_s": 6.906,
+       "text": "fait"
+      },
+      {
+       "duration_s": 0.025,
+       "onset_s": 6.941,
+       "text": "rien,"
+      },
+      {
+       "duration_s": 0.025,
+       "onset_s": 6.971,
+       "text": "je"
+      },
+      {
+       "duration_s": 0.025,
+       "onset_s": 7.001,
+       "text": "suis"
+      },
+      {
+       "duration_s": 0.22025,
+       "onset_s": 7.031,
+       "text": "habitu\u00e9e."
+      }
+     ]
+    },
+    {
+     "duration_s": 1.05625,
+     "label": "Je me r\u00e9veille un peu, puis je tombe rendormie.",
+     "onset_s": 7.26125,
+     "words": [
+      {
+       "duration_s": 0.03525,
+       "onset_s": 7.26125,
+       "text": "Je"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 7.3065,
+       "text": "me"
+      },
+      {
+       "duration_s": 0.105,
+       "onset_s": 7.3665,
+       "text": "r\u00e9veille"
+      },
+      {
+       "duration_s": 0.035,
+       "onset_s": 7.50175,
+       "text": "un"
+      },
+      {
+       "duration_s": 0.13,
+       "onset_s": 7.54675,
+       "text": "peu,"
+      },
+      {
+       "duration_s": 0.07525,
+       "onset_s": 7.68675,
+       "text": "puis"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 7.772,
+       "text": "je"
+      },
+      {
+       "duration_s": 0.16025,
+       "onset_s": 7.827,
+       "text": "tombe"
+      },
+      {
+       "duration_s": 0.31525,
+       "onset_s": 8.00225,
+       "text": "rendormie."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.4805,
+     "label": "De qui vous parlez comme \u00e7a?",
+     "onset_s": 8.3225,
+     "words": [
+      {
+       "duration_s": 0.025,
+       "onset_s": 8.3225,
+       "text": "De"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 8.3525,
+       "text": "qui"
+      },
+      {
+       "duration_s": 0.03525,
+       "onset_s": 8.4025,
+       "text": "vous"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 8.44775,
+       "text": "parlez"
+      },
+      {
+       "duration_s": 0.055,
+       "onset_s": 8.52775,
+       "text": "comme"
+      },
+      {
+       "duration_s": 0.21525,
+       "onset_s": 8.58775,
+       "text": "\u00e7a?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.3405,
+     "label": "Qui est-ce qui pleure la nuit?",
+     "onset_s": 8.813,
+     "words": [
+      {
+       "duration_s": 0.02,
+       "onset_s": 8.813,
+       "text": "Qui"
+      },
+      {
+       "duration_s": 0.04025,
+       "onset_s": 8.843,
+       "text": "est-ce"
+      },
+      {
+       "duration_s": 0.03,
+       "onset_s": 8.88825,
+       "text": "qui"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 8.92325,
+       "text": "pleure"
+      },
+      {
+       "duration_s": 0.015,
+       "onset_s": 8.99825,
+       "text": "la"
+      },
+      {
+       "duration_s": 0.12525,
+       "onset_s": 9.02825,
+       "text": "nuit?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.3755,
+     "label": "Ma petite s\u0153ur!",
+     "onset_s": 9.1685,
+     "words": [
+      {
+       "duration_s": 0.035,
+       "onset_s": 9.1685,
+       "text": "Ma"
+      },
+      {
+       "duration_s": 0.09525,
+       "onset_s": 9.2435,
+       "text": "petite"
+      },
+      {
+       "duration_s": 0.20025,
+       "onset_s": 9.34375,
+       "text": "s\u0153ur!"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.4805,
+     "label": "Ah, ta petite s\u0153ur Sosie!",
+     "onset_s": 9.564,
+     "words": [
+      {
+       "duration_s": 0.055,
+       "onset_s": 9.564,
+       "text": "Ah,"
+      },
+      {
+       "duration_s": 0.015,
+       "onset_s": 9.624,
+       "text": "ta"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 9.644,
+       "text": "petite"
+      },
+      {
+       "duration_s": 0.05525,
+       "onset_s": 9.719,
+       "text": "s\u0153ur"
+      },
+      {
+       "duration_s": 0.26525,
+       "onset_s": 9.77925,
+       "text": "Sosie!"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.32025,
+     "label": "Elle a quel \u00e2ge maintenant?",
+     "onset_s": 10.0545,
+     "words": [
+      {
+       "duration_s": 0.03,
+       "onset_s": 10.0545,
+       "text": "Elle"
+      },
+      {
+       "duration_s": 0.005,
+       "onset_s": 10.0945,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 10.1045,
+       "text": "quel"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 10.1495,
+       "text": "\u00e2ge"
+      },
+      {
+       "duration_s": 0.16525,
+       "onset_s": 10.2095,
+       "text": "maintenant?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.3805,
+     "label": "Elle a un an et demi.",
+     "onset_s": 10.38975,
+     "words": [
+      {
+       "duration_s": 0.03,
+       "onset_s": 10.38975,
+       "text": "Elle"
+      },
+      {
+       "duration_s": 0.03025,
+       "onset_s": 10.43975,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.025,
+       "onset_s": 10.535,
+       "text": "un"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 10.58,
+       "text": "an"
+      },
+      {
+       "duration_s": 0.03025,
+       "onset_s": 10.65,
+       "text": "et"
+      },
+      {
+       "duration_s": 0.085,
+       "onset_s": 10.68525,
+       "text": "demi."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.25025,
+     "label": "Oh, moi, elle \u00e9tait pas grande",
+     "onset_s": 10.93225,
+     "words": [
+      {
+       "duration_s": 0.035,
+       "onset_s": 10.93225,
+       "text": "Oh,"
+      },
+      {
+       "duration_s": 0.02,
+       "onset_s": 10.97225,
+       "text": "moi,"
+      },
+      {
+       "duration_s": 0.025,
+       "onset_s": 10.99725,
+       "text": "elle"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 11.03225,
+       "text": "\u00e9tait"
+      },
+      {
+       "duration_s": 0.02525,
+       "onset_s": 11.08725,
+       "text": "pas"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 11.1225,
+       "text": "grande"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.335,
+     "label": "la derni\u00e8re fois que je l'ai vue.",
+     "onset_s": 11.1875,
+     "words": [
+      {
+       "duration_s": 0.02,
+       "onset_s": 11.1875,
+       "text": "la"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 11.2125,
+       "text": "derni\u00e8re"
+      },
+      {
+       "duration_s": 0.025,
+       "onset_s": 11.2825,
+       "text": "fois"
+      },
+      {
+       "duration_s": 0.02,
+       "onset_s": 11.3125,
+       "text": "que"
+      },
+      {
+       "duration_s": 0.02,
+       "onset_s": 11.3375,
+       "text": "je"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 11.3675,
+       "text": "l'ai"
+      },
+      {
+       "duration_s": 0.11,
+       "onset_s": 11.4125,
+       "text": "vue."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.23525,
+     "label": "Elle marchait pas encore.",
+     "onset_s": 11.5375,
+     "words": [
+      {
+       "duration_s": 0.02525,
+       "onset_s": 11.5375,
+       "text": "Elle"
+      },
+      {
+       "duration_s": 0.055,
+       "onset_s": 11.56775,
+       "text": "marchait"
+      },
+      {
+       "duration_s": 0.025,
+       "onset_s": 11.63275,
+       "text": "pas"
+      },
+      {
+       "duration_s": 0.105,
+       "onset_s": 11.66775,
+       "text": "encore."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.45025,
+     "label": "Elle est pas grande encore.",
+     "onset_s": 11.78775,
+     "words": [
+      {
+       "duration_s": 0.03,
+       "onset_s": 11.78775,
+       "text": "Elle"
+      },
+      {
+       "duration_s": 0.03,
+       "onset_s": 11.83775,
+       "text": "est"
+      },
+      {
+       "duration_s": 0.055,
+       "onset_s": 11.87275,
+       "text": "pas"
+      },
+      {
+       "duration_s": 0.12525,
+       "onset_s": 11.93275,
+       "text": "grande"
+      },
+      {
+       "duration_s": 0.165,
+       "onset_s": 12.073,
+       "text": "encore."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.175,
+     "label": "Elle m'arrive ici.",
+     "onset_s": 12.253,
+     "words": [
+      {
+       "duration_s": 0.025,
+       "onset_s": 12.253,
+       "text": "Elle"
+      },
+      {
+       "duration_s": 0.095,
+       "onset_s": 12.288,
+       "text": "m'arrive"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 12.388,
+       "text": "ici."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.43525,
+     "label": "Elle est haute comme \u00e7a.",
+     "onset_s": 12.433,
+     "words": [
+      {
+       "duration_s": 0.12025,
+       "onset_s": 12.433,
+       "text": "Elle"
+      },
+      {
+       "duration_s": 0.065,
+       "onset_s": 12.57325,
+       "text": "est"
+      },
+      {
+       "duration_s": 0.09,
+       "onset_s": 12.66325,
+       "text": "haute"
+      },
+      {
+       "duration_s": 0.08,
+       "onset_s": 12.76325,
+       "text": "comme"
+      },
+      {
+       "duration_s": 0.02,
+       "onset_s": 12.84825,
+       "text": "\u00e7a."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.5755,
+     "label": "Elle est m\u00eame pas haute comme la table.",
+     "onset_s": 12.88825,
+     "words": [
+      {
+       "duration_s": 0.06025,
+       "onset_s": 12.88825,
+       "text": "Elle"
+      },
+      {
+       "duration_s": 0.015,
+       "onset_s": 12.9735,
+       "text": "est"
+      },
+      {
+       "duration_s": 0.1,
+       "onset_s": 12.9985,
+       "text": "m\u00eame"
+      },
+      {
+       "duration_s": 0.045,
+       "onset_s": 13.1085,
+       "text": "pas"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 13.1635,
+       "text": "haute"
+      },
+      {
+       "duration_s": 0.05,
+       "onset_s": 13.2285,
+       "text": "comme"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 13.2835,
+       "text": "la"
+      },
+      {
+       "duration_s": 0.11025,
+       "onset_s": 13.3535,
+       "text": "table."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.28,
+     "label": "Mais elle marche.",
+     "onset_s": 13.47375,
+     "words": [
+      {
+       "duration_s": 0.04,
+       "onset_s": 13.47375,
+       "text": "Mais"
+      },
+      {
+       "duration_s": 0.025,
+       "onset_s": 13.53375,
+       "text": "elle"
+      },
+      {
+       "duration_s": 0.185,
+       "onset_s": 13.56875,
+       "text": "marche."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.42525,
+     "label": "C'est un petit bolide.",
+     "onset_s": 13.76375,
+     "words": [
+      {
+       "duration_s": 0.035,
+       "onset_s": 13.76375,
+       "text": "C'est"
+      },
+      {
+       "duration_s": 0.03025,
+       "onset_s": 13.80875,
+       "text": "un"
+      },
+      {
+       "duration_s": 0.075,
+       "onset_s": 13.849,
+       "text": "petit"
+      },
+      {
+       "duration_s": 0.255,
+       "onset_s": 13.934,
+       "text": "bolide."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.7055,
+     "label": "Elle court partout, l\u00e0, \u00e0 toute vitesse.",
+     "onset_s": 14.194,
+     "words": [
+      {
+       "duration_s": 0.035,
+       "onset_s": 14.194,
+       "text": "Elle"
+      },
+      {
+       "duration_s": 0.06525,
+       "onset_s": 14.244,
+       "text": "court"
+      },
+      {
+       "duration_s": 0.14,
+       "onset_s": 14.31925,
+       "text": "partout,"
+      },
+      {
+       "duration_s": 0.065,
+       "onset_s": 14.47425,
+       "text": "l\u00e0,"
+      },
+      {
+       "duration_s": 0.015,
+       "onset_s": 14.55425,
+       "text": "\u00e0"
+      },
+      {
+       "duration_s": 0.035,
+       "onset_s": 14.57425,
+       "text": "toute"
+      },
+      {
+       "duration_s": 0.28025,
+       "onset_s": 14.61925,
+       "text": "vitesse."
+      }
+     ]
+    }
+   ],
+   "id": "speech",
+   "kind": "interval",
+   "label": "Speech"
+  }
+ ]
+}

@@ -1,0 +1,894 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 0.455,
+     "label": "I had lunch today.",
+     "onset_s": 0.1725,
+     "words": [
+      {
+       "duration_s": 0.096,
+       "onset_s": 0.1725,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 0.2805,
+       "text": "had"
+      },
+      {
+       "duration_s": 0.102,
+       "onset_s": 0.3425,
+       "text": "lunch"
+      },
+      {
+       "duration_s": 0.159,
+       "onset_s": 0.4685,
+       "text": "today."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.744,
+     "label": "I am a third generation Emily, contacting",
+     "onset_s": 0.8025,
+     "words": [
+      {
+       "duration_s": 0.096,
+       "onset_s": 0.8025,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 0.9105,
+       "text": "am"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 0.9485,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.064,
+       "onset_s": 0.9865,
+       "text": "third"
+      },
+      {
+       "duration_s": 0.152,
+       "onset_s": 1.0665,
+       "text": "generation"
+      },
+      {
+       "duration_s": 0.13,
+       "onset_s": 1.2405,
+       "text": "Emily,"
+      },
+      {
+       "duration_s": 0.15,
+       "onset_s": 1.3965,
+       "text": "contacting"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.788,
+     "label": "you from 227 years into your future.",
+     "onset_s": 1.5545,
+     "words": [
+      {
+       "duration_s": 0.06,
+       "onset_s": 1.5545,
+       "text": "you"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 1.6285,
+       "text": "from"
+      },
+      {
+       "duration_s": 0.33,
+       "onset_s": 1.6925,
+       "text": "227"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 2.0425,
+       "text": "years"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 2.1045,
+       "text": "into"
+      },
+      {
+       "duration_s": 0.056,
+       "onset_s": 2.1625,
+       "text": "your"
+      },
+      {
+       "duration_s": 0.112,
+       "onset_s": 2.2305,
+       "text": "future."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.416,
+     "label": "And I would like you to know that",
+     "onset_s": 2.3725,
+     "words": [
+      {
+       "duration_s": 0.07,
+       "onset_s": 2.3725,
+       "text": "And"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 2.4525,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 2.4885,
+       "text": "would"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 2.5425,
+       "text": "like"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 2.5945,
+       "text": "you"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 2.6365,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 2.6845,
+       "text": "know"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 2.7345,
+       "text": "that"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.712,
+     "label": "everything is going well in the transfer and cloning",
+     "onset_s": 2.8005,
+     "words": [
+      {
+       "duration_s": 0.076,
+       "onset_s": 2.8005,
+       "text": "everything"
+      },
+      {
+       "duration_s": 0.058,
+       "onset_s": 2.8945,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.062,
+       "onset_s": 2.9625,
+       "text": "going"
+      },
+      {
+       "duration_s": 0.09,
+       "onset_s": 3.0385,
+       "text": "well"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 3.1505,
+       "text": "in"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 3.1985,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.11,
+       "onset_s": 3.2445,
+       "text": "transfer"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 3.3685,
+       "text": "and"
+      },
+      {
+       "duration_s": 0.096,
+       "onset_s": 3.4165,
+       "text": "cloning"
+      }
+     ]
+    },
+    {
+     "duration_s": 1.115,
+     "label": "process, with very few signs of mental deterioration.",
+     "onset_s": 3.5225,
+     "words": [
+      {
+       "duration_s": 0.146,
+       "onset_s": 3.5225,
+       "text": "process,"
+      },
+      {
+       "duration_s": 0.088,
+       "onset_s": 3.7105,
+       "text": "with"
+      },
+      {
+       "duration_s": 0.082,
+       "onset_s": 3.8105,
+       "text": "very"
+      },
+      {
+       "duration_s": 0.072,
+       "onset_s": 3.9125,
+       "text": "few"
+      },
+      {
+       "duration_s": 0.12,
+       "onset_s": 3.9985,
+       "text": "signs"
+      },
+      {
+       "duration_s": 0.058,
+       "onset_s": 4.1305,
+       "text": "of"
+      },
+      {
+       "duration_s": 0.126,
+       "onset_s": 4.2005,
+       "text": "mental"
+      },
+      {
+       "duration_s": 0.293,
+       "onset_s": 4.3445,
+       "text": "deterioration."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.325,
+     "label": "That Grandma?",
+     "onset_s": 4.9425,
+     "words": [
+      {
+       "duration_s": 0.102,
+       "onset_s": 4.9425,
+       "text": "That"
+      },
+      {
+       "duration_s": 0.209,
+       "onset_s": 5.0585,
+       "text": "Grandma?"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.224,
+     "label": "No, Emily.",
+     "onset_s": 5.3425,
+     "words": [
+      {
+       "duration_s": 0.09,
+       "onset_s": 5.3425,
+       "text": "No,"
+      },
+      {
+       "duration_s": 0.124,
+       "onset_s": 5.4425,
+       "text": "Emily."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.3975,
+     "label": "I am not your grandmother.",
+     "onset_s": 5.5945,
+     "words": [
+      {
+       "duration_s": 0.05,
+       "onset_s": 5.5945,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 5.6485,
+       "text": "am"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 5.6945,
+       "text": "not"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 5.7365,
+       "text": "your"
+      },
+      {
+       "duration_s": 0.2075,
+       "onset_s": 5.7845,
+       "text": "grandmother."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.5745,
+     "label": "In a sense, you are mine.",
+     "onset_s": 6.0385,
+     "words": [
+      {
+       "duration_s": 0.0865,
+       "onset_s": 6.0385,
+       "text": "In"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 6.135,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.122,
+       "onset_s": 6.179,
+       "text": "sense,"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 6.333,
+       "text": "you"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 6.391,
+       "text": "are"
+      },
+      {
+       "duration_s": 0.176,
+       "onset_s": 6.437,
+       "text": "mine."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.292,
+     "label": "I am Emily.",
+     "onset_s": 6.659,
+     "words": [
+      {
+       "duration_s": 0.068,
+       "onset_s": 6.659,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 6.731,
+       "text": "am"
+      },
+      {
+       "duration_s": 0.174,
+       "onset_s": 6.777,
+       "text": "Emily."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.214,
+     "label": "Emily.",
+     "onset_s": 6.993,
+     "words": [
+      {
+       "duration_s": 0.214,
+       "onset_s": 6.993,
+       "text": "Emily."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.762,
+     "label": "For those who cannot afford the cloning process, many of",
+     "onset_s": 7.251,
+     "words": [
+      {
+       "duration_s": 0.078,
+       "onset_s": 7.251,
+       "text": "For"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 7.337,
+       "text": "those"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 7.395,
+       "text": "who"
+      },
+      {
+       "duration_s": 0.068,
+       "onset_s": 7.431,
+       "text": "cannot"
+      },
+      {
+       "duration_s": 0.064,
+       "onset_s": 7.507,
+       "text": "afford"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 7.583,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.088,
+       "onset_s": 7.621,
+       "text": "cloning"
+      },
+      {
+       "duration_s": 0.138,
+       "onset_s": 7.717,
+       "text": "process,"
+      },
+      {
+       "duration_s": 0.074,
+       "onset_s": 7.895,
+       "text": "many"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 7.977,
+       "text": "of"
+      }
+     ]
+    },
+    {
+     "duration_s": 1.018,
+     "label": "our elderly undergo a full digital transfer of consciousness, where they",
+     "onset_s": 8.019,
+     "words": [
+      {
+       "duration_s": 0.04,
+       "onset_s": 8.019,
+       "text": "our"
+      },
+      {
+       "duration_s": 0.098,
+       "onset_s": 8.067,
+       "text": "elderly"
+      },
+      {
+       "duration_s": 0.096,
+       "onset_s": 8.175,
+       "text": "undergo"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 8.283,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 8.329,
+       "text": "full"
+      },
+      {
+       "duration_s": 0.094,
+       "onset_s": 8.417,
+       "text": "digital"
+      },
+      {
+       "duration_s": 0.124,
+       "onset_s": 8.533,
+       "text": "transfer"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 8.671,
+       "text": "of"
+      },
+      {
+       "duration_s": 0.196,
+       "onset_s": 8.719,
+       "text": "consciousness,"
+      },
+      {
+       "duration_s": 0.058,
+       "onset_s": 8.945,
+       "text": "where"
+      },
+      {
+       "duration_s": 0.028,
+       "onset_s": 9.009,
+       "text": "they"
+      }
+     ]
+    },
+    {
+     "duration_s": 1.096,
+     "label": "can experience a safe, extended lifespan of hundreds of years.",
+     "onset_s": 9.041,
+     "words": [
+      {
+       "duration_s": 0.044,
+       "onset_s": 9.041,
+       "text": "can"
+      },
+      {
+       "duration_s": 0.098,
+       "onset_s": 9.095,
+       "text": "experience"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 9.219,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.108,
+       "onset_s": 9.287,
+       "text": "safe,"
+      },
+      {
+       "duration_s": 0.12,
+       "onset_s": 9.415,
+       "text": "extended"
+      },
+      {
+       "duration_s": 0.172,
+       "onset_s": 9.555,
+       "text": "lifespan"
+      },
+      {
+       "duration_s": 0.076,
+       "onset_s": 9.751,
+       "text": "of"
+      },
+      {
+       "duration_s": 0.086,
+       "onset_s": 9.841,
+       "text": "hundreds"
+      },
+      {
+       "duration_s": 0.062,
+       "onset_s": 9.931,
+       "text": "of"
+      },
+      {
+       "duration_s": 0.128,
+       "onset_s": 10.009,
+       "text": "years."
+      }
+     ]
+    },
+    {
+     "duration_s": 1.228,
+     "label": "Our grandfather's digital consciousness currently resides in this cube where I upload",
+     "onset_s": 10.171,
+     "words": [
+      {
+       "duration_s": 0.074,
+       "onset_s": 10.171,
+       "text": "Our"
+      },
+      {
+       "duration_s": 0.174,
+       "onset_s": 10.255,
+       "text": "grandfather's"
+      },
+      {
+       "duration_s": 0.072,
+       "onset_s": 10.437,
+       "text": "digital"
+      },
+      {
+       "duration_s": 0.208,
+       "onset_s": 10.527,
+       "text": "consciousness"
+      },
+      {
+       "duration_s": 0.1,
+       "onset_s": 10.765,
+       "text": "currently"
+      },
+      {
+       "duration_s": 0.092,
+       "onset_s": 10.885,
+       "text": "resides"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 10.991,
+       "text": "in"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 11.031,
+       "text": "this"
+      },
+      {
+       "duration_s": 0.122,
+       "onset_s": 11.077,
+       "text": "cube"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 11.217,
+       "text": "where"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 11.277,
+       "text": "I"
+      },
+      {
+       "duration_s": 0.08,
+       "onset_s": 11.319,
+       "text": "upload"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.9335,
+     "label": "the latest films and books for him to enjoy every week.",
+     "onset_s": 11.407,
+     "words": [
+      {
+       "duration_s": 0.036,
+       "onset_s": 11.407,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.076,
+       "onset_s": 11.449,
+       "text": "latest"
+      },
+      {
+       "duration_s": 0.088,
+       "onset_s": 11.545,
+       "text": "films"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 11.639,
+       "text": "and"
+      },
+      {
+       "duration_s": 0.086,
+       "onset_s": 11.687,
+       "text": "books"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 11.789,
+       "text": "for"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 11.839,
+       "text": "him"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 11.887,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.14,
+       "onset_s": 11.937,
+       "text": "enjoy"
+      },
+      {
+       "duration_s": 0.098,
+       "onset_s": 12.111,
+       "text": "every"
+      },
+      {
+       "duration_s": 0.1135,
+       "onset_s": 12.227,
+       "text": "week."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.2345,
+     "label": "Grandpa.",
+     "onset_s": 12.369,
+     "words": [
+      {
+       "duration_s": 0.2345,
+       "onset_s": 12.369,
+       "text": "Grandpa."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.74,
+     "label": "We are also able to download correspondence from him.",
+     "onset_s": 12.6355,
+     "words": [
+      {
+       "duration_s": 0.054,
+       "onset_s": 12.6355,
+       "text": "We"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 12.6935,
+       "text": "are"
+      },
+      {
+       "duration_s": 0.06,
+       "onset_s": 12.7395,
+       "text": "also"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 12.8135,
+       "text": "able"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 12.8695,
+       "text": "to"
+      },
+      {
+       "duration_s": 0.092,
+       "onset_s": 12.9115,
+       "text": "download"
+      },
+      {
+       "duration_s": 0.182,
+       "onset_s": 13.0155,
+       "text": "correspondence"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 13.2075,
+       "text": "from"
+      },
+      {
+       "duration_s": 0.124,
+       "onset_s": 13.2515,
+       "text": "him."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.944,
+     "label": "Over 1000 letters were received during his first hour in storage.",
+     "onset_s": 13.4115,
+     "words": [
+      {
+       "duration_s": 0.088,
+       "onset_s": 13.4115,
+       "text": "Over"
+      },
+      {
+       "duration_s": 0.146,
+       "onset_s": 13.5135,
+       "text": "1000"
+      },
+      {
+       "duration_s": 0.078,
+       "onset_s": 13.6735,
+       "text": "letters"
+      },
+      {
+       "duration_s": 0.036,
+       "onset_s": 13.7595,
+       "text": "were"
+      },
+      {
+       "duration_s": 0.064,
+       "onset_s": 13.8015,
+       "text": "received"
+      },
+      {
+       "duration_s": 0.056,
+       "onset_s": 13.8815,
+       "text": "during"
+      },
+      {
+       "duration_s": 0.044,
+       "onset_s": 13.9475,
+       "text": "his"
+      },
+      {
+       "duration_s": 0.072,
+       "onset_s": 13.9995,
+       "text": "first"
+      },
+      {
+       "duration_s": 0.058,
+       "onset_s": 14.0895,
+       "text": "hour"
+      },
+      {
+       "duration_s": 0.038,
+       "onset_s": 14.1575,
+       "text": "in"
+      },
+      {
+       "duration_s": 0.154,
+       "onset_s": 14.2015,
+       "text": "storage."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.6085,
+     "label": "As this was approximately four years time inside the cube.",
+     "onset_s": 14.3915,
+     "words": [
+      {
+       "duration_s": 0.064,
+       "onset_s": 14.3915,
+       "text": "As"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 14.4615,
+       "text": "this"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 14.5015,
+       "text": "was"
+      },
+      {
+       "duration_s": 0.154,
+       "onset_s": 14.5495,
+       "text": "approximately"
+      },
+      {
+       "duration_s": 0.064,
+       "onset_s": 14.7155,
+       "text": "four"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 14.7935,
+       "text": "years"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 14.8495,
+       "text": "time"
+      },
+      {
+       "duration_s": 0.076,
+       "onset_s": 14.9155,
+       "text": "inside"
+      },
+      {
+       "duration_s": 0.0005,
+       "onset_s": 14.9995,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.0,
+       "onset_s": 15.0,
+       "text": "cube."
+      }
+     ]
+    }
+   ],
+   "id": "speech",
+   "kind": "interval",
+   "label": "Speech"
+  }
+ ]
+}

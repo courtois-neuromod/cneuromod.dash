@@ -1,0 +1,216 @@
+{
+ "format_version": "0.8.0",
+ "group_label": "Source",
+ "groups": [
+  {
+   "id": "chaplin",
+   "label": "The Pawn Shop (Charlie Chaplin, 1916)",
+   "segments": [
+    "chaplin1"
+   ]
+  },
+  {
+   "id": "mononoke",
+   "label": "Princess Mononoke",
+   "segments": [
+    "mononoke1"
+   ]
+  },
+  {
+   "id": "passepartout",
+   "label": "Passe-Partout",
+   "segments": [
+    "passepartout1"
+   ]
+  },
+  {
+   "id": "planetearth",
+   "label": "Planet Earth (Mountains)",
+   "segments": [
+    "planetearth1"
+   ]
+  },
+  {
+   "id": "pulpfiction",
+   "label": "Pulp Fiction",
+   "segments": [
+    "pulpfiction1"
+   ]
+  },
+  {
+   "id": "wot",
+   "label": "World of Tomorrow",
+   "segments": [
+    "wot1"
+   ]
+  }
+ ],
+ "kind": "demo",
+ "runs": [
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": false
+   },
+   "path": "sub-01/chaplin1",
+   "run": "chaplin1",
+   "segment": "chaplin1",
+   "session": "ses-001",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": false
+   },
+   "path": "sub-01/mononoke1",
+   "run": "mononoke1",
+   "segment": "mononoke1",
+   "session": "ses-001",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": false
+   },
+   "path": "sub-01/passepartout1",
+   "run": "passepartout1",
+   "segment": "passepartout1",
+   "session": "ses-001",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": false
+   },
+   "path": "sub-01/planetearth1",
+   "run": "planetearth1",
+   "segment": "planetearth1",
+   "session": "ses-002",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": false
+   },
+   "path": "sub-01/pulpfiction1",
+   "run": "pulpfiction1",
+   "segment": "pulpfiction1",
+   "session": "ses-002",
+   "subject": "sub-01"
+  },
+  {
+   "lanes": {
+    "brain": true,
+    "gaze": false,
+    "physio": false
+   },
+   "path": "sub-01/wot1",
+   "run": "wot1",
+   "segment": "wot1",
+   "session": "ses-002",
+   "subject": "sub-01"
+  }
+ ],
+ "segments": [
+  {
+   "audio_envelope": "stim/chaplin1/audio_envelope.json",
+   "duration_s": 15.0,
+   "events": "stim/chaplin1/events.json",
+   "fps": 30.0,
+   "group": "chaplin",
+   "has_audio": false,
+   "height": 240,
+   "id": "chaplin1",
+   "label": "Part 1",
+   "source_start_s": 120.0,
+   "video": "stim/chaplin1/video.mp4",
+   "width": 426
+  },
+  {
+   "audio_envelope": "stim/mononoke1/audio_envelope.json",
+   "duration_s": 15.0,
+   "events": "stim/mononoke1/events.json",
+   "fps": 30.0,
+   "group": "mononoke",
+   "has_audio": false,
+   "height": 240,
+   "id": "mononoke1",
+   "label": "Part 1",
+   "source_start_s": 270.0,
+   "video": "stim/mononoke1/video.mp4",
+   "width": 426
+  },
+  {
+   "audio_envelope": "stim/passepartout1/audio_envelope.json",
+   "duration_s": 15.0,
+   "events": "stim/passepartout1/events.json",
+   "fps": 30.0,
+   "group": "passepartout",
+   "has_audio": false,
+   "height": 240,
+   "id": "passepartout1",
+   "label": "Part 1",
+   "source_start_s": 270.0,
+   "video": "stim/passepartout1/video.mp4",
+   "width": 426
+  },
+  {
+   "audio_envelope": "stim/planetearth1/audio_envelope.json",
+   "duration_s": 15.0,
+   "events": "stim/planetearth1/events.json",
+   "fps": 30.0,
+   "group": "planetearth",
+   "has_audio": false,
+   "height": 240,
+   "id": "planetearth1",
+   "label": "Part 1",
+   "source_start_s": 60.0,
+   "video": "stim/planetearth1/video.mp4",
+   "width": 426
+  },
+  {
+   "audio_envelope": "stim/pulpfiction1/audio_envelope.json",
+   "duration_s": 15.0,
+   "events": "stim/pulpfiction1/events.json",
+   "fps": 30.0,
+   "group": "pulpfiction",
+   "has_audio": false,
+   "height": 240,
+   "id": "pulpfiction1",
+   "label": "Part 1",
+   "source_start_s": 180.0,
+   "video": "stim/pulpfiction1/video.mp4",
+   "width": 426
+  },
+  {
+   "audio_envelope": "stim/wot1/audio_envelope.json",
+   "duration_s": 15.0,
+   "events": "stim/wot1/events.json",
+   "fps": 30.0,
+   "group": "wot",
+   "has_audio": false,
+   "height": 240,
+   "id": "wot1",
+   "label": "Part 1",
+   "source_start_s": 60.0,
+   "video": "stim/wot1/video.mp4",
+   "width": 426
+  }
+ ],
+ "subjects": [
+  {
+   "atlas": "atlas/sub-01",
+   "id": "sub-01"
+  }
+ ],
+ "time_scale": 4
+}

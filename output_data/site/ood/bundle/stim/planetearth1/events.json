@@ -1,0 +1,447 @@
+{
+ "duration_s": 15.0,
+ "tracks": [
+  {
+   "events": [
+    {
+     "duration_s": 0.846,
+     "label": "This one, Erta Ale, is today the",
+     "onset_s": 1.7375,
+     "words": [
+      {
+       "duration_s": 0.096,
+       "onset_s": 1.7375,
+       "text": "This"
+      },
+      {
+       "duration_s": 0.106,
+       "onset_s": 1.8455,
+       "text": "one,"
+      },
+      {
+       "duration_s": 0.126,
+       "onset_s": 1.9795,
+       "text": "Erta"
+      },
+      {
+       "duration_s": 0.156,
+       "onset_s": 2.1215,
+       "text": "Ale,"
+      },
+      {
+       "duration_s": 0.07,
+       "onset_s": 2.3075,
+       "text": "is"
+      },
+      {
+       "duration_s": 0.098,
+       "onset_s": 2.3875,
+       "text": "today"
+      },
+      {
+       "duration_s": 0.072,
+       "onset_s": 2.5115,
+       "text": "the"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.876,
+     "label": "longest continually erupting volcano on the planet.",
+     "onset_s": 2.5955,
+     "words": [
+      {
+       "duration_s": 0.154,
+       "onset_s": 2.5955,
+       "text": "longest"
+      },
+      {
+       "duration_s": 0.164,
+       "onset_s": 2.7735,
+       "text": "continually"
+      },
+      {
+       "duration_s": 0.13,
+       "onset_s": 2.9575,
+       "text": "erupting"
+      },
+      {
+       "duration_s": 0.134,
+       "onset_s": 3.0975,
+       "text": "volcano"
+      },
+      {
+       "duration_s": 0.03,
+       "onset_s": 3.2395,
+       "text": "on"
+      },
+      {
+       "duration_s": 0.032,
+       "onset_s": 3.2735,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.16,
+       "onset_s": 3.3115,
+       "text": "planet."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.406,
+     "label": "A lake of lava that has",
+     "onset_s": 3.5095,
+     "words": [
+      {
+       "duration_s": 0.06,
+       "onset_s": 3.5095,
+       "text": "A"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 3.5735,
+       "text": "lake"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 3.6295,
+       "text": "of"
+      },
+      {
+       "duration_s": 0.128,
+       "onset_s": 3.6795,
+       "text": "lava"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 3.8275,
+       "text": "that"
+      },
+      {
+       "duration_s": 0.034,
+       "onset_s": 3.8815,
+       "text": "has"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.691,
+     "label": "been molten for over a hundred years.",
+     "onset_s": 3.9215,
+     "words": [
+      {
+       "duration_s": 0.028,
+       "onset_s": 3.9215,
+       "text": "been"
+      },
+      {
+       "duration_s": 0.124,
+       "onset_s": 3.9535,
+       "text": "molten"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 4.0975,
+       "text": "for"
+      },
+      {
+       "duration_s": 0.078,
+       "onset_s": 4.1595,
+       "text": "over"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 4.2575,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.102,
+       "onset_s": 4.3195,
+       "text": "hundred"
+      },
+      {
+       "duration_s": 0.163,
+       "onset_s": 4.4495,
+       "text": "years."
+      }
+     ]
+    },
+    {
+     "duration_s": 1.5875,
+     "label": "These same volcanic forces also created Ethiopia's highlands.",
+     "onset_s": 7.3675,
+     "words": [
+      {
+       "duration_s": 0.15,
+       "onset_s": 7.3675,
+       "text": "These"
+      },
+      {
+       "duration_s": 0.1,
+       "onset_s": 7.5475,
+       "text": "same"
+      },
+      {
+       "duration_s": 0.154,
+       "onset_s": 7.6675,
+       "text": "volcanic"
+      },
+      {
+       "duration_s": 0.1775,
+       "onset_s": 7.8295,
+       "text": "forces"
+      },
+      {
+       "duration_s": 0.1225,
+       "onset_s": 8.0535,
+       "text": "also"
+      },
+      {
+       "duration_s": 0.21,
+       "onset_s": 8.198,
+       "text": "created"
+      },
+      {
+       "duration_s": 0.252,
+       "onset_s": 8.444,
+       "text": "Ethiopia's"
+      },
+      {
+       "duration_s": 0.247,
+       "onset_s": 8.708,
+       "text": "highlands."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.786,
+     "label": "70 million years ago, this land was just",
+     "onset_s": 10.55,
+     "words": [
+      {
+       "duration_s": 0.126,
+       "onset_s": 10.55,
+       "text": "70"
+      },
+      {
+       "duration_s": 0.086,
+       "onset_s": 10.698,
+       "text": "million"
+      },
+      {
+       "duration_s": 0.046,
+       "onset_s": 10.802,
+       "text": "years"
+      },
+      {
+       "duration_s": 0.142,
+       "onset_s": 10.854,
+       "text": "ago,"
+      },
+      {
+       "duration_s": 0.082,
+       "onset_s": 11.038,
+       "text": "this"
+      },
+      {
+       "duration_s": 0.074,
+       "onset_s": 11.13,
+       "text": "land"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 11.222,
+       "text": "was"
+      },
+      {
+       "duration_s": 0.054,
+       "onset_s": 11.282,
+       "text": "just"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.887,
+     "label": "as flat and as deep as the Danakil depression.",
+     "onset_s": 11.348,
+     "words": [
+      {
+       "duration_s": 0.052,
+       "onset_s": 11.348,
+       "text": "as"
+      },
+      {
+       "duration_s": 0.104,
+       "onset_s": 11.41,
+       "text": "flat"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 11.532,
+       "text": "and"
+      },
+      {
+       "duration_s": 0.048,
+       "onset_s": 11.592,
+       "text": "as"
+      },
+      {
+       "duration_s": 0.12,
+       "onset_s": 11.65,
+       "text": "deep"
+      },
+      {
+       "duration_s": 0.052,
+       "onset_s": 11.8,
+       "text": "as"
+      },
+      {
+       "duration_s": 0.026,
+       "onset_s": 11.856,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.13,
+       "onset_s": 11.886,
+       "text": "Danakil"
+      },
+      {
+       "duration_s": 0.207,
+       "onset_s": 12.028,
+       "text": "depression."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.936,
+     "label": "Molten lava rising from the earth's core forced",
+     "onset_s": 12.8,
+     "words": [
+      {
+       "duration_s": 0.148,
+       "onset_s": 12.8,
+       "text": "Molten"
+      },
+      {
+       "duration_s": 0.148,
+       "onset_s": 12.964,
+       "text": "lava"
+      },
+      {
+       "duration_s": 0.11,
+       "onset_s": 13.136,
+       "text": "rising"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 13.258,
+       "text": "from"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 13.304,
+       "text": "the"
+      },
+      {
+       "duration_s": 0.094,
+       "onset_s": 13.352,
+       "text": "earth's"
+      },
+      {
+       "duration_s": 0.142,
+       "onset_s": 13.458,
+       "text": "core"
+      },
+      {
+       "duration_s": 0.106,
+       "onset_s": 13.63,
+       "text": "forced"
+      }
+     ]
+    },
+    {
+     "duration_s": 0.908,
+     "label": "up a huge dome of rock 500 miles wide.",
+     "onset_s": 13.748,
+     "words": [
+      {
+       "duration_s": 0.04,
+       "onset_s": 13.748,
+       "text": "up"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 13.794,
+       "text": "a"
+      },
+      {
+       "duration_s": 0.076,
+       "onset_s": 13.842,
+       "text": "huge"
+      },
+      {
+       "duration_s": 0.08,
+       "onset_s": 13.934,
+       "text": "dome"
+      },
+      {
+       "duration_s": 0.042,
+       "onset_s": 14.022,
+       "text": "of"
+      },
+      {
+       "duration_s": 0.1,
+       "onset_s": 14.072,
+       "text": "rock"
+      },
+      {
+       "duration_s": 0.186,
+       "onset_s": 14.196,
+       "text": "500"
+      },
+      {
+       "duration_s": 0.08,
+       "onset_s": 14.396,
+       "text": "miles"
+      },
+      {
+       "duration_s": 0.168,
+       "onset_s": 14.488,
+       "text": "wide."
+      }
+     ]
+    },
+    {
+     "duration_s": 0.302,
+     "label": "The roof of Africa.",
+     "onset_s": 14.698,
+     "words": [
+      {
+       "duration_s": 0.076,
+       "onset_s": 14.698,
+       "text": "The"
+      },
+      {
+       "duration_s": 0.092,
+       "onset_s": 14.782,
+       "text": "roof"
+      },
+      {
+       "duration_s": 0.058,
+       "onset_s": 14.892,
+       "text": "of"
+      },
+      {
+       "duration_s": 0.04,
+       "onset_s": 14.96,
+       "text": "Africa."
+      }
+     ]
+    }
+   ],
+   "id": "speech",
+   "kind": "interval",
+   "label": "Speech"
+  }
+ ]
+}
