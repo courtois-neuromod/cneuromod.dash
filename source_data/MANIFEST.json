@@ -65,8 +65,8 @@
     "origin": "https://github.com/courtois-neuromod/mario3.dash"
   },
   "floc_dash": {
-    "ref": "c381c45",
-    "commit": "c381c455f4d89b0755cec629335f46125690467b",
+    "ref": "5bcfbdb",
+    "commit": "5bcfbdb3f056420832e778b0df391fcb200a2f7a",
     "origin": "https://github.com/courtois-neuromod/floc.dash"
   },
   "retinotopy_dash": {

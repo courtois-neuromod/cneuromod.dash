@@ -67,7 +67,8 @@ A player with `kind: static` is a self-contained site built by its own repo: `ru
 its `player_dir` to `site/<id>/` as is (no bundle, no `config.json`, no shared templates), and
 `verify` checks its size budget. Two players are static, both linked from the Functional
 localizers page. The fLoc ROI viewer (`site/floc/`, from floc.dash's `output_data/site`) shows the
-face, place and body areas of sub-01, sub-02 and sub-03 with their t-maps. The retinotopy pRF
+face, place and body areas of sub-01, sub-02 and sub-03 with their t-maps; its flat map opens
+zoomed on the ROIs, with a thumbnail of the whole map. The retinotopy pRF
 viewer (`site/retinotopy/`, from retinotopy.dash's `output_data/site`) shows the polar angle,
 eccentricity and pRF size of sub-01, sub-02, sub-03 and sub-05, measured (analyzePRF) and inferred
 (Neuropythy), with the twelve visual areas. Both use volume, surface and flat-map views, and each

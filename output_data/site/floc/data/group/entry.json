@@ -164,7 +164,13 @@
     ],
     "layout": "brainsprite"
    },
-   "mesh": "fsaverage"
+   "mesh": "fsaverage",
+   "zoom": {
+    "x": 436,
+    "y": 87,
+    "w": 762,
+    "h": 625
+   }
   }
  },
  "layers": [

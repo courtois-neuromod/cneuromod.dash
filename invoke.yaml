@@ -94,7 +94,7 @@ upstream:
     url: https://github.com/courtois-neuromod/floc.dash
     source: ../floc.dash
     output_dir: source_data/floc_dash
-    ref: c381c45   # player layout, paradigm tab
+    ref: 5bcfbdb   # flat map opens zoomed on the ROIs, with a thumbnail of the whole map
   retinotopy_dash:
     # Built static site (output_data/site): pRF maps and visual areas, served as a `kind: static` player.
     url: https://github.com/courtois-neuromod/retinotopy.dash

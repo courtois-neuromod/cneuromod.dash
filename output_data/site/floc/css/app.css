@@ -39,7 +39,11 @@ button:hover { background: #2f3440; }
 input[type="range"] { width: 100%; accent-color: var(--accent); }
 
 .brain-box { background: #000; min-height: 240px; }
-.brain-view { margin: 0 auto; }
+.brain-view { margin: 0 auto; position: relative; }
+/* Zoomed flat map: the whole map in the top-right corner, the zoomed part boxed. */
+.brain-thumb { position: absolute; top: 6px; right: 6px; padding: 3px; line-height: 0; background: rgba(0, 0, 0, .75); border: 1px solid var(--line); border-radius: 4px; cursor: zoom-out; }
+.brain-thumb:hover { background: rgba(0, 0, 0, .9); border-color: var(--dim); }
+.brain-thumb canvas { display: block; height: auto; }
 .brain-canvas { display: block; cursor: crosshair; touch-action: none; }
 .brain-readout { margin-top: 6px; font-family: monospace; min-height: 1.4em; }
 

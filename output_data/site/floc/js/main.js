@@ -10,7 +10,7 @@ const VIEW_LABELS = { volume: "Volume", surface: "Surface", flat: "Flat map" };
 
 const state = {
   entry: null, base: "", view: "volume", layer: "task", tmap: "", threshold: DEFAULT_THRESHOLD,
-  negative: false, fill: true, hand: false, hidden: new Set(), selected: null, page: "rois",
+  negative: false, fill: true, hand: false, zoom: true, hidden: new Set(), selected: null, page: "rois",
 };
 const entries = new Map(); // id -> Promise<entry.json>
 let index = null;
@@ -39,6 +39,10 @@ const viewer = new Viewer($("#brain-box"), {
   onPick: ({ roi }) => {
     state.selected = roi ? roi.key : null;
     render({ moveTo: false });
+  },
+  onUnzoom: () => {
+    state.zoom = false;
+    render();
   },
 });
 viewer.onReport = ({ roi, t, mm }) => {
@@ -87,6 +91,8 @@ function renderControls() {
   const hasHand = !!(e.views.flat && e.views.flat.outlines_file);
   $("#hand-row").hidden = !(state.view === "flat" && hasHand);
   $("#hand").checked = state.hand;
+  $("#zoom-row").hidden = !(state.view === "flat" && e.views.flat && e.views.flat.zoom);
+  $("#zoom").checked = state.zoom;
   $("#fill").checked = state.fill;
   $("#negative").checked = state.negative;
   renderRois();
@@ -149,6 +155,7 @@ function updateHash() {
   if (state.tmap) p.set("tmap", state.tmap);
   if (state.selected) p.set("roi", state.selected);
   if (state.hand) p.set("hand", "1");
+  if (!state.zoom) p.set("zoom", "0");
   history.replaceState(null, "", `#${p}`);
 }
 
@@ -236,6 +243,10 @@ function wire() {
     state.fill = ev.target.checked;
     render();
   });
+  $("#zoom").addEventListener("change", (ev) => {
+    state.zoom = ev.target.checked;
+    render();
+  });
   $("#hand").addEventListener("change", (ev) => {
     state.hand = ev.target.checked;
     render();
@@ -261,6 +272,7 @@ async function main() {
   if (p.has("tmap")) state.tmap = p.get("tmap");
   if (p.has("roi")) state.selected = p.get("roi");
   state.hand = p.get("hand") === "1";
+  state.zoom = p.get("zoom") !== "0";
   const first = index.entries.find((e) => e.id === p.get("entry")) || index.entries[0];
   await selectEntry(first.id);
 }

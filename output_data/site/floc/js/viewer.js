@@ -1,10 +1,15 @@
 // The brain viewer of one page: one brainsprite per (entry, view), made on first use. Every view
 // of an entry shares one background picture; each layer set is a lossless label sprite and each
 // t-map a value sprite, decoded once and composed into the overlay canvas on every change.
+// The flat map also has a zoomed view (its own brainsprite): every picture cropped to the window
+// of entry.views.flat.zoom, with a thumbnail of the whole map that marks the window.
 /* global brainsprite, brainspriteParcels */
 import { roiLut, tLut, codeToT } from "./colormap.js";
 import { compose, decodeLabels, decodeCodes } from "./compose.js";
 import { panelSize, strokeOutlines } from "./outline.js";
+import { fromWindow, fullWindow, intoWindow, pixelToSlice, sliceToPixel } from "./zoom.js";
+
+const THUMB_WIDTH = 180; // CSS pixels
 
 function loadImage(url) {
   return new Promise((resolve, reject) => {
@@ -17,11 +22,21 @@ function loadImage(url) {
 
 function rgbaOf(img) {
   const c = document.createElement("canvas");
-  c.width = img.naturalWidth;
-  c.height = img.naturalHeight;
+  c.width = img.naturalWidth || img.width;
+  c.height = img.naturalHeight || img.height;
   const ctx = c.getContext("2d", { willReadFrequently: true });
   ctx.drawImage(img, 0, 0);
   return ctx.getImageData(0, 0, c.width, c.height).data;
+}
+
+// The part `win` of a picture, as a canvas (the picture itself when there is no window).
+function crop(img, win) {
+  if (!win) return img;
+  const c = document.createElement("canvas");
+  c.width = win.w;
+  c.height = win.h;
+  c.getContext("2d").drawImage(img, win.x, win.y, win.w, win.h, 0, 0, win.w, win.h);
+  return c;
 }
 
 // A one-pixel colormap: brainspriteParcels wants one, but the overlay is painted here.
@@ -33,10 +48,11 @@ function dummyColormap() {
 }
 
 export class Viewer {
-  constructor(box, { onPick } = {}) {
+  constructor(box, { onPick, onUnzoom } = {}) {
     this.box = box;
     this.onPick = onPick || (() => {});
-    this.handles = new Map(); // "<entry>|<view>" -> Promise<handle>
+    this.onUnzoom = onUnzoom || (() => {});
+    this.handles = new Map(); // "<entry>|<view>[|zoom]" -> Promise<handle>
     this.state = null;
     this.current = null; // handle on screen
     this.outlines = new Map(); // entry id -> Promise<outlines>
@@ -48,18 +64,25 @@ export class Viewer {
     return { w: s.n_cols * s.nb_slice.Y, h: s.n_rows * s.nb_slice.Z, nb: s.nb_slice };
   }
 
-  handle(entry, base, view) {
-    const key = `${entry.id}|${view}`;
+  // The zoom window of a view, or null (only the flat map has one).
+  static zoomOf(entry, view, zoom) {
+    return zoom && view === "flat" ? entry.views.flat.zoom || null : null;
+  }
+
+  handle(entry, base, view, zoom) {
+    const win = Viewer.zoomOf(entry, view, zoom);
+    const key = `${entry.id}|${view}${win ? "|zoom" : ""}`;
     if (!this.handles.has(key)) {
       const p = (async () => {
         const v = entry.views[view];
-        const bg = await loadImage(base + v.bg_file);
-        const size = Viewer.spriteSize(entry, view);
+        const full = await loadImage(base + v.bg_file);
+        const whole = Viewer.spriteSize(entry, view);
+        const size = win ? { w: win.w, h: win.h, nb: { X: 1, Y: win.w, Z: win.h } } : whole;
         const blank = document.createElement("canvas");
         blank.width = size.w;
         blank.height = size.h;
-        return { key, entry, base, view, bg, size, blank, brain: null, wrap: null,
-          layers: new Map(), tmaps: new Map(), images: new Map() };
+        return { key, entry, base, view, win, whole, full, bg: crop(full, win), size, blank,
+          brain: null, wrap: null, thumb: null, layers: new Map(), tmaps: new Map() };
       })();
       p.catch(() => this.handles.delete(key));
       this.handles.set(key, p);
@@ -71,7 +94,8 @@ export class Viewer {
     if (!key) return null;
     if (!h.layers.has(key)) {
       const layer = h.entry.layers.find((l) => l.key === key);
-      const p = loadImage(h.base + layer.files[h.view]).then((img) => {
+      const p = loadImage(h.base + layer.files[h.view]).then((whole) => {
+        const img = crop(whole, h.win);
         const parcels = brainspriteParcels({ labels: img, colorMap: dummyColormap(), min: 0, max: 1 });
         return { layer, parcels, labels: decodeLabels(rgbaOf(img)), image: null };
       });
@@ -85,7 +109,8 @@ export class Viewer {
     if (!key) return null;
     if (!h.tmaps.has(key)) {
       const tmap = h.entry.tmaps.find((t) => t.key === key);
-      const p = loadImage(h.base + tmap.files[h.view]).then((img) => ({ tmap, codes: decodeCodes(rgbaOf(img)) }));
+      const p = loadImage(h.base + tmap.files[h.view])
+        .then((img) => ({ tmap, codes: decodeCodes(rgbaOf(crop(img, h.win))) }));
       p.catch(() => h.tmaps.delete(key));
       h.tmaps.set(key, p);
     }
@@ -111,16 +136,17 @@ export class Viewer {
       h.wrap.style.maxWidth = `min(100%, ${Math.round((70 * h.size.w) / h.size.h)}vh)`;
     }
     h.wrap.append(canvas);
+    if (h.win) h.wrap.append(this.makeThumb(h));
     this.box.append(h.wrap);
     const v = h.entry.views[h.view];
     const volume = h.view === "volume";
     h.brain = brainsprite({
       canvas,
       sprite: h.bg,
-      nbSlice: volume ? v.bg_sprite.nb_slice : v.sprite.nb_slice,
+      nbSlice: volume ? v.bg_sprite.nb_slice : h.size.nb,
       affine: volume ? v.bg_sprite.affine : v.sprite.affine,
       overlays: [{
-        sprite: h.blank, nbSlice: v.sprite.nb_slice, opacity: 0.85, smooth: false,
+        sprite: h.blank, nbSlice: h.size.nb, opacity: 0.85, smooth: false,
         draw: (brain, type, rect) => this.drawHook(h, brain, type, rect),
       }],
       flagCoordinates: volume,
@@ -132,9 +158,72 @@ export class Viewer {
     });
   }
 
+  // The thumbnail of the zoomed flat map: the whole map, the window and the crosshair. A click
+  // on it shows the whole map.
+  makeThumb(h) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "brain-thumb";
+    b.title = "Show the whole flat map";
+    b.setAttribute("aria-label", "Show the whole flat map");
+    const c = document.createElement("canvas");
+    const ratio = window.devicePixelRatio || 1;
+    c.width = Math.round(THUMB_WIDTH * ratio);
+    c.height = Math.round((THUMB_WIDTH * ratio * h.whole.h) / h.whole.w);
+    c.style.width = `${THUMB_WIDTH}px`;
+    b.append(c);
+    b.addEventListener("click", (ev) => {
+      ev.stopPropagation();
+      this.onUnzoom();
+    });
+    h.thumb = c;
+    return b;
+  }
+
+  drawThumb(h) {
+    const c = h.thumb;
+    const ctx = c.getContext("2d");
+    const s = c.width / h.whole.w;
+    ctx.imageSmoothingEnabled = true;
+    ctx.clearRect(0, 0, c.width, c.height);
+    ctx.globalAlpha = 0.8;
+    ctx.drawImage(h.full, 0, 0, c.width, c.height);
+    ctx.globalAlpha = 1;
+    const w = h.win;
+    const lw = Math.max(1.5, 1.5 * (window.devicePixelRatio || 1));
+    ctx.lineWidth = lw;
+    ctx.strokeStyle = "#ffaa44";
+    ctx.strokeRect(w.x * s + lw / 2, w.y * s + lw / 2, w.w * s - lw, w.h * s - lw);
+    if (h.brain) {
+      const [col, row] = this.flatPoint(h);
+      ctx.fillStyle = "#38bdf8";
+      ctx.beginPath();
+      ctx.arc(col * s, row * s, 2.5 * (window.devicePixelRatio || 1), 0, 2 * Math.PI);
+      ctx.fill();
+    }
+  }
+
+  // Crosshair of a flat-map handle, in pixels of the whole picture ([column, row]), and back.
+  flatPoint(h) {
+    const b = h.brain;
+    const p = sliceToPixel([b.numSlice.Y, b.numSlice.Z], h.size.h);
+    return fromWindow(p, h.win || fullWindow(h.size.w, h.size.h));
+  }
+
+  setFlatPoint(h, point) {
+    const p = intoWindow(point, h.win || fullWindow(h.size.w, h.size.h));
+    if (!p) return false;
+    const b = h.brain;
+    b.numSlice.X = 0;
+    [b.numSlice.Y, b.numSlice.Z] = pixelToSlice(p, h.size.h);
+    [b.coordinatesSlice.Y, b.coordinatesSlice.Z] = [b.numSlice.Y, b.numSlice.Z];
+    return true;
+  }
+
   // Lines drawn over each panel: coloured ROI outlines (fill off), the selected ROI's outline,
   // the hand-drawn flat-map outlines.
   drawHook(h, brain, type, rect) {
+    if (h.thumb) this.drawThumb(h);
     const st = this.state;
     const ld = h.active;
     if (!st || !ld) return;
@@ -163,7 +252,9 @@ export class Viewer {
       ld.data.parcels.drawOutline(brain, type, rect);
     }
     if (h.view === "flat" && st.hand && ld.outlines) {
-      strokeOutlines(ctx, ld.outlines, rect, h.size.w, h.size.h, { color: "#ffffff", width: 1.6, dash: [5, 3] });
+      strokeOutlines(ctx, ld.outlines, rect, h.size.w, h.size.h, {
+        color: "#ffffff", width: 1.6, dash: [5, 3], origin: h.win ? [h.win.x, h.win.y] : [0, 0],
+      });
     }
   }
 
@@ -172,7 +263,7 @@ export class Viewer {
   async show(state) {
     this.state = state;
     const token = (this.token = {});
-    const h = await this.handle(state.entry, state.base, state.view);
+    const h = await this.handle(state.entry, state.base, state.view, state.zoom);
     const [data, tm, outlines] = await Promise.all([
       this.layerData(h, state.layer), this.tmapData(h, state.tmap),
       state.view === "flat" ? this.outlinesOf(state.entry, state.base) : null,
@@ -195,10 +286,14 @@ export class Viewer {
       const i = sel ? data.layer.rois.findIndex((r) => r.key === sel) : -1;
       data.parcels.setOutline({ outlineHighlight: i >= 0 ? { label: i + 1, color: "#ffffff", width: 2.5 } : false });
     }
-    const moved = this.current !== h || state.moveTo;
+    const prev = this.current;
+    const moved = prev !== h || state.moveTo;
     this.current = h;
     h.brain.resize();
-    if (moved && state.selected && data) this.moveTo(h, data, state.selected);
+    // zoomed <-> whole flat map: the crosshair stays where it was, when the new view shows it
+    const kept = !state.moveTo && prev && prev !== h && prev.brain && prev.entry === h.entry
+      && prev.view === "flat" && h.view === "flat" && this.setFlatPoint(h, this.flatPoint(prev));
+    if (moved && !kept && state.selected && data) this.moveTo(h, data, state.selected);
     h.brain.refresh();
     this.report(h);
   }
@@ -220,6 +315,10 @@ export class Viewer {
     } else {
       const c = h.view === "surface" ? roi.surface_center : roi.flat_center;
       if (!c) return;
+      if (h.view === "flat") {
+        this.setFlatPoint(h, sliceToPixel(c, h.whole.h));
+        return;
+      }
       brain.numSlice.X = 0;
       [brain.numSlice.Y, brain.numSlice.Z] = c;
       [brain.coordinatesSlice.Y, brain.coordinatesSlice.Z] = c;
