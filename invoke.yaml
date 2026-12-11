@@ -16,7 +16,7 @@ upstream:
     # The paper's submodule checkout has the release commit; ~/git/cneuromod.all may lag.
     source: ../cneuromod.paper/source_data/cneuromod.all
     output_dir: source_data/cneuromod.all
-    ref: c7836cd   # release tag 2026.12
+    ref: 4ce92a7   # release tag 2026.12 + contributors (cneuromod.all#137); same pin as the paper repo
     # Subdataset metadata (dataset_info.yaml) only exists in a populated checkout, so link it
     # (and check it sits at `ref`) instead of cloning.
     link: true
@@ -41,7 +41,7 @@ upstream:
     url: https://github.com/courtois-neuromod/cneuromod.paper
     source: ../cneuromod.paper
     output_dir: source_data/paper
-    ref: a55b68c
+    ref: 47eeb36
   connectome_stats:
     url: https://github.com/courtois-neuromod/cneuromod.all.connectome_stats
     source: ../cneuromod.paper/source_data/connectome_stats

@@ -1,7 +1,7 @@
 {
   "cneuromod_all": {
-    "ref": "c7836cd",
-    "commit": "c7836cd0340c47967351fa32c26bffe2b26cef02",
+    "ref": "4ce92a7",
+    "commit": "4ce92a7cfd83b2f9c894eefb4efcd2c51c8c93de",
     "origin": "https://github.com/courtois-neuromod/cneuromod.all"
   },
   "statistics": {
@@ -20,8 +20,8 @@
     "origin": "https://github.com/courtois-neuromod/anat.stability_grey_matter"
   },
   "paper": {
-    "ref": "a55b68c",
-    "commit": "a55b68ca760af5b44c69d05e833fd53bd6cd1530",
+    "ref": "47eeb36",
+    "commit": "47eeb365e1f7dc34746707c0626b484ff7a63788",
     "origin": "https://github.com/courtois-neuromod/cneuromod.paper"
   },
   "connectome_stats": {
