@@ -80,10 +80,13 @@ def build_site(site_dir, upstream_dirs, release_tag=None):
     for page in ("index", "validation"):
         html = env.get_template(f"{page}.html").render(page=page, **context)
         (site_dir / f"{page}.html").write_text(html)
-    # One page per cognitive category, with its dataset cards.
+    # One page per cognitive category, with its dataset cards: datasets with a demo
+    # first (the first tab is the one that opens), alphabetical within each group.
     for cat in headline["categories"]:
         if not cat["datasets"]:
             continue
+        cat = {**cat, "datasets": sorted(
+            cat["datasets"], key=lambda d: d["name"] not in context["players"])}
         html = env.get_template("category.html").render(page=cat["slug"], cat=cat, **context)
         (site_dir / f"{cat['slug']}.html").write_text(html)
     (site_dir / ".nojekyll").write_text("")
