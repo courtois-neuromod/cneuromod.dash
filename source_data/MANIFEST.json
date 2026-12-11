@@ -74,5 +74,10 @@
     "commit": "41b9c83dcc1129fd5c82dd5a3a4b709903f2f6ef",
     "origin": "https://github.com/courtois-neuromod/retinotopy.dash"
   },
+  "things_dash": {
+    "ref": "fab2fa5",
+    "commit": "fab2fa54b9886f7f61aaa8bd7e57f349f8802e24",
+    "origin": "https://github.com/courtois-neuromod/things.dash"
+  },
   "release_tag": "2026.12"
 }
