@@ -31,6 +31,7 @@ INSTITUTIONS = [
     ("Freie Universität Berlin", "Freie Universität Berlin", None),
     ("University of Geneva", "University of Geneva", None),
     ("Justus Liebig", "Justus Liebig University Giessen", None),
+    ("Goethe University Frankfurt", "Goethe University Frankfurt", None),
     ("Stanford", "Stanford University", None),
     ("IBM Research", "IBM Research", None),
 ]
