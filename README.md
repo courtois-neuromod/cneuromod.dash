@@ -15,7 +15,7 @@ uv run invoke serve          # http://localhost:8000, with HTTP Range (the playe
 Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
 `cneuromod.all` (release 2026.12), `cneuromod.all.statistics` (numbers), `cneuromod.all.qa_figures`
 (tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash`, `movie10.dash`, `ood.dash`, `shinobi.dash`, `mario.dash`, `mariostars.dash` and `mario3.dash` (the embedded
-demo players and demo bundles), plus the figure sources for the validation cards.
+demo players and demo bundles), `floc.dash`, `retinotopy.dash` and `things.dash` (static players), plus the figure sources for the validation cards.
 No number is typed into a template. Bump a pin deliberately, re-run, commit `output_data/site`.
 
 Each category page is a dataset selector: one tab per dataset, labelled with its maturity emoji
@@ -72,7 +72,12 @@ zoomed on the ROIs, with a thumbnail of the whole map. The retinotopy pRF
 viewer (`site/retinotopy/`, from retinotopy.dash's `output_data/site`) shows the polar angle,
 eccentricity and pRF size of sub-01, sub-02, sub-03 and sub-05, measured (analyzePRF) and inferred
 (Neuropythy), with the twelve visual areas. Both use volume, surface and flat-map views, and each
-has a paradigm tab.
+has a paradigm tab. A third static player, the THINGS image viewer (`site/things/`, from
+things.dash's `output_data/site`), is linked from the Taskscapes page: for each face, place and
+body area of sub-01, sub-02, sub-03 and sub-06, the THINGS images with the strongest response, and
+the whole-brain response to each. The THINGS photographs may not be redistributed, so it never
+ships them: each image card shows an openly licensed copy or close picture (credited), the
+public-domain THINGSplus picture of the concept, or a text card.
 
 Sprites, colour scaling and PNG encoding come from the brainsprite Python library (`viewer_substitute.fit`).
 

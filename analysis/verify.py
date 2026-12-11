@@ -133,13 +133,14 @@ def _check_player(site_dir, player):
     return problems
 
 
-def _check_hosts(label, text, problems, markup):
+def _check_hosts(label, text, problems, markup, extra_hosts=()):
+    allowed = ALLOWED_HOSTS + tuple(extra_hosts)
     if markup:
         for tag in re.findall(r"<(?:script|link|img|iframe|source)[^>]*>", text):
             if re.search(r"(?:src|href)=\"https?://", tag):
                 problems.append(f"{label}: external asset load in {tag[:80]}")
     for host in set(re.findall(r"https?://([^/\"'#?\s)]+)", text)):
-        if not host.endswith(ALLOWED_HOSTS):
+        if not host.endswith(allowed):
             problems.append(f"{label}: unexpected host {host}")
 
 
@@ -181,9 +182,12 @@ def verify_site(site_dir, statistics_dir, players=(), site_budget_bytes=None):
                 problems.append(f"{rel}: iframe target {target} does not exist")
     for player in players:
         pdir = site_dir / player["id"]
+        # A player's `link_hosts` are allowed in its json data only: attribution links its viewer
+        # shows as <a href> (things.dash: the credits of the openly licensed pictures), never loads.
         for f in sorted([*pdir.rglob("*.js"), *pdir.rglob("*.json")]):
+            extra = player.get("link_hosts", ()) if f.suffix == ".json" else ()
             _check_hosts(str(f.relative_to(site_dir)), f.read_text(errors="replace"),
-                         problems, markup=False)
+                         problems, markup=False, extra_hosts=extra)
         problems += _check_player(site_dir, player)
         # The dataset's category page links to the player (the card's "Open the demo" button).
         page = next((f"{c['slug']}.html" for c in headline["categories"]

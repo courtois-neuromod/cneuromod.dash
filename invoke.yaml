@@ -101,6 +101,13 @@ upstream:
     source: ../retinotopy.dash
     output_dir: source_data/retinotopy_dash
     ref: 41b9c83   # four participants, measured and inferred maps, paradigm tab; opens on the surface, areas filled
+  things_dash:
+    # Built static site (output_data/site): top THINGS images of each fLoc ROI, served as a `kind: static` player.
+    # It never ships the THINGS stimuli: only THINGSplus CC0 concept pictures and openly licensed copies.
+    url: https://github.com/courtois-neuromod/things.dash
+    source: ../things.dash
+    output_dir: source_data/things_dash
+    ref: fab2fa5   # four participants, top images per ROI, whole-brain response to each
 
 # Players linked from dataset cards ("Open the demo"). `run-players` copies player_dir to site/<id>/ and
 # bundle_dir to site/<id>/bundle/ (both relative to the upstream checkout). A `kind: static` player
@@ -191,8 +198,23 @@ players:
     max_total_bytes: 24000000      # retinotopy.dash site.max_bytes is 40 MB; the built site is 19 MB
     max_file_bytes: 4500000
 
+  - id: things                     # served under site/things/
+    dataset: things
+    kind: static
+    label: THINGS image viewer
+    caption: "For each face, place and body area (FFA, OFA, pSTS, PPA, OPA, MPA, EBA) of sub-01, sub-02, sub-03 and sub-06, the THINGS images with the strongest response, and the whole-brain response to each, in volume, surface and flat-map views. The stimuli are not shown: each card shows an openly licensed or public-domain picture of the image."
+    upstream: things_dash
+    player_dir: output_data/site
+    max_total_bytes: 45000000      # things.dash site.max_bytes is 40 MB; the built site is 37 MB
+    max_file_bytes: 4500000
+    # Credits of the openly licensed pictures (licence and source pages) in data/index.json: the
+    # viewer shows them as <a href> links and loads every picture from data/open/. `verify` allows
+    # these hosts in this player's json only.
+    link_hosts: [commons.wikimedia.org, creativecommons.org, www.flickr.com, pixabay.com,
+                 stocksnap.io, www.publicdomainpictures.net, freeimageslive.co.uk, www.gnu.org]
+
 # The whole site stays under this (bytes); `verify` fails above it.
-site_budget_bytes: 100000000  # 70 MB before the floc (9.5 MB) and retinotopy (19 MB) static players
+site_budget_bytes: 140000000  # 70 MB before the floc (9.5 MB), retinotopy (19 MB) and things (37 MB) static players
 
 # Shared colour scales (fixed across subjects/datasets so maps are comparable).
 tsnr:
