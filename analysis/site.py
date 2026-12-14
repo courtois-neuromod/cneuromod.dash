@@ -1,5 +1,6 @@
 """Render templates/ with Jinja2 into the site directory and copy static assets."""
 
+import hashlib
 import json
 import shutil
 from pathlib import Path
@@ -71,6 +72,8 @@ def build_site(site_dir, upstream_dirs, release_tag=None):
         "h": headline,
         "links": LINKS,
         "release_tag": tag,
+        # Content hash in the stylesheet URL, so a browser never pairs new HTML with stale CSS.
+        "css_version": hashlib.sha256((ROOT / "static" / "app.css").read_bytes()).hexdigest()[:10],
         "players": {p["dataset"]: p for p in players},
         "tsnr_max": sprites["scales"]["tsnr"]["max"],
         "coverage_thresholds": sprites["scales"]["coverage"]["thresholds"],
