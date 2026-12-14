@@ -95,6 +95,10 @@ a:focus-visible, summary:focus-visible, select:focus-visible, button:focus-visib
 .logos img { display: block; width: auto; max-width: 190px; object-fit: contain; opacity: 0.72; transition: opacity 0.2s, transform 0.2s; }
 .logos li:hover img { opacity: 1; transform: translateY(-2px); }
 @media (max-width: 520px) { .logos img { zoom: 0.72; } .logos { gap: 1rem 1.4rem; } }
+.ack { display: flex; align-items: center; justify-content: center; gap: 1rem; max-width: 40rem; margin: -0.6rem auto 2rem; color: var(--muted); font-size: 0.85rem; text-align: left; }
+.ack img { display: block; height: 44px; width: auto; opacity: 0.85; }
+.ack a:hover img { opacity: 1; }
+@media (max-width: 520px) { .ack { flex-direction: column; text-align: center; } }
 .pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.7rem; margin: 0 0 0.5rem; }
 .pill {
 	display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.6rem 1.25rem 0.6rem 1rem; border-radius: 999px;
