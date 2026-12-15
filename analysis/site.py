@@ -39,7 +39,7 @@ FIGURES = [
 ]
 
 
-def build_site(site_dir, upstream_dirs, release_tag=None):
+def build_site(site_dir, upstream_dirs, release_tag=None, video=None):
     site_dir = Path(site_dir)
     headline = json.loads((site_dir / "data" / "headline.json").read_text())
     sprites = json.loads((site_dir / "data" / "sprites.json").read_text())
@@ -52,6 +52,10 @@ def build_site(site_dir, upstream_dirs, release_tag=None):
     for name in ("app.css", "viewer.js", "tabs.js", "brainsprite.js",
                  "inter-variable.woff2", "inter-LICENSE.txt"):
         shutil.copy(ROOT / "static" / name, site_dir / name)
+    # The announcement video (`invoke run-video` encodes it into static/video/).
+    (site_dir / "video").mkdir(exist_ok=True)
+    for name in ("announcement.mp4", "announcement.jpg"):
+        shutil.copy(ROOT / "static" / "video" / name, site_dir / "video" / name)
 
     figures = []
     (site_dir / "img").mkdir(exist_ok=True)
@@ -70,7 +74,7 @@ def build_site(site_dir, upstream_dirs, release_tag=None):
                           if manifest.exists() else "")
     context = {
         "h": headline,
-        "links": LINKS,
+        "links": {**LINKS, "youtube": (video or {}).get("youtube", "")},
         "release_tag": tag,
         # Content hash in the stylesheet URL, so a browser never pairs new HTML with stale CSS.
         "css_version": hashlib.sha256((ROOT / "static" / "app.css").read_bytes()).hexdigest()[:10],

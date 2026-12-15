@@ -18,6 +18,12 @@ Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
 demo players and demo bundles), `floc.dash`, `retinotopy.dash` and `things.dash` (static players), plus the figure sources for the validation cards.
 No number is typed into a template. Bump a pin deliberately, re-run, commit `output_data/site`.
 
+The landing page plays the dataset's announcement video from the site itself (no YouTube embed,
+so no third-party load; the YouTube copy is linked under it). Its 1080p render in
+`../cneuromod.video` is not tracked there, so `uv run invoke run-video` encodes it once to 720p into
+`static/video/` (committed, about 8 MB, with a poster from the title card and a provenance json
+holding the source's sha256 and commit). Re-run it with `--force` after a new render.
+
 Each category page is a dataset selector: one tab per dataset, labelled with its maturity emoji
 (the level, its definition and the dataset's note on hover), and a short overview in the panel
 (blurb, fMRI hours, documentation link). `movies.html#friends` deep-links to a tab.

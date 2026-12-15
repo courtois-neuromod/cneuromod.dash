@@ -109,6 +109,10 @@ a:focus-visible, summary:focus-visible, select:focus-visible, button:focus-visib
 .pill svg { width: 1.2em; height: 1.2em; fill: none; stroke: var(--teal); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: stroke 0.2s; }
 .pill:hover { transform: translateY(-2px); box-shadow: 0 6px 24px -8px rgba(167, 139, 250, 0.55); background: linear-gradient(#1a1f2e, #1a1f2e) padding-box, linear-gradient(120deg, var(--teal), var(--violet)) border-box; }
 .pill:hover svg { stroke: var(--violet); }
+.announce { max-width: 880px; margin: 2.2rem auto 0; }
+.announce video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 18px 60px -24px rgba(167, 139, 250, 0.45); }
+.announce figcaption { margin-top: 0.7rem; color: var(--muted); font-size: 0.85rem; }
+.announce figcaption a { color: var(--teal); }
 .stats { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; }
 .stat { display: flex; flex-direction: column; }
 .stat b { font-size: 2.4rem; letter-spacing: -0.03em; line-height: 1.1; color: var(--teal); font-variant-numeric: tabular-nums; }

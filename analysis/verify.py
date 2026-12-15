@@ -10,6 +10,7 @@ import pandas as pd
 ALLOWED_HOSTS = (
     "docs.cneuromod.ca", "paper.cneuromod.ca", "stats.cneuromod.ca", "github.com",
     "portal.conp.ca", "doi.org", "orcid.org",
+    "www.youtube.com",  # the announcement video, linked under its self-hosted copy
     "www.w3.org",  # XML namespace URIs in scripts (SVG), not requests
 )
 
@@ -144,7 +145,7 @@ def _check_hosts(label, text, problems, markup, extra_hosts=()):
             problems.append(f"{label}: unexpected host {host}")
 
 
-def verify_site(site_dir, statistics_dir, players=(), site_budget_bytes=None):
+def verify_site(site_dir, statistics_dir, players=(), site_budget_bytes=None, video=None):
     site_dir = Path(site_dir)
     problems = []
     headline = json.loads((site_dir / "data" / "headline.json").read_text())
@@ -195,6 +196,18 @@ def verify_site(site_dir, statistics_dir, players=(), site_budget_bytes=None):
         href = f'href="{player["id"]}/index.html"'
         if page and href not in (site_dir / page).read_text():
             problems.append(f"{page}: no link to {player['id']}/index.html")
+    if video:
+        # The announcement video and its poster are served from the site, never embedded.
+        index = (site_dir / "index.html").read_text()
+        for name in ("announcement.mp4", "announcement.jpg"):
+            if not (site_dir / "video" / name).exists():
+                problems.append(f"video/{name} missing (run `invoke run-video`, then `run-site`)")
+            elif f'src="video/{name}"' not in index and f'poster="video/{name}"' not in index:
+                problems.append(f"index.html: no video/{name}")
+        mp4 = site_dir / "video" / "announcement.mp4"
+        if mp4.exists() and mp4.stat().st_size > video["max_bytes"]:
+            problems.append(f"video/announcement.mp4 is {mp4.stat().st_size} B, "
+                            f"over video.max_bytes {video['max_bytes']}")
     manifest = json.loads((site_dir / "data" / "sprites.json").read_text())
     for m in manifest["maps"]:
         if not (site_dir / m["sprite"]).exists():
