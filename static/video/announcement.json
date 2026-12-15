@@ -1,0 +1,11 @@
+{
+  "source": "../cneuromod.video/output_data/video.mp4",
+  "source_sha256": "c8f69674f0af73a33e064198034a220c93f70bffa953a20f47c1b57d2e1d1b23",
+  "source_repo_commit": "2647fb0",
+  "source_repo_clean": true,
+  "height": 720,
+  "crf": 26,
+  "audio_bitrate": "96k",
+  "poster_s": 10,
+  "youtube": "https://www.youtube.com/watch?v=j3f_cpPRCqg"
+}

@@ -103,6 +103,14 @@ def run_sprites(c):
     )
 
 
+@task(help={"force": "Re-encode even if static/video/ already has the video."})
+def run_video(c, force=False):
+    """Encode the announcement video (config `video`) into static/video/, with its poster."""
+    from analysis.video import encode_video
+
+    encode_video(c.config.get("video"), Path("static") / "video", force=force)
+
+
 @task
 def run_site(c):
     """Render templates/ with Jinja2 into output_data/site/ and copy static/."""
@@ -112,6 +120,7 @@ def run_site(c):
         Path(c.config.get("site_dir")),
         {name: _src(c, name)
          for name in ("qa_figures", "connectome_stats", "anat_stability", "paper")},
+        video=c.config.get("video"),
     )
 
 
@@ -169,6 +178,7 @@ def verify(c):
         Path(c.config.get("site_dir")), _src(c, "statistics"),
         players=c.config.get("players", []),
         site_budget_bytes=c.config.get("site_budget_bytes"),
+        video=c.config.get("video"),
     )
     if problems:
         for p in problems:

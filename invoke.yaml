@@ -213,6 +213,19 @@ players:
     link_hosts: [commons.wikimedia.org, creativecommons.org, www.flickr.com, pixabay.com,
                  stocksnap.io, www.publicdomainpictures.net, freeimageslive.co.uk, www.gnu.org]
 
+# The video announcing the dataset, on the landing page. Its source, the 1080p render of
+# cneuromod.video, is not tracked there, so `invoke run-video` encodes it once into static/video/
+# (committed, with a provenance json), and `run-site` copies it into the site. Re-run with
+# --force after a new render. The same video is on YouTube (`youtube`, linked under the player).
+video:
+  source: ../cneuromod.video/output_data/video.mp4
+  height: 720
+  crf: 26                       # 1080p 34 MB -> 720p 7.8 MB
+  audio_bitrate: 96k
+  poster_s: 10                  # the title card
+  youtube: https://www.youtube.com/watch?v=j3f_cpPRCqg
+  max_bytes: 12000000           # `verify` fails above it
+
 # The whole site stays under this (bytes); `verify` fails above it.
 site_budget_bytes: 140000000  # 70 MB before the floc (9.5 MB), retinotopy (19 MB) and things (37 MB) static players
 
