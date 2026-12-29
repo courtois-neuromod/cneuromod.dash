@@ -1,12 +1,12 @@
 {
   "cneuromod_all": {
-    "ref": "4ce92a7",
-    "commit": "4ce92a7cfd83b2f9c894eefb4efcd2c51c8c93de",
+    "ref": "697d1c0",
+    "commit": "697d1c0475b222a6afdae2e0871135499b6ebf0a",
     "origin": "https://github.com/courtois-neuromod/cneuromod.all"
   },
   "statistics": {
-    "ref": "3fb6d56",
-    "commit": "3fb6d567aa8fba27e0e4a1993eca1c44f1193f71",
+    "ref": "9488c1c",
+    "commit": "9488c1c6775b225d03791b006d278eb032c56ff8",
     "origin": "https://github.com/courtois-neuromod/cneuromod.all.statistics"
   },
   "qa_figures": {

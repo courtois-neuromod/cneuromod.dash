@@ -2,13 +2,13 @@
   "n_datasets": 23,
   "n_subjects": 6,
   "fmri_per_subject_h": 183,
-  "fmri_total_h": 953,
-  "physiology_total_h": 2135,
+  "fmri_total_h": 952,
+  "physiology_total_h": 2130,
   "physiology_h": {
-    "ECG": 470,
-    "respiration": 535,
-    "plethysmograph": 491,
-    "electrodermal activity": 504,
+    "ECG": 469,
+    "respiration": 533,
+    "plethysmograph": 489,
+    "electrodermal activity": 502,
     "eye tracking": 136
   },
   "subjects": [
@@ -139,12 +139,12 @@
         {
           "name": "mario3",
           "category": "Videogames",
-          "level": "alpha",
-          "emoji": "\ud83d\udfe0",
-          "label": "Alpha",
-          "definition": "acquisition or release still ongoing",
-          "badge": "\ud83d\udfe0 Alpha",
-          "note": "",
+          "level": "stable",
+          "emoji": "\ud83d\udfe2",
+          "label": "Stable",
+          "definition": "validated or substantially reused",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "Encoding baseline of the Algonauts 2027 challenge, as part of its training set (indirect evidence: the baseline is tested on mariostars)",
           "fmri_h": 9.9,
           "blurb": "In-scanner gameplay of Super Mario Bros. 3, with frame-accurate replay files for every play.",
           "docs_url": "https://docs.cneuromod.ca/datasets/mario3.html"
@@ -165,12 +165,12 @@
         {
           "name": "mariostars",
           "category": "Videogames",
-          "level": "alpha",
-          "emoji": "\ud83d\udfe0",
-          "label": "Alpha",
-          "definition": "acquisition or release still ongoing",
-          "badge": "\ud83d\udfe0 Alpha",
-          "note": "",
+          "level": "stable",
+          "emoji": "\ud83d\udfe2",
+          "label": "Stable",
+          "definition": "validated or substantially reused",
+          "badge": "\ud83d\udfe2 Stable",
+          "note": "Encoding baseline of the Algonauts 2027 challenge, as its held-out in-distribution test set",
           "fmri_h": 6.9,
           "blurb": "In-scanner gameplay of the Super Mario All-Stars remake of the original Super Mario Bros. levels.",
           "docs_url": "https://docs.cneuromod.ca/datasets/mariostars.html"
@@ -184,7 +184,7 @@
           "definition": "validated or substantially reused",
           "badge": "\ud83d\udfe2 Stable",
           "note": "",
-          "fmri_h": 10.4,
+          "fmri_h": 10.0,
           "blurb": "About ten hours of fMRI per subject playing the game Shinobi III: Return of the Ninja Master.",
           "docs_url": "https://docs.cneuromod.ca/datasets/shinobi.html"
         }
@@ -376,8 +376,8 @@
   ],
   "maturity_counts": {
     "reference": 1,
-    "stable": 11,
+    "stable": 13,
     "beta": 5,
-    "alpha": 6
+    "alpha": 4
   }
 }
