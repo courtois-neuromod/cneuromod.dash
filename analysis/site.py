@@ -39,7 +39,7 @@ FIGURES = [
 ]
 
 
-def build_site(site_dir, upstream_dirs, release_tag=None, video=None):
+def build_site(site_dir, upstream_dirs, video=None):
     site_dir = Path(site_dir)
     headline = json.loads((site_dir / "data" / "headline.json").read_text())
     sprites = json.loads((site_dir / "data" / "sprites.json").read_text())
@@ -70,12 +70,11 @@ def build_site(site_dir, upstream_dirs, release_tag=None, video=None):
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), undefined=StrictUndefined,
                       autoescape=True)
     manifest = ROOT / "source_data" / "MANIFEST.json"
-    tag = release_tag or (json.loads(manifest.read_text()).get("release_tag")
-                          if manifest.exists() else "")
+    data_commit = json.loads(manifest.read_text())["cneuromod_all"]["commit"]
     context = {
         "h": headline,
         "links": {**LINKS, "youtube": (video or {}).get("youtube", "")},
-        "release_tag": tag,
+        "data_commit": data_commit,  # cneuromod.all version, shown and linked in the footer
         # Content hash in the stylesheet URL, so a browser never pairs new HTML with stale CSS.
         "css_version": hashlib.sha256((ROOT / "static" / "app.css").read_bytes()).hexdigest()[:10],
         "players": {p["dataset"]: p for p in players},

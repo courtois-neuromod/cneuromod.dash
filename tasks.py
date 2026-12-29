@@ -73,7 +73,6 @@ def fetch(c, source=None):
 
     fetch_mni152(Path(c.config.get("source_data_dir")) / "nilearn")
 
-    manifest["release_tag"] = c.config.get("release_tag")
     Path(c.config.get("source_data_dir"), "MANIFEST.json").write_text(
         json.dumps(manifest, indent=2) + "\n"
     )

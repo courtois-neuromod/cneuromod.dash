@@ -4,9 +4,6 @@ source_data_dir: source_data
 output_data_dir: output_data
 site_dir: output_data/site
 
-# Release the numbers and viewers describe.
-release_tag: "2026.12"
-
 # Upstream inputs. `fetch` clones each at the pinned commit (from `source` when a local
 # checkout exists, else from `url`) and records what it got in source_data/MANIFEST.json.
 # Bump a pin deliberately, then `invoke run --force` and commit output_data/site.
