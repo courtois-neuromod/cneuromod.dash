@@ -13,7 +13,7 @@ uv run invoke serve          # http://localhost:8000, with HTTP Range (the playe
 ```
 
 Inputs are pinned in `invoke.yaml` and recorded in `source_data/MANIFEST.json`:
-`cneuromod.all` (release 2026.12), `cneuromod.all.statistics` (numbers), `cneuromod.all.qa_figures`
+`cneuromod.all` (its commit is shown in the page footer), `cneuromod.all.statistics` (numbers), `cneuromod.all.qa_figures`
 (tSNR NIfTIs from `invoke run-tsnr-niftis`), `friends.dash`, `movie10.dash`, `ood.dash`, `shinobi.dash`, `mario.dash`, `mariostars.dash` and `mario3.dash` (the embedded
 demo players and demo bundles), `floc.dash`, `retinotopy.dash` and `things.dash` (static players), plus the figure sources for the validation cards.
 No number is typed into a template. Bump a pin deliberately, re-run, commit `output_data/site`.
